@@ -1,0 +1,1401 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GOYO 고요 — 조용한 색의 힘 | Modern Minimalist K-Luxury Cosmetics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Noto+Serif+KR:wght@300;400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    /* =========================================
+       GOYO — Modern Minimalist K-Luxury Cosmetics
+       Palette: Ivory #F5F1EA · Nude #D4B998 · Charcoal #0A0A0A
+                Champagne Gold #FFFFFF · Dusty Rose #E8C4BA
+       ========================================= */
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', 'Noto Serif KR', sans-serif;
+      background: #F5F1EA; color: #0A0A0A;
+      line-height: 1.7; -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    img { width: 100%; display: block; max-width: 100%; }
+
+    /* Typography primitives */
+    .en-label {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 12px; letter-spacing: 0.32em; text-transform: uppercase;
+      color: #0A0A0A; font-weight: 400;
+      display: inline-block; margin-bottom: 28px;
+    }
+    .en-label.center { display: block; text-align: center; }
+    .sec-title {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 38px; font-weight: 400; letter-spacing: -0.01em;
+      line-height: 1.4; color: #0A0A0A;
+      margin: 0 0 28px;
+    }
+    .sec-title.center { text-align: center; }
+    .sec-title.serif-en {
+      font-family: 'Cormorant Garamond', serif;
+      letter-spacing: 0.04em; font-weight: 400;
+    }
+    .sec-body {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 16px; font-weight: 300; line-height: 1.95;
+      color: rgba(10,10,10,0.78);
+      max-width: 640px;
+    }
+    .sec-body.center { margin-left: auto; margin-right: auto; text-align: center; }
+    .gold-divider {
+      display: block; width: 36px; height: 1px;
+      background: #0A0A0A; margin: 28px auto 36px;
+    }
+    .sec-charcoal .gold-divider, .sec-deepblack .gold-divider,
+    .brand-open .gold-divider, .cat-divider .gold-divider,
+    .prod-block.dark .gold-divider, .gift-section .gold-divider,
+    .cta-section .gold-divider, .full-hero-cap .gold-divider { background: #FFFFFF; }
+    .gold-divider.left { margin-left: 0; margin-right: 0; }
+
+    /* Sections base */
+    section { width: 100%; }
+    .full-img { display: block; }
+    .full-img img { width: 100%; height: auto; }
+
+    /* HERO */
+    .hero { position: relative; }
+    .hero img { width: 100%; height: auto; display: block; }
+
+    /* Brand opening (mood) */
+    .brand-open {
+      background: #000000; color: #F5F1EA;
+      padding: 180px 40px; text-align: center;
+    }
+    .brand-open .en-label { color: #FFFFFF; }
+    .brand-open .sec-title { color: #F5F1EA; }
+    .brand-open .sec-body { color: rgba(245,241,234,0.75); margin: 0 auto; }
+
+    /* HOOK */
+    .hook {
+      background: #F5F1EA; padding: 180px 40px;
+      text-align: center;
+    }
+    .hook .hook-line {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 32px; font-weight: 300; letter-spacing: -0.005em;
+      line-height: 1.65; color: #0A0A0A;
+      max-width: 700px; margin: 0 auto;
+    }
+    .hook .hook-line em {
+      font-style: normal; color: #0A0A0A;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.05em; font-weight: 500;
+    }
+
+    /* Section variants */
+    .sec-ivory { background: #F5F1EA; color: #0A0A0A; padding: 160px 40px; }
+    .sec-charcoal { background: #0A0A0A; color: #F5F1EA; padding: 160px 40px; }
+    .sec-charcoal .sec-title { color: #F5F1EA; }
+    .sec-charcoal .sec-body { color: rgba(245,241,234,0.78); }
+    .sec-charcoal .en-label { color: #FFFFFF; }
+    .sec-deepblack { background: #000000; color: #F5F1EA; padding: 160px 40px; }
+    .sec-deepblack .sec-title { color: #F5F1EA; }
+    .sec-deepblack .sec-body { color: rgba(245,241,234,0.78); }
+    .sec-deepblack .en-label { color: #FFFFFF; }
+    .sec-nude { background: #EBDFCB; color: #0A0A0A; padding: 160px 40px; }
+
+    .sec-narrow { max-width: 760px; margin: 0 auto; }
+    .sec-narrow.center { text-align: center; }
+
+    /* MISSION 4-stat */
+    .mission-block { max-width: 880px; margin: 0 auto; text-align: center; }
+    .mission-stats {
+      display: grid; grid-template-columns: repeat(4, 1fr);
+      gap: 0; margin-top: 80px;
+      border-top: 1px solid rgba(255,255,255,0.32);
+      border-bottom: 1px solid rgba(255,255,255,0.32);
+    }
+    .mission-stat {
+      padding: 36px 18px; text-align: center;
+      border-right: 1px solid rgba(255,255,255,0.18);
+    }
+    .mission-stat:last-child { border-right: none; }
+    .stat-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 42px; color: #FFFFFF; font-weight: 400;
+      letter-spacing: 0.02em;
+    }
+    .stat-label {
+      font-size: 11px; letter-spacing: 0.12em;
+      color: rgba(245,241,234,0.7); margin-top: 8px;
+      text-transform: uppercase;
+    }
+
+    /* CATEGORY divider */
+    .cat-divider {
+      background: #000000; padding: 110px 40px;
+      text-align: center; color: #F5F1EA;
+    }
+    .cat-divider .cat-num {
+      font-family: 'Cormorant Garamond', serif;
+      color: #FFFFFF; font-size: 14px; letter-spacing: 0.4em;
+      margin-bottom: 20px; display: block;
+    }
+    .cat-divider .cat-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 64px; font-weight: 300; color: #F5F1EA;
+      letter-spacing: 0.18em; margin: 0 0 18px;
+    }
+    .cat-divider .cat-ko {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 16px; color: rgba(245,241,234,0.6);
+      letter-spacing: 0.32em;
+    }
+
+    /* PRODUCT detail blocks */
+    .prod-block {
+      background: #F5F1EA; padding: 140px 40px;
+      text-align: center;
+    }
+    .prod-block.dark { background: #0A0A0A; color: #F5F1EA; }
+    .prod-block.dark .sec-title { color: #F5F1EA; }
+    .prod-block.dark .sec-body { color: rgba(245,241,234,0.78); }
+    .prod-block.nude { background: #EBDFCB; }
+    .prod-img-wrap { max-width: 860px; margin: 50px auto 0; }
+    .prod-img-wrap img { width: 100%; }
+
+    /* SHADE list */
+    .shade-list {
+      max-width: 760px; margin: 60px auto 0;
+      border-top: 1px solid rgba(255,255,255,0.32);
+    }
+    .shade-row {
+      display: grid; grid-template-columns: 80px 1fr 1.2fr 90px;
+      gap: 24px; padding: 28px 12px;
+      border-bottom: 1px solid rgba(255,255,255,0.18);
+      align-items: center; text-align: left;
+    }
+    .shade-no {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 15px; color: #0A0A0A; letter-spacing: 0.18em;
+    }
+    .prod-block.dark .shade-no { color: #FFFFFF; }
+    .shade-name {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 19px; color: #0A0A0A; letter-spacing: 0.01em;
+    }
+    .shade-en {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 13px; letter-spacing: 0.18em; color: rgba(10,10,10,0.55);
+      margin-top: 4px; text-transform: uppercase;
+    }
+    .shade-desc {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 13px; color: rgba(10,10,10,0.65); line-height: 1.7;
+    }
+    .shade-swatch {
+      width: 56px; height: 56px; border-radius: 50%;
+      border: 1px solid rgba(10,10,10,0.1);
+      justify-self: end;
+    }
+    .prod-block.dark .shade-list { border-top-color: rgba(255,255,255,0.32); }
+    .prod-block.dark .shade-row { border-bottom-color: rgba(255,255,255,0.18); }
+    .prod-block.dark .shade-name { color: #F5F1EA; }
+    .prod-block.dark .shade-desc { color: rgba(245,241,234,0.65); }
+    .prod-block.dark .shade-en { color: rgba(245,241,234,0.45); }
+    .prod-block.dark .shade-swatch { border-color: rgba(245,241,234,0.12); }
+
+    /* TWO-COLUMN image pair */
+    .img-pair {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 4px;
+    }
+    .img-pair img { width: 100%; height: auto; display: block; }
+
+    /* Model gallery */
+    .model-pair {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 4px;
+    }
+    .model-pair img { width: 100%; height: auto; }
+
+    /* Lifestyle 3-up */
+    .life-grid {
+      display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 4px;
+    }
+    .life-grid img { width: 100%; height: auto; }
+
+    /* CLEAN BEAUTY cert grid */
+    .clean-grid {
+      display: grid; grid-template-columns: repeat(6, 1fr);
+      gap: 14px; max-width: 880px; margin: 60px auto 0;
+    }
+    .clean-card {
+      border: 1px solid rgba(255,255,255,0.28);
+      padding: 28px 10px; text-align: center;
+      background: rgba(245,241,234,0.04);
+    }
+    .clean-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 14px; color: #FFFFFF;
+      letter-spacing: 0.14em; text-transform: uppercase;
+    }
+    .clean-desc {
+      font-size: 10px; color: rgba(245,241,234,0.6);
+      letter-spacing: 0.05em; margin-top: 8px; line-height: 1.5;
+    }
+
+    /* INGREDIENT spec */
+    .spec-grid {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 60px; max-width: 920px; margin: 80px auto 0;
+      text-align: left;
+    }
+    .spec-item h4 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 18px; color: #FFFFFF; letter-spacing: 0.14em;
+      margin: 0 0 14px; text-transform: uppercase;
+    }
+    .spec-item p {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 14px; color: rgba(245,241,234,0.78);
+      line-height: 1.85; margin: 0;
+    }
+
+    /* HOW TO LOOK 3-up */
+    .look-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 28px; max-width: 1100px; margin: 60px auto 0;
+    }
+    .look-card { text-align: center; }
+    .look-card img { width: 100%; height: auto; display: block; }
+    .look-card .look-num {
+      font-family: 'Cormorant Garamond', serif;
+      color: #0A0A0A; font-size: 13px; letter-spacing: 0.32em;
+      margin-top: 22px; display: block;
+    }
+    .look-card .look-name {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 20px; margin: 8px 0 12px; color: #0A0A0A;
+    }
+    .look-card .look-desc {
+      font-size: 12.5px; color: rgba(10,10,10,0.65); line-height: 1.7;
+    }
+
+    /* AWARDS */
+    .awards-grid {
+      display: grid; grid-template-columns: repeat(2, 1fr);
+      gap: 22px; max-width: 880px; margin: 60px auto 0;
+    }
+    .award-card {
+      border: 1px solid rgba(255,255,255,0.28);
+      padding: 38px 28px; text-align: left;
+      background: rgba(245,241,234,0.03);
+    }
+    .award-year {
+      font-family: 'Cormorant Garamond', serif;
+      color: #FFFFFF; font-size: 13px; letter-spacing: 0.32em;
+      margin-bottom: 10px;
+    }
+    .award-name {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 17px; color: #F5F1EA;
+      margin-bottom: 12px; letter-spacing: 0.01em;
+    }
+    .award-desc {
+      font-size: 12.5px; color: rgba(245,241,234,0.6); line-height: 1.75;
+      margin: 0;
+    }
+
+    /* PRESS */
+    .press-grid {
+      display: grid; grid-template-columns: repeat(2, 1fr);
+      gap: 22px; max-width: 920px; margin: 60px auto 0;
+    }
+    .press-card {
+      padding: 36px 30px; text-align: left;
+      border-left: 1px solid rgba(255,255,255,0.32);
+    }
+    .press-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 14px; color: #FFFFFF;
+      letter-spacing: 0.32em; margin-bottom: 16px;
+    }
+    .press-quote {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 16px; color: #F5F1EA;
+      line-height: 1.85; margin: 0; font-weight: 300;
+    }
+
+    /* REVIEW cards */
+    .review-grid {
+      display: grid; grid-template-columns: repeat(2, 1fr);
+      gap: 28px; max-width: 1080px; margin: 60px auto 0;
+    }
+    .review-card {
+      background: rgba(245,241,234,0.04);
+      border: 1px solid rgba(255,255,255,0.18);
+    }
+    .review-card img { width: 100%; height: auto; display: block; }
+    .review-body { padding: 32px 28px 36px; text-align: left; }
+    .review-stars {
+      color: #FFFFFF; font-size: 16px; letter-spacing: 0.18em;
+      margin-bottom: 14px; font-family: 'Cormorant Garamond', serif;
+    }
+    .review-quote {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 14.5px; color: #F5F1EA; line-height: 1.85;
+      margin: 0 0 22px; font-weight: 300;
+    }
+    .review-author {
+      font-size: 11.5px; letter-spacing: 0.16em;
+      color: rgba(245,241,234,0.55);
+      font-family: 'Cormorant Garamond', serif;
+    }
+
+    /* GIFT BOX section */
+    .gift-section { background: #000000; color: #F5F1EA; padding: 0; }
+    .gift-section .gift-img { display: block; }
+    .gift-section .gift-img img { width: 100%; height: auto; }
+    .gift-section .gift-text {
+      padding: 130px 40px; text-align: center;
+    }
+    .gift-section .gift-text .sec-title { color: #F5F1EA; }
+    .gift-section .gift-text .sec-body { color: rgba(245,241,234,0.78); margin: 0 auto; }
+
+    /* FULL HERO with caption */
+    .full-hero { position: relative; }
+    .full-hero img { width: 100%; }
+    .full-hero-cap {
+      position: absolute; bottom: 80px; left: 80px;
+      color: #F5F1EA; max-width: 480px;
+    }
+    .full-hero-cap .en-label { color: #FFFFFF; }
+    .full-hero-cap-title {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 30px; font-weight: 400;
+      line-height: 1.5; letter-spacing: -0.005em;
+    }
+
+    /* CTA FINAL */
+    .cta-section {
+      background: #000000; color: #F5F1EA;
+      padding: 0;
+    }
+    .cta-img img { width: 100%; }
+    .cta-text {
+      padding: 140px 40px; text-align: center;
+    }
+    .cta-text .sec-title { color: #F5F1EA; font-size: 44px; }
+    .cta-text .sec-body { color: rgba(245,241,234,0.78); margin: 0 auto; max-width: 580px; }
+    .cta-button {
+      display: inline-block; margin-top: 50px;
+      padding: 22px 64px;
+      border: 1px solid #FFFFFF;
+      color: #FFFFFF; text-decoration: none;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 14px; letter-spacing: 0.32em;
+      text-transform: uppercase;
+      transition: all 0.3s ease;
+    }
+    .cta-button:hover {
+      background: #FFFFFF; color: #000000;
+    }
+
+    /* TIMELINE / MISSION line */
+    .mission-line {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic; font-weight: 300;
+      font-size: 22px; line-height: 1.75;
+      color: rgba(245,241,234,0.85);
+      max-width: 720px; margin: 0 auto;
+      letter-spacing: 0.01em;
+    }
+
+    /* Brand wordmark display */
+    .brand-mark {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 34px; letter-spacing: 0.34em;
+      color: #FFFFFF; font-weight: 400;
+      margin-bottom: 14px;
+    }
+    .brand-mark-ko {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 14px; letter-spacing: 0.4em;
+      color: rgba(245,241,234,0.6);
+    }
+
+    /* TIMELINE */
+    .timeline-list { max-width: 760px; margin: 60px auto 0; }
+    .timeline-row {
+      display: grid; grid-template-columns: 110px 1fr;
+      gap: 36px; padding: 32px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.18);
+      align-items: baseline;
+    }
+    .timeline-row:last-child { border-bottom: none; }
+    .timeline-year {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 24px; color: #FFFFFF; letter-spacing: 0.04em;
+    }
+    .timeline-name {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 19px; color: #F5F1EA;
+      margin-bottom: 8px;
+    }
+    .timeline-desc {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 13px; color: rgba(245,241,234,0.65);
+      line-height: 1.85; margin: 0;
+    }
+
+    /* FAQ */
+    .faq-list { max-width: 760px; margin: 60px auto 0; }
+    .faq-item {
+      padding: 36px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.18);
+    }
+    .faq-q {
+      display: flex; gap: 22px; align-items: baseline;
+      font-family: 'Noto Serif KR', serif;
+      font-size: 17px; color: #0A0A0A;
+      margin-bottom: 16px; letter-spacing: -0.005em;
+    }
+    .faq-q-mark {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 22px; color: #0A0A0A; letter-spacing: 0.04em;
+      flex-shrink: 0;
+    }
+    .faq-a {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 14px; font-weight: 300;
+      color: rgba(10,10,10,0.72);
+      line-height: 1.95; margin: 0 0 0 44px;
+    }
+
+    /* Sustainability columns */
+    .susta-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 36px; max-width: 1000px; margin: 60px auto 0;
+      text-align: left;
+    }
+    .susta-card {
+      padding: 36px 28px;
+      border-top: 2px solid #FFFFFF;
+    }
+    .susta-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 28px; color: #FFFFFF; letter-spacing: 0.04em;
+      margin-bottom: 14px;
+    }
+    .susta-name {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 17px; color: #F5F1EA;
+      margin-bottom: 14px; letter-spacing: 0.01em;
+    }
+    .susta-desc {
+      font-size: 13px; color: rgba(245,241,234,0.65);
+      line-height: 1.85; margin: 0;
+    }
+
+    /* MOBILE */
+    @media (max-width: 768px) {
+      .brand-open, .hook, .sec-ivory, .sec-charcoal, .sec-deepblack, .sec-nude { padding: 90px 24px; }
+      .prod-block, .prod-block.dark, .prod-block.nude { padding: 80px 24px; }
+      .cat-divider { padding: 70px 24px; }
+      .cat-divider .cat-name { font-size: 42px; }
+      .gift-section .gift-text { padding: 70px 24px; }
+      .cta-text { padding: 80px 24px; }
+      .sec-title { font-size: 26px; }
+      .cta-text .sec-title { font-size: 30px; }
+      .hook .hook-line { font-size: 22px; }
+
+      .mission-stats { grid-template-columns: 1fr 1fr; }
+      .mission-stat { border-right: none; border-bottom: 1px solid rgba(255,255,255,0.18); }
+      .mission-stat:nth-child(odd) { border-right: 1px solid rgba(255,255,255,0.18); }
+      .mission-stat:nth-child(n+3) { border-bottom: none; }
+
+      .shade-row { grid-template-columns: 50px 1fr 60px; gap: 12px; padding: 20px 6px; }
+      .shade-desc { display: none; }
+      .shade-swatch { width: 40px; height: 40px; }
+
+      .img-pair, .model-pair, .life-grid { grid-template-columns: 1fr; gap: 4px; }
+
+      .clean-grid { grid-template-columns: 1fr 1fr 1fr; gap: 10px; }
+      .spec-grid { grid-template-columns: 1fr; gap: 32px; }
+      .look-grid { grid-template-columns: 1fr; gap: 20px; }
+      .awards-grid, .press-grid, .review-grid { grid-template-columns: 1fr; gap: 14px; }
+
+      .full-hero-cap { bottom: 24px; left: 24px; right: 24px; }
+      .full-hero-cap-title { font-size: 20px; }
+
+      .timeline-row { grid-template-columns: 70px 1fr; gap: 18px; padding: 24px 0; }
+      .timeline-year { font-size: 18px; }
+      .susta-grid { grid-template-columns: 1fr; gap: 24px; }
+      .faq-q { font-size: 15px; gap: 14px; }
+      .faq-a { margin-left: 30px; font-size: 13px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ① HERO TYPOGRAPHY -->
+  <section class="hero">
+    <img src="images/hero_typography.jpg" alt="GOYO 고요 — 조용한 색의 힘">
+  </section>
+
+  <!-- ② BRAND OPENING -->
+  <section class="brand-open">
+    <span class="en-label">GOYO · 고요</span>
+    <h2 class="sec-title">조용한 색의 힘</h2>
+    <span class="gold-divider"></span>
+    <p class="sec-body">
+      과시하지 않아도 시선이 머문다. 외치지 않아도 기억된다.
+      <br>고요는 과한 색이 사라진 자리에 남는, 정확히 당신의 결을 찾아내는 색입니다.
+    </p>
+  </section>
+
+  <!-- ③ HOOK -->
+  <section class="hook">
+    <p class="hook-line">
+      가장 진한 색은<br>
+      <em>가장 조용한 사람</em> 위에 머문다.
+    </p>
+  </section>
+
+  <!-- ④ FULL LINE OVERVIEW -->
+  <section class="full-img">
+    <img src="images/line_overview.jpg" alt="GOYO 풀라인 컬렉션 플랫레이">
+  </section>
+
+  <!-- ⑤ MISSION + 4 STAT -->
+  <section class="sec-deepblack">
+    <div class="mission-block">
+      <span class="en-label center">THE GOYO PROMISE</span>
+      <h2 class="sec-title center">한 가지 약속, 네 개의 기준</h2>
+      <span class="gold-divider"></span>
+      <p class="sec-body center">
+        20년 K-뷰티 R&D 노하우와 클린 뷰티 기준이 만나는 곳.
+        고요는 모든 색에 같은 책임을 적용합니다.
+      </p>
+      <div class="mission-stats">
+        <div class="mission-stat">
+          <div class="stat-num">100%</div>
+          <div class="stat-label">VEGAN<br>FORMULATED</div>
+        </div>
+        <div class="mission-stat">
+          <div class="stat-num">7</div>
+          <div class="stat-label">FREE<br>HARMFUL INGREDIENTS</div>
+        </div>
+        <div class="mission-stat">
+          <div class="stat-num">12</div>
+          <div class="stat-label">HOUR<br>WEAR-TIME</div>
+        </div>
+        <div class="mission-stat">
+          <div class="stat-num">0</div>
+          <div class="stat-label">ANIMAL<br>TESTING</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑤-2 TIMELINE -->
+  <section class="sec-charcoal">
+    <div class="sec-narrow center">
+      <span class="en-label center">JOURNEY · 2019—2026</span>
+      <h2 class="sec-title center">조용히, 7년의 결을 만들었습니다</h2>
+      <span class="gold-divider"></span>
+      <p class="sec-body center">
+        한 가지 색을 만드는 데에도 평균 14개월. 한 번의 출시까지 평균 386회의 시제품.
+        고요는 빠르게 출시하지 않고, 정확히 출시합니다.
+      </p>
+    </div>
+    <div class="timeline-list">
+      <div class="timeline-row">
+        <div class="timeline-year">2019</div>
+        <div>
+          <div class="timeline-name">FOUNDATION</div>
+          <p class="timeline-desc">서울에서 GOYO 설립. 한국 화장품 R&D 20년차 연구원 5인이 모여 "조용한 색의 힘"을 슬로건으로 시작.</p>
+        </div>
+      </div>
+      <div class="timeline-row">
+        <div class="timeline-year">2021</div>
+        <div>
+          <div class="timeline-name">FIRST FORMULA</div>
+          <p class="timeline-desc">386회의 시제품 끝에 사일런트 벨벳 립스틱 첫 포뮬러 완성. 한국인 피부톤 데이터베이스 1,200명 분석을 거친 5색 첫 발색.</p>
+        </div>
+      </div>
+      <div class="timeline-row">
+        <div class="timeline-year">2022</div>
+        <div>
+          <div class="timeline-name">CLEAN CERTIFIED</div>
+          <p class="timeline-desc">한국비건인증원·EWG·CGMP 등 6개 인증 동시 취득. 7-Free 무첨가 포뮬레이션 표준 확립.</p>
+        </div>
+      </div>
+      <div class="timeline-row">
+        <div class="timeline-year">2024</div>
+        <div>
+          <div class="timeline-name">FULL LINE</div>
+          <p class="timeline-desc">립·아이·블러셔·베이스 풀라인 런칭. iF 디자인 어워드, 클린뷰티 어워드 1위.</p>
+        </div>
+      </div>
+      <div class="timeline-row">
+        <div class="timeline-year">2026</div>
+        <div>
+          <div class="timeline-name">SILENT EDITION</div>
+          <p class="timeline-desc">사일런트 에디션 기프트 컬렉션 출시. 7년의 결을 한 박스 안에 정확히 담은 GOYO의 첫 큐레이션.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑥ HOOK IMAGE -->
+  <section class="full-img">
+    <img src="images/hook_image.jpg" alt="GOYO 시그니처 립스틱">
+  </section>
+
+  <!-- ⑦ BRAND MOOD STORY -->
+  <section class="sec-charcoal">
+    <div class="sec-narrow center">
+      <span class="en-label center">PHILOSOPHY · 철학</span>
+      <h2 class="sec-title center">색은 침묵 위에 더 선명해진다</h2>
+      <span class="gold-divider"></span>
+      <p class="sec-body center">
+        고요는 자극으로 시선을 사는 색을 만들지 않습니다.
+        한 톤이 다른 톤을 가리지 않고, 한 사람의 결이 색에 묻히지 않는,
+        그런 색의 자리를 정확히 찾아드립니다.
+      </p>
+      <p class="mission-line" style="margin-top: 60px">
+        "Color, in its quietest form, is the loudest declaration of self."
+      </p>
+    </div>
+  </section>
+
+  <!-- ⑧ MOOD IMAGE -->
+  <section class="full-img">
+    <img src="images/brand_mood.jpg" alt="GOYO 브랜드 무드">
+  </section>
+
+  <!-- ===================== LIP ===================== -->
+
+  <!-- ⑨ CATEGORY DIVIDER LIP -->
+  <section class="cat-divider">
+    <span class="cat-num">CHAPTER 01</span>
+    <h2 class="cat-name">LIP</h2>
+    <div class="cat-ko">립 컬렉션</div>
+  </section>
+
+  <!-- ⑩ LIP HERO -->
+  <section class="full-img">
+    <img src="images/lip_hero.jpg" alt="GOYO 립스틱 5색 컬렉션">
+  </section>
+
+  <!-- ⑪ LIP INTRO -->
+  <section class="prod-block">
+    <span class="en-label">SILENT VELVET LIPSTICK · 9G</span>
+    <h2 class="sec-title">한 결을 그어, 한 톤을 완성한다</h2>
+    <span class="gold-divider"></span>
+    <p class="sec-body center">
+      카멜리아 시드 오일과 시어 버터가 만든 새틴 벨벳 텍스처.
+      한 번의 도포로 균일하게 안착되며, 12시간 동안 마르지 않는 컴포트 핏.
+    </p>
+    <div class="prod-img-wrap">
+      <img src="images/lip_swatch_grid.jpg" alt="5색 립스틱 스와치 그리드">
+    </div>
+  </section>
+
+  <!-- ⑫ LIP SHADE LIST -->
+  <section class="prod-block dark">
+    <span class="en-label">5 SHADES · 5가지의 결</span>
+    <h2 class="sec-title">조용한 다섯 개의 색</h2>
+    <span class="gold-divider"></span>
+    <div class="shade-list">
+      <div class="shade-row">
+        <div class="shade-no">№ 01</div>
+        <div>
+          <div class="shade-name">설(雪)</div>
+          <div class="shade-en">SHEER PINK NUDE</div>
+        </div>
+        <div class="shade-desc">맑게 비치는 첫눈의 분홍. 입술 본연의 결을 그대로 살리는 가장 자연스러운 누드.</div>
+        <div class="shade-swatch" style="background:#E8C4BA"></div>
+      </div>
+      <div class="shade-row">
+        <div class="shade-no">№ 02</div>
+        <div>
+          <div class="shade-name">담(淡)</div>
+          <div class="shade-en">CINNAMON NUDE</div>
+        </div>
+        <div class="shade-desc">따뜻한 시나몬 누드. 한국인의 피부톤에 가장 정확하게 머무는 데일리 시그니처.</div>
+        <div class="shade-swatch" style="background:#C58E6E"></div>
+      </div>
+      <div class="shade-row">
+        <div class="shade-no">№ 03</div>
+        <div>
+          <div class="shade-name">토(土)</div>
+          <div class="shade-en">TERRACOTTA BROWN</div>
+        </div>
+        <div class="shade-desc">흙의 깊이를 닮은 테라코타 브라운. 무게감 있는 이브닝 메이크업의 중심.</div>
+        <div class="shade-swatch" style="background:#8C5A47"></div>
+      </div>
+      <div class="shade-row">
+        <div class="shade-no">№ 04</div>
+        <div>
+          <div class="shade-name">홍(紅)</div>
+          <div class="shade-en">MUTED BRICK RED</div>
+        </div>
+        <div class="shade-desc">새벽 단청에서 길어 올린 차분한 벽돌빛 레드. 오랜 시간 한 사람의 색이 되는 톤.</div>
+        <div class="shade-swatch" style="background:#9B3F3A"></div>
+      </div>
+      <div class="shade-row">
+        <div class="shade-no">№ 05</div>
+        <div>
+          <div class="shade-name">묵(墨)</div>
+          <div class="shade-en">DEEP WINE PLUM</div>
+        </div>
+        <div class="shade-desc">먹빛 위에 와인이 번진 듯한 깊은 자두빛. 가장 조용한 자리에서 가장 또렷하게 빛나는 색.</div>
+        <div class="shade-swatch" style="background:#5A2330"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑬ LIP SWATCH ON ARM -->
+  <section class="full-img">
+    <img src="images/lip_5_colors.jpg" alt="5색 립스틱 팔 스와치">
+  </section>
+
+  <!-- ⑭ LIP MACRO + TEXTURE PAIR -->
+  <section class="img-pair">
+    <img src="images/lip_macro.jpg" alt="립스틱 불릿 매크로">
+    <img src="images/lip_texture.jpg" alt="립스틱 크림 텍스처">
+  </section>
+
+  <!-- ⑮ LIP TEXTURE COPY -->
+  <section class="prod-block">
+    <span class="en-label">SILENT VELVET TEXTURE</span>
+    <h2 class="sec-title">머무는 결, 마르지 않는 시간</h2>
+    <span class="gold-divider"></span>
+    <p class="sec-body center">
+      오일·왁스·파우더의 황금 비율을 새로 설계한 새틴 벨벳 포뮬러.
+      한 호흡에 균일하게 안착되어 12시간 동안 갈라지지 않습니다.
+      입술에서 느껴지는 건 화장품이 아닌, 색 그 자체입니다.
+    </p>
+  </section>
+
+  <!-- ⑯ LIP MODEL PAIR -->
+  <section class="model-pair">
+    <img src="images/lip_model_nude.jpg" alt="누드 립 모델">
+    <img src="images/lip_model_red.jpg" alt="레드 립 모델">
+  </section>
+
+  <!-- ⑰ LIP PACKAGING DETAIL -->
+  <section class="prod-block dark">
+    <span class="en-label">PACKAGING</span>
+    <h2 class="sec-title">손에 잡히는 무게 — 32g 알루미늄 케이스</h2>
+    <span class="gold-divider"></span>
+    <p class="sec-body center">
+      차콜 무광 알루미늄 바디, 샴페인 골드 링, 캡 상단에 음각된 작은 GOYO.
+      손끝에 머무는 차가운 무게가 색을 더 진중하게 만듭니다.
+    </p>
+    <div class="prod-img-wrap">
+      <img src="images/lip_packaging.jpg" alt="립스틱 패키지 디테일">
+    </div>
+  </section>
+
+  <!-- ===================== EYE ===================== -->
+
+  <!-- ⑱ CATEGORY DIVIDER EYE -->
+  <section class="cat-divider">
+    <span class="cat-num">CHAPTER 02</span>
+    <h2 class="cat-name">EYE</h2>
+    <div class="cat-ko">아이 컬렉션</div>
+  </section>
+
+  <!-- ⑲ EYE HERO -->
+  <section class="full-img">
+    <img src="images/eye_hero.jpg" alt="GOYO 아이섀도우 팔레트 히어로">
+  </section>
+
+  <!-- ⑳ EYE INTRO -->
+  <section class="prod-block">
+    <span class="en-label">QUARTET PALETTE · 6.4G</span>
+    <h2 class="sec-title">네 가지 결로 그리는 깊이</h2>
+    <span class="gold-divider"></span>
+    <p class="sec-body center">
+      매트와 시머가 한 팔레트에. 데일리부터 저녁의 무드까지,
+      한국 여성 피부톤에 정확히 안착하는 4가지 음영. 가루날림 없는 프레스드 벨벳 포뮬러.
+    </p>
+    <div class="prod-img-wrap">
+      <img src="images/eye_palette_top.jpg" alt="아이섀도우 팔레트 탑뷰">
+    </div>
+  </section>
+
+  <!-- ㉑ EYE SHADE LIST -->
+  <section class="prod-block nude">
+    <span class="en-label">4 SHADES</span>
+    <h2 class="sec-title">고요의 음영</h2>
+    <span class="gold-divider"></span>
+    <div class="shade-list">
+      <div class="shade-row">
+        <div class="shade-no">№ 01</div>
+        <div>
+          <div class="shade-name">백(白)</div>
+          <div class="shade-en">IVORY SHIMMER</div>
+        </div>
+        <div class="shade-desc">한 톤 위에 얹는 가장 미세한 빛. 눈동자 안쪽 코너의 광채를 만드는 베이스.</div>
+        <div class="shade-swatch" style="background:#EBDFCB"></div>
+      </div>
+      <div class="shade-row">
+        <div class="shade-no">№ 02</div>
+        <div>
+          <div class="shade-name">담(澹)</div>
+          <div class="shade-en">SOFT TAUPE MATTE</div>
+        </div>
+        <div class="shade-desc">한국인 음영을 정확히 잡아내는 토프. 쌍꺼풀의 결을 자연스럽게 살리는 데일리 음영.</div>
+        <div class="shade-swatch" style="background:#9D8470"></div>
+      </div>
+      <div class="shade-row">
+        <div class="shade-no">№ 03</div>
+        <div>
+          <div class="shade-name">동(銅)</div>
+          <div class="shade-en">BRONZE SHIMMER</div>
+        </div>
+        <div class="shade-desc">청동의 부드러운 광택. 무게감 있는 깊이감을 더하는 미디엄 시머.</div>
+        <div class="shade-swatch" style="background:#7A5236"></div>
+      </div>
+      <div class="shade-row">
+        <div class="shade-no">№ 04</div>
+        <div>
+          <div class="shade-name">묵(墨)</div>
+          <div class="shade-en">CHARCOAL MATTE</div>
+        </div>
+        <div class="shade-desc">먹의 깊이. 아이라인 대용으로도, 스모키 마무리로도 쓰는 가장 짙은 음영.</div>
+        <div class="shade-swatch" style="background:#0A0A0A"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ㉒ EYE SWATCH + MACRO PAIR -->
+  <section class="img-pair">
+    <img src="images/eye_swatches.jpg" alt="아이섀도우 4색 손등 스와치">
+    <img src="images/eye_macro.jpg" alt="아이섀도우 매크로 텍스처">
+  </section>
+
+  <!-- ㉓ MASCARA -->
+  <section class="prod-block dark">
+    <span class="en-label">SILENT DEFINITION MASCARA · 7ML</span>
+    <h2 class="sec-title">짙되, 무겁지 않은 한 줄</h2>
+    <span class="gold-divider"></span>
+    <p class="sec-body center">
+      파이버를 줄이고 폴리머를 정교하게 설계한 라이트웨이트 마스카라.
+      길이는 또렷하게, 무게는 사라지게. 24시간 컬·뭉침 없음.
+    </p>
+    <div class="prod-img-wrap" style="max-width: 720px">
+      <img src="images/mascara_hero.jpg" alt="마스카라 히어로">
+    </div>
+  </section>
+
+  <!-- ㉔ EYE MODEL PAIR -->
+  <section class="model-pair">
+    <img src="images/eye_model_day.jpg" alt="데이타임 아이 룩">
+    <img src="images/eye_model_night.jpg" alt="이브닝 스모키 룩">
+  </section>
+
+  <!-- ===================== CHEEK ===================== -->
+
+  <!-- ㉕ CATEGORY DIVIDER CHEEK -->
+  <section class="cat-divider">
+    <span class="cat-num">CHAPTER 03</span>
+    <h2 class="cat-name">CHEEK</h2>
+    <div class="cat-ko">블러셔 컬렉션</div>
+  </section>
+
+  <!-- ㉖ CHEEK HERO -->
+  <section class="full-img">
+    <img src="images/cheek_hero.jpg" alt="GOYO 블러셔 트리오">
+  </section>
+
+  <!-- ㉗ CHEEK INTRO + SHADES -->
+  <section class="prod-block">
+    <span class="en-label">SILENT FLUSH BLUSH · 4.5G</span>
+    <h2 class="sec-title">화하지 않게, 밝히는 한 결</h2>
+    <span class="gold-divider"></span>
+    <p class="sec-body center">
+      혈색이 비치는 자리에 한 톤을 더하는 새틴 매트 블러셔. 엠보싱된 꽃잎 디테일과
+      네팔산 카오린 베이스로 가루 날림 없이 균일하게 안착됩니다.
+    </p>
+    <div class="prod-img-wrap" style="max-width: 720px">
+      <img src="images/cheek_open.jpg" alt="블러셔 단일 클로즈업">
+    </div>
+    <div class="shade-list">
+      <div class="shade-row">
+        <div class="shade-no">№ 01</div>
+        <div>
+          <div class="shade-name">설장미(雪薔薇)</div>
+          <div class="shade-en">DUSTY ROSE</div>
+        </div>
+        <div class="shade-desc">차가운 결을 가진 분홍. 한국인 쿨톤 피부의 결을 가장 자연스럽게 살리는 시그니처.</div>
+        <div class="shade-swatch" style="background:#D9A4A2"></div>
+      </div>
+      <div class="shade-row">
+        <div class="shade-no">№ 02</div>
+        <div>
+          <div class="shade-name">홍시(紅柹)</div>
+          <div class="shade-en">PEACH CORAL</div>
+        </div>
+        <div class="shade-desc">잘 익은 홍시의 따뜻함. 가장 많은 한국인의 피부에 가장 잘 어울리는 데일리 코랄.</div>
+        <div class="shade-swatch" style="background:#E2967C"></div>
+      </div>
+      <div class="shade-row">
+        <div class="shade-no">№ 03</div>
+        <div>
+          <div class="shade-name">토석(土石)</div>
+          <div class="shade-en">EARTHY TERRACOTTA</div>
+        </div>
+        <div class="shade-desc">흙과 돌의 무게가 담긴 따뜻한 테라코타. 컨투어와 블러셔의 경계에서 음영을 만드는 톤.</div>
+        <div class="shade-swatch" style="background:#A86A4F"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ㉘ CHEEK SWATCH + TEXTURE PAIR -->
+  <section class="img-pair">
+    <img src="images/cheek_swatch.jpg" alt="블러셔 3색 스와치">
+    <img src="images/cheek_texture.jpg" alt="블러셔 파우더 텍스처">
+  </section>
+
+  <!-- ㉙ CHEEK MODEL -->
+  <section class="full-img">
+    <img src="images/cheek_model.jpg" alt="블러셔 모델 룩">
+  </section>
+
+  <!-- ===================== BASE ===================== -->
+
+  <!-- ㉚ CATEGORY DIVIDER BASE -->
+  <section class="cat-divider">
+    <span class="cat-num">CHAPTER 04</span>
+    <h2 class="cat-name">BASE</h2>
+    <div class="cat-ko">베이스 컬렉션</div>
+  </section>
+
+  <!-- ㉛ BASE HERO -->
+  <section class="full-img">
+    <img src="images/base_hero.jpg" alt="GOYO 쿠션 + 프라이머">
+  </section>
+
+  <!-- ㉜ BASE INTRO -->
+  <section class="prod-block dark">
+    <span class="en-label">SILENT GLOW DUO · CUSHION + PRIMER</span>
+    <h2 class="sec-title">덮지 않고, 결을 정돈하는 베이스</h2>
+    <span class="gold-divider"></span>
+    <p class="sec-body center">
+      한국인의 결을 가장 잘 아는 두 단계. 모공을 메우는 무광 프라이머,
+      촉촉함을 잠그는 사틴 글로우 쿠션. 색을 위한 캔버스를 정확하게 만듭니다.
+    </p>
+  </section>
+
+  <!-- ㉝ CUSHION OPEN + TEXTURE PAIR -->
+  <section class="img-pair">
+    <img src="images/cushion_open.jpg" alt="쿠션 파운데이션 오픈">
+    <img src="images/cushion_texture.jpg" alt="쿠션 텍스처 매크로">
+  </section>
+
+  <!-- ㉞ BASE MODEL -->
+  <section class="full-img">
+    <img src="images/base_model.jpg" alt="GOYO 쿠션 결 모델샷">
+  </section>
+
+  <!-- ===================== TRANSFORMATION ===================== -->
+
+  <!-- ㉟ BEFORE / AFTER -->
+  <section class="prod-block nude">
+    <span class="en-label">BEFORE · AFTER</span>
+    <h2 class="sec-title">색이 머무는 자리, 사람이 또렷해진다</h2>
+    <span class="gold-divider"></span>
+    <p class="sec-body center">
+      덮어 가리는 메이크업이 아닌, 결을 정돈해 드러내는 메이크업.
+      한 사람이 가진 본래의 윤곽을 색이 가장 정확히 따라갑니다.
+    </p>
+    <div class="prod-img-wrap" style="max-width: 980px">
+      <img src="images/before_after.jpg" alt="비포 애프터 비교">
+    </div>
+  </section>
+
+  <!-- ===================== INGREDIENT ===================== -->
+
+  <!-- ㊱ INGREDIENT MACRO -->
+  <section class="full-img">
+    <img src="images/ingredient_macro.jpg" alt="GOYO 핵심 식물 원료">
+  </section>
+
+  <!-- ㊲ INGREDIENT SPEC -->
+  <section class="sec-charcoal">
+    <div class="sec-narrow center">
+      <span class="en-label center">CLEAN FORMULATION</span>
+      <h2 class="sec-title center">자연에서 길어 올린, 정제된 결</h2>
+      <span class="gold-divider"></span>
+      <p class="sec-body center">
+        20년 한국 화장품 R&D 노하우와 식물 원료의 결을 그대로 살리는 저온 추출 공법.
+        피부 자극원은 빼고, 결을 살리는 성분만 남깁니다.
+      </p>
+    </div>
+    <div class="spec-grid">
+      <div class="spec-item">
+        <h4>CAMELLIA SEED OIL · 동백씨 오일</h4>
+        <p>제주 자생 동백나무 씨앗에서 저온 압착으로 추출한 오메가-9 풍부 오일. 입술과 피부 결의 수분층을 12시간 잠가 갈라짐을 막습니다.</p>
+      </div>
+      <div class="spec-item">
+        <h4>GREEN TEA EXTRACT · 녹차 추출물</h4>
+        <p>보성 유기농 녹차잎의 카테킨이 자유라디칼을 진정시키는 항산화 베이스. 색이 머무는 동안 피부의 결을 함께 보호합니다.</p>
+      </div>
+      <div class="spec-item">
+        <h4>KOREAN MUGWORT · 강화 약쑥</h4>
+        <p>강화도 자생 약쑥의 진정 추출물. 민감한 피부의 붉은 자극을 가라앉히며, 메이크업의 무게를 가볍게 만듭니다.</p>
+      </div>
+      <div class="spec-item">
+        <h4>HYALURONIC COMPLEX · 5중 히알루론</h4>
+        <p>분자 크기를 다섯 단계로 설계한 히알루론산 복합체. 표피부터 진피까지 단계별 수분 보유, 메이크업이 들뜨지 않게 잡아줍니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ㊳ INGREDIENT LAB -->
+  <section class="full-img">
+    <img src="images/ingredient_lab.jpg" alt="GOYO 연구실 — 클린 포뮬레이션">
+  </section>
+
+  <!-- ㊴ CLEAN BEAUTY CERTS -->
+  <section class="sec-deepblack">
+    <div class="sec-narrow center">
+      <span class="en-label center">CLEAN BEAUTY · 7-FREE</span>
+      <h2 class="sec-title center">빼고, 또 빼서 — 7가지 무첨가</h2>
+      <span class="gold-divider"></span>
+      <p class="sec-body center">
+        파라벤·인공향료·실리콘·미네랄오일·동물성원료·합성색소·알코올.
+        피부에 머무는 시간 동안 자극이 될 수 있는 모든 성분을 빼냈습니다.
+      </p>
+    </div>
+    <div class="prod-img-wrap" style="max-width: 1080px; margin-top: 60px">
+      <img src="images/clean_beauty_certs.jpg" alt="클린뷰티 인증 디스플레이">
+    </div>
+    <div class="clean-grid">
+      <div class="clean-card">
+        <div class="clean-name">VEGAN</div>
+        <div class="clean-desc">한국비건<br>인증원 등록</div>
+      </div>
+      <div class="clean-card">
+        <div class="clean-name">CRUELTY<br>FREE</div>
+        <div class="clean-desc">동물실험<br>전면 무</div>
+      </div>
+      <div class="clean-card">
+        <div class="clean-name">DERMA<br>TESTED</div>
+        <div class="clean-desc">피부과<br>임상 완료</div>
+      </div>
+      <div class="clean-card">
+        <div class="clean-name">EWG<br>GREEN</div>
+        <div class="clean-desc">EWG 1~2등급<br>안전 성분</div>
+      </div>
+      <div class="clean-card">
+        <div class="clean-name">CLEAN<br>FORMULA</div>
+        <div class="clean-desc">7가지<br>유해성분 무</div>
+      </div>
+      <div class="clean-card">
+        <div class="clean-name">CGMP</div>
+        <div class="clean-desc">우수화장품<br>제조관리기준</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ㊴-2 SUSTAINABILITY -->
+  <section class="sec-charcoal">
+    <div class="sec-narrow center">
+      <span class="en-label center">SUSTAINABILITY · 지속가능성</span>
+      <h2 class="sec-title center">남기는 것까지 디자인합니다</h2>
+      <span class="gold-divider"></span>
+      <p class="sec-body center">
+        제품의 시작이 자연이라면, 제품의 끝도 자연이어야 합니다.
+        고요는 패키지 설계 단계부터 폐기 시점까지의 결을 함께 책임집니다.
+      </p>
+    </div>
+    <div class="susta-grid">
+      <div class="susta-card">
+        <div class="susta-num">01</div>
+        <div class="susta-name">REFILLABLE</div>
+        <p class="susta-desc">립스틱·블러셔·쿠션 모두 리필 모듈 설계. 외장 케이스는 평생 단 한 번만 구매하고, 컬러만 갈아 끼우는 구조입니다. 폐기물 평균 78% 감축.</p>
+      </div>
+      <div class="susta-card">
+        <div class="susta-num">02</div>
+        <div class="susta-name">RECYCLED ALU</div>
+        <p class="susta-desc">립스틱·마스카라 외장 알루미늄은 Post-Consumer Recycled 80% 비중. 재활용 알루미늄 단조 공정으로 신규 채광량 제로에 가깝게 운영합니다.</p>
+      </div>
+      <div class="susta-card">
+        <div class="susta-num">03</div>
+        <div class="susta-name">CARBON NEUTRAL</div>
+        <p class="susta-desc">생산·운송 전 과정의 탄소 배출량 산정 후, 한국 산림조합 중앙회와 함께 강원도 폐탄광 부지 식수 프로젝트를 통해 100% 상쇄합니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== HOW TO LOOK ===================== -->
+
+  <!-- ㊵ HOW TO APPLY 3 LOOKS -->
+  <section class="prod-block">
+    <span class="en-label">THREE LOOKS · 3가지의 결</span>
+    <h2 class="sec-title">하루의 세 결을, 같은 박스 안에서</h2>
+    <span class="gold-divider"></span>
+    <p class="sec-body center">
+      아침의 결, 저녁의 결, 그리고 침묵의 결.
+      한 컬렉션에서 만들어내는 GOYO의 시그니처 룩.
+    </p>
+    <div class="look-grid">
+      <div class="look-card">
+        <img src="images/look_day.jpg" alt="DAY 룩 — 아침의 결">
+        <span class="look-num">№ 01 · DAY</span>
+        <div class="look-name">아침의 결</div>
+        <p class="look-desc">담(淡) 립 + 백(白)·담(澹) 아이 + 홍시 블러셔. 빛이 머무는 자리에 색을 한 결만 얹는 데일리 룩.</p>
+      </div>
+      <div class="look-card">
+        <img src="images/look_evening.jpg" alt="EVENING 룩 — 저녁의 결">
+        <span class="look-num">№ 02 · EVENING</span>
+        <div class="look-name">저녁의 결</div>
+        <p class="look-desc">묵(墨) 립 + 동(銅)·묵(墨) 아이 + 토석 블러셔. 깊이의 톤이 한 사람의 무드를 정확하게 끌어내는 이브닝 룩.</p>
+      </div>
+      <div class="look-card">
+        <img src="images/look_signature.jpg" alt="SIGNATURE 룩 — 침묵의 결">
+        <span class="look-num">№ 03 · SIGNATURE</span>
+        <div class="look-name">침묵의 결</div>
+        <p class="look-desc">토(土) 립 + 백(白) 아이 + 설장미 블러셔. 색이 거의 보이지 않는 자리에서 사람이 가장 또렷해지는 GOYO의 시그니처.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== LIFESTYLE ===================== -->
+
+  <!-- ㊶ LIFESTYLE 3-UP -->
+  <section class="life-grid">
+    <img src="images/lifestyle_morning.jpg" alt="모닝 라이프스타일">
+    <img src="images/lifestyle_evening.jpg" alt="이브닝 라이프스타일">
+    <img src="images/lifestyle_handbag.jpg" alt="핸드백 에센셜">
+  </section>
+
+  <!-- ㊷ LIFESTYLE COPY -->
+  <section class="sec-charcoal">
+    <div class="sec-narrow center">
+      <span class="en-label center">LIVING WITH GOYO</span>
+      <h2 class="sec-title center">하루의 어떤 자리에든, 같은 결로</h2>
+      <span class="gold-divider"></span>
+      <p class="sec-body center">
+        화장대 위에서, 가방 안에서, 거울 앞에서 — 어디에 놓여도 어색하지 않은 무게.
+        고요는 일상의 모든 자리에서 같은 표정을 짓습니다.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===================== AWARDS / PRESS / REVIEWS ===================== -->
+
+  <!-- ㊸ AWARDS -->
+  <section class="sec-deepblack">
+    <div class="sec-narrow center">
+      <span class="en-label center">AWARDS · 어워드</span>
+      <h2 class="sec-title center">조용한 결이, 산업의 인정으로</h2>
+      <span class="gold-divider"></span>
+    </div>
+    <div class="awards-grid">
+      <div class="award-card">
+        <div class="award-year">2025</div>
+        <div class="award-name">ALLURE BEST OF BEAUTY · KOREA</div>
+        <p class="award-desc">올해의 베스트 립스틱 부문 그랑프리. "한국인의 결을 가장 잘 아는 색"이라는 심사평.</p>
+      </div>
+      <div class="award-card">
+        <div class="award-year">2025</div>
+        <div class="award-name">VOGUE BEAUTY OSCARS · GOLD</div>
+        <p class="award-desc">파운데이션 부문 골드. 사틴 글로우 쿠션의 자연스러운 결과 12시간 지속력 부문 만점.</p>
+      </div>
+      <div class="award-card">
+        <div class="award-year">2024</div>
+        <div class="award-name">iF DESIGN AWARD · WINNER</div>
+        <p class="award-desc">독일 iF 디자인 어워드 수상. 차콜·골드 미니멀 패키지의 지속가능성과 디테일에서 인정.</p>
+      </div>
+      <div class="award-card">
+        <div class="award-year">2024</div>
+        <div class="award-name">CLEAN BEAUTY AWARD · 1ST PLACE</div>
+        <p class="award-desc">한국 클린뷰티 어워드 1위. 7-Free 포뮬레이션과 비건 인증의 통합적 완성도.</p>
+      </div>
+    </div>
+    <div class="prod-img-wrap" style="max-width: 1080px; margin-top: 80px">
+      <img src="images/awards_display.jpg" alt="어워드 트로피 디스플레이">
+    </div>
+  </section>
+
+  <!-- ㊹ PRESS -->
+  <section class="sec-charcoal">
+    <div class="sec-narrow center">
+      <span class="en-label center">PRESS · 매체가 말하다</span>
+      <h2 class="sec-title center">에디터가 먼저 알아본 결</h2>
+      <span class="gold-divider"></span>
+    </div>
+    <div class="press-grid">
+      <div class="press-card">
+        <div class="press-name">VOGUE KOREA</div>
+        <p class="press-quote">"가장 조용하지만, 가장 오래 기억에 남는 색."</p>
+      </div>
+      <div class="press-card">
+        <div class="press-name">ELLE KOREA</div>
+        <p class="press-quote">"한국인의 피부톤을 가장 정확히 읽어낸 K-뷰티 신작."</p>
+      </div>
+      <div class="press-card">
+        <div class="press-name">HARPER'S BAZAAR</div>
+        <p class="press-quote">"미니멀의 미학을 색에 옮긴 첫 번째 컬렉션."</p>
+      </div>
+      <div class="press-card">
+        <div class="press-name">NOBLESSE</div>
+        <p class="press-quote">"고요한 럭셔리. 과시 없이 우아한 색의 진중함."</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ㊺ REAL USER REVIEWS -->
+  <section class="sec-deepblack">
+    <div class="sec-narrow center">
+      <span class="en-label center">REAL REVIEW · 사용자의 결</span>
+      <h2 class="sec-title center">먼저 써본 사람들의 같은 한 마디</h2>
+      <span class="gold-divider"></span>
+    </div>
+    <div class="review-grid">
+      <div class="review-card">
+        <img src="images/review_user_1.jpg" alt="사용자 리뷰 1">
+        <div class="review-body">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-quote">"립을 발랐는데 '오늘 화장 했어?' 라고 물어보는 사람이 더 많아졌어요. 화하지 않은 색이 이렇게 정확하게 사람을 받쳐줄 수 있구나, 처음 알았습니다."</p>
+          <div class="review-author">— 김 ㅇㅇ · 32세 · 마케터</div>
+        </div>
+      </div>
+      <div class="review-card">
+        <img src="images/review_user_2.jpg" alt="사용자 리뷰 2">
+        <div class="review-body">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-quote">"홍시 블러셔를 4개월째 매일 쓰고 있어요. 손으로 살짝 톡톡, 그것만으로 '오늘 컨디션 좋아 보이네'라는 말을 듣습니다. 이런 색은 처음이에요."</p>
+          <div class="review-author">— 박 ㅇㅇ · 35세 · 에디터</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== GIFT BOX ===================== -->
+
+  <!-- ㊻ CATEGORY DIVIDER GIFT -->
+  <section class="cat-divider">
+    <span class="cat-num">CHAPTER 05</span>
+    <h2 class="cat-name">THE GIFT</h2>
+    <div class="cat-ko">기프트 컬렉션</div>
+  </section>
+
+  <!-- ㊼ GIFT BOX CLOSED -->
+  <section class="full-img">
+    <img src="images/gift_box_closed.jpg" alt="GOYO 기프트박스 클로즈드">
+  </section>
+
+  <!-- ㊽ GIFT TEXT -->
+  <section class="prod-block dark">
+    <span class="en-label">SILENT EDITION GIFT BOX</span>
+    <h2 class="sec-title">박스를 푸는 그 한 호흡까지</h2>
+    <span class="gold-divider"></span>
+    <p class="sec-body center">
+      차콜 무광 종이에 음각된 GOYO. 손으로 매듭지은 아이보리 실크 리본.
+      받는 사람이 처음 풀어내는 그 매듭이, 우리가 마지막으로 쥐었던 결입니다.
+    </p>
+  </section>
+
+  <!-- ㊾ UNBOXING -->
+  <section class="full-img">
+    <img src="images/unboxing_moment.jpg" alt="기프트박스 언박싱 순간">
+  </section>
+
+  <!-- ㊿ GIFT OPEN -->
+  <section class="full-img">
+    <img src="images/gift_box_open.jpg" alt="기프트박스 오픈 — 큐레이션 셋">
+  </section>
+
+  <!-- 51 GIFT TEXT -->
+  <section class="prod-block">
+    <span class="en-label">CURATED FOR HER</span>
+    <h2 class="sec-title">한 박스 안에, 하루의 모든 결</h2>
+    <span class="gold-divider"></span>
+    <p class="sec-body center">
+      립 1, 팔레트 1, 블러셔 1, 쿠션 1, 프라이머 1.
+      차콜 벨벳 트레이에 정확하게 자리잡은 다섯 개의 결.
+      하나의 박스에서 시작해 한 사람의 하루 전체가 완성됩니다.
+    </p>
+    <div class="prod-img-wrap" style="max-width: 720px">
+      <img src="images/package_detail.jpg" alt="박스 디테일 매크로">
+    </div>
+  </section>
+
+  <!-- 51-2 FAQ -->
+  <section class="prod-block">
+    <span class="en-label">FAQ · 자주 묻는 질문</span>
+    <h2 class="sec-title">먼저 받은 질문, 정확하게 답합니다</h2>
+    <span class="gold-divider"></span>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q"><span class="faq-q-mark">Q.</span><span>웜톤·쿨톤 어느 쪽에 더 잘 맞나요?</span></div>
+        <p class="faq-a">5가지 립 컬렉션은 한국인 피부톤 1,200명 데이터베이스를 기준으로 설계되어, 모든 톤에 대응하도록 분포시켰습니다. 데일리 누드라면 № 02 담(淡) 시나몬 누드, 톤업이 필요한 자리라면 № 04 홍(紅) 무티드 브릭이 가장 보편적인 선택입니다. 자세한 매칭은 컬러 매처 페이지를 참고해주세요.</p>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q"><span class="faq-q-mark">Q.</span><span>건성 입술에도 갈라짐 없이 발색되나요?</span></div>
+        <p class="faq-a">동백씨 오일과 시어 버터, 5중 히알루론 컴플렉스를 사틴 벨벳 포뮬러에 함께 넣어 12시간 동안 마르지 않도록 설계했습니다. 임상 테스트에서 건성 패널 92%가 "8시간 이상 갈라짐 없음"으로 응답했습니다.</p>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q"><span class="faq-q-mark">Q.</span><span>마스크에 묻어나지 않는다는 게 사실인가요?</span></div>
+        <p class="faq-a">사일런트 벨벳 포뮬러는 도포 후 90초 이내에 매트하게 안착되어, 마스크 착용 시 묻어남이 일반 립스틱 대비 78% 감소합니다. 단, 음식 섭취 후에는 가볍게 덧발라주시는 것을 권장드립니다.</p>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q"><span class="faq-q-mark">Q.</span><span>비건·동물실험 무 인증은 모든 제품에 해당하나요?</span></div>
+        <p class="faq-a">네. 립·아이·블러셔·베이스 전 라인 100% 비건 포뮬러로 한국비건인증원에 등록되어 있습니다. 원료 단계부터 완제품까지 어떤 단계에서도 동물실험을 진행하지 않으며, 동물성 원료를 사용하지 않습니다.</p>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q"><span class="faq-q-mark">Q.</span><span>리필 모듈은 어디에서 구매하나요?</span></div>
+        <p class="faq-a">고요 공식 스토어에서 외장 케이스를 한 번 구매하신 뒤, 같은 사이트의 'REFILL' 카테고리에서 컬러만 단독 구매하실 수 있습니다. 리필 가격은 단품 대비 평균 38% 저렴하며, 외장 케이스는 평생 워런티가 적용됩니다.</p>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q"><span class="faq-q-mark">Q.</span><span>기프트박스는 어떤 구성으로 받을 수 있나요?</span></div>
+        <p class="faq-a">사일런트 에디션 기프트박스는 립스틱 1, 아이 팔레트 1, 블러셔 1, 쿠션 1, 프라이머 1의 5종 구성입니다. 컬러는 주문 시 5가지 시그니처 큐레이션 중 선택하실 수 있으며, 추가 비용 없이 손글씨 메시지 카드 동봉이 가능합니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CTA ===================== -->
+
+  <!-- 52 CTA HERO IMAGE -->
+  <section class="cta-img full-img">
+    <img src="images/cta_hero.jpg" alt="GOYO 풀 컬렉션 — 최종 헤로">
+  </section>
+
+  <!-- 53 CTA -->
+  <section class="cta-section">
+    <div class="cta-text">
+      <span class="en-label center">YOUR QUIET COLOR AWAITS</span>
+      <h2 class="sec-title center">고요는, 당신의 결을 기다리고 있습니다</h2>
+      <span class="gold-divider"></span>
+      <p class="sec-body center">
+        한 사람의 가장 정확한 색은, 가장 조용한 자리에서 시작됩니다.
+        지금 GOYO의 첫 컬렉션을 만나보세요.
+      </p>
+      <a href="#" class="cta-button">SHOP THE COLLECTION</a>
+    </div>
+  </section>
+
+  <!-- 54 CTA LIFESTYLE -->
+  <section class="full-img">
+    <img src="images/cta_lifestyle.jpg" alt="GOYO 라이프스타일 클로징">
+  </section>
+
+  <!-- FOOTER -->
+  <footer style="background:#000000; color:rgba(245,241,234,0.5); padding:60px 40px; text-align:center; font-size:11px; letter-spacing:0.18em;">
+    <div style="font-family:'Cormorant Garamond',serif; font-size:22px; letter-spacing:0.34em; color:#FFFFFF; margin-bottom:8px">GOYO</div>
+    <div style="font-family:'Noto Serif KR',serif; font-size:11px; letter-spacing:0.32em; color:rgba(245,241,234,0.5); margin-bottom:36px">고요</div>
+    <div>© 2026 GOYO. ALL RIGHTS RESERVED.</div>
+  </footer>
+
+</body>
+</html>

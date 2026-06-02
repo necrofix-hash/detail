@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>향기름 참기름&들기름 상세페이지</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@400;700&display=swap" rel="stylesheet">
+  <script src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js" defer></script>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Noto Sans KR', sans-serif; background: #fff; color: #1e1200; }
+    .wrap { width: 100%; max-width: 860px; margin: 0 auto; }
+    img { width: 100%; display: block; }
+
+    .en-label { font-size: 10px; letter-spacing: 4px; color: #8b6914; margin-bottom: 18px; }
+
+    /* ① 키비주얼 */
+    .kv { position: relative; background: #2a1800; }
+    .kv-overlay {
+      position: absolute; inset: 0;
+      background: linear-gradient(to top, rgba(20,10,0,0.75) 0%, rgba(20,10,0,0.3) 50%, transparent 100%);
+    }
+    .kv-text { position: absolute; bottom: 0; left: 0; right: 0; padding: 50px 56px; }
+    .kv-tag {
+      display: inline-block; border: 1px solid #c8a040; color: #c8a040;
+      font-size: 10px; letter-spacing: 3px; padding: 5px 16px; margin-bottom: 14px;
+      font-family: 'Noto Serif KR', serif;
+    }
+    .kv-title {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 38px; font-weight: 700; color: #fff; line-height: 1.3;
+    }
+    .kv-sub { font-size: 14px; color: rgba(255,255,255,0.75); margin-top: 12px; font-weight: 300; }
+
+    /* ② 소개 */
+    .intro { padding: 72px 40px; text-align: center; background: #fdf6e8; }
+    .intro-title {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 26px; font-weight: 700; line-height: 1.6; margin-bottom: 20px;
+    }
+    .intro-desc { font-size: 14.5px; color: #4a3010; line-height: 2.1; max-width: 560px; margin: 0 auto; }
+    .intro-deco { font-family: 'Noto Serif KR', serif; font-size: 18px; color: #8b6914; margin: 28px 0 10px; }
+
+    /* ③ 제품 구성 탭 */
+    .product-duo { padding: 72px 40px; background: #fff; }
+    .duo-title { text-align: center; font-size: 24px; font-weight: 700; margin-bottom: 48px; line-height: 1.5; }
+    .duo-title span { color: #8b6914; }
+    .duo-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+    .duo-card {
+      border: 1px solid #e8d090; border-radius: 4px; padding: 36px 28px; text-align: center;
+    }
+    .duo-card.sesame { border-color: #c8a040; background: #fffbf0; }
+    .duo-card.perilla { border-color: #7aaa60; background: #f5faf0; }
+    .duo-emoji { font-size: 40px; margin-bottom: 14px; }
+    .duo-name { font-size: 18px; font-weight: 700; margin-bottom: 10px; font-family: 'Noto Serif KR', serif; }
+    .duo-name.sesame { color: #8b6914; }
+    .duo-name.perilla { color: #4a7a30; }
+    .duo-desc { font-size: 13px; color: #7a6040; line-height: 1.9; }
+    .duo-point {
+      display: flex; gap: 10px; justify-content: center; margin-top: 18px; flex-wrap: wrap;
+    }
+    .duo-tag {
+      font-size: 11px; padding: 4px 12px; border-radius: 20px; font-weight: 700;
+    }
+    .duo-tag.s { background: #c8a040; color: #fff; }
+    .duo-tag.p { background: #5a9a40; color: #fff; }
+
+    /* ④ 생산 과정 */
+    .process { background: #f2e8d4; color: #2a1800; padding: 80px 40px; }
+    .process img { border-radius: 6px; margin-bottom: 48px; }
+    .process .en-label { color: #8b6914; }
+    .process-title {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 26px; font-weight: 700; line-height: 1.5; margin-bottom: 32px;
+      color: #2a1800;
+    }
+    .process-steps { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+    .proc-item { border-left: 2px solid #c8a040; padding-left: 16px; }
+    .proc-step { font-size: 10px; color: #8b6914; letter-spacing: 3px; margin-bottom: 6px; }
+    .proc-name { font-size: 14px; font-weight: 700; color: #2a1800; margin-bottom: 5px; }
+    .proc-desc { font-size: 12.5px; color: #6a4a20; line-height: 1.7; }
+
+    /* ⑤ 왜 다른가 */
+    .why { padding: 72px 40px; background: #fdf6e8; }
+    .why-title { text-align: center; font-size: 24px; font-weight: 700; margin-bottom: 50px; line-height: 1.5; }
+    .why-title span { color: #8b6914; }
+    .why-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; }
+    .why-card { text-align: center; }
+    .why-card img {
+      width: 165px; height: 165px; object-fit: cover;
+      border-radius: 50%; margin: 0 auto 18px; border: 3px solid #e8d090;
+    }
+    .w-num { font-size: 10px; color: #8b6914; letter-spacing: 3px; margin-bottom: 8px; }
+    .w-name { font-size: 15px; font-weight: 700; margin-bottom: 8px; font-family: 'Noto Serif KR', serif; }
+    .w-desc { font-size: 12.5px; color: #7a6040; line-height: 1.8; }
+
+    /* ⑥ HOW TO USE */
+    .howto { padding: 80px 40px; background: #fff; }
+    .howto-header { text-align: center; margin-bottom: 40px; }
+    .howto-title { font-size: 24px; font-weight: 700; font-family: 'Noto Serif KR', serif; }
+    .howto-img { margin-bottom: 44px; }
+    .howto-img img { border-radius: 8px; }
+    .howto-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px 40px; }
+    .use-item { display: flex; gap: 16px; align-items: flex-start; }
+    .use-num {
+      min-width: 36px; height: 36px; background: #8b6914;
+      border-radius: 50%; display: flex; align-items: center; justify-content: center;
+      font-size: 14px; color: #fff; font-weight: 700; flex-shrink: 0; line-height: 1;
+    }
+    .use-text strong { display: block; font-size: 14px; margin-bottom: 5px; color: #1e1200; }
+    .use-text p { font-size: 12.5px; color: #7a6040; line-height: 1.7; }
+
+    /* ⑦ 수상 이력 */
+    .awards { padding: 64px 40px; background: #fdf6e8; text-align: center; }
+    .awards-title { font-size: 22px; font-weight: 700; margin-bottom: 36px; font-family: 'Noto Serif KR', serif; }
+    .awards-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 20px; }
+    .award-item {
+      border: 1px solid #e8d090; border-radius: 4px; padding: 28px 16px;
+      background: #fff;
+    }
+    .award-icon { font-size: 36px; color: #c8a040; margin-bottom: 12px; line-height: 1; }
+    .award-name { font-size: 13px; font-weight: 700; margin-bottom: 6px; color: #8b6914; }
+    .award-desc { font-size: 12px; color: #9a8060; line-height: 1.7; }
+
+    /* ⑧ 라이프스타일 */
+    .lifestyle { }
+
+    /* ⑨ 스펙 */
+    .spec { padding: 60px 40px; background: #fdf6e8; }
+    .spec-title { font-size: 17px; font-weight: 700; padding-bottom: 16px; border-bottom: 2px solid #1e1200; }
+    .spec-table { width: 100%; border-collapse: collapse; }
+    .spec-table tr { border-bottom: 1px solid #e8d090; }
+    .spec-table th { width: 130px; padding: 14px 0; font-size: 12.5px; color: #9a8060; text-align: left; font-weight: 400; }
+    .spec-table td { padding: 14px 0; font-size: 13.5px; }
+
+    /* ⑩ 주의사항 */
+    .caution { padding: 48px 40px; background: #fff; }
+    .caution-title { font-size: 15px; font-weight: 700; margin-bottom: 14px; }
+    .caution ul { padding-left: 16px; }
+    .caution li { font-size: 12.5px; color: #999; line-height: 2.0; }
+
+    /* CTA */
+    .cta { background: #8b6914; padding: 64px 40px; text-align: center; }
+    .cta-sub { font-size: 11px; color: rgba(255,255,255,0.7); letter-spacing: 3px; margin-bottom: 10px; }
+    .cta h2 {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 26px; font-weight: 700; color: #fff; margin-bottom: 28px; line-height: 1.4;
+    }
+    .cta-btn {
+      display: inline-block; background: #fff; color: #8b6914;
+      font-size: 14px; font-weight: 700; padding: 16px 52px;
+      border-radius: 2px; text-decoration: none; letter-spacing: 1.5px;
+    }
+
+    @media (max-width: 768px) {
+      .why { padding: 56px 0; }
+      .why-title { padding: 0 24px; }
+      .why-grid {
+        display: flex;
+        grid-template-columns: none;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        gap: 6px;
+        padding: 0 24px 16px;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+      }
+      .why-grid::-webkit-scrollbar { display: none; }
+      .why-card {
+        flex: 0 0 47%;
+        scroll-snap-align: start;
+      }
+      .why-card img { width: 100%; max-width: 160px; height: auto; aspect-ratio: 1/1; }
+
+      .howto { padding: 56px 16px; }
+      .howto-img { margin-bottom: 32px; }
+      .howto-grid { gap: 24px 12px; }
+      .use-item { gap: 10px; }
+      .use-num { min-width: 32px; height: 32px; font-size: 13px; }
+      .use-text strong { font-size: 13.5px; }
+      .use-text p { font-size: 12px; line-height: 1.65; }
+
+      .process { padding: 56px 16px; }
+      .process img { margin-bottom: 32px; }
+      .process-steps { gap: 22px 12px; }
+      .proc-item { padding-left: 12px; }
+      .proc-name { font-size: 13.5px; }
+      .proc-desc { font-size: 12px; line-height: 1.65; }
+
+      .awards { padding: 48px 14px; }
+      .awards-title { font-size: 20px; margin-bottom: 28px; }
+      .awards-grid { gap: 8px; }
+      .award-item { padding: 20px 10px; }
+      .award-icon { font-size: 30px; margin-bottom: 10px; }
+      .award-name { font-size: 12.5px; line-height: 1.4; margin-bottom: 6px; }
+      .award-desc { font-size: 11.5px; line-height: 1.6; }
+    }
+  </style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- ① KEY VISUAL -->
+  <div class="kv">
+    <img src="images/hero.jpg" alt="향기름 참기름 들기름">
+    <div class="kv-overlay"></div>
+    <div class="kv-text">
+      <div class="kv-tag">HYANG-GIREUM ARTISAN OIL</div>
+      <div class="kv-title">한 방울에 담긴<br>정성의 향기</div>
+      <div class="kv-sub">국내산 통깨 · 100% 콜드프레스 저온 압착</div>
+    </div>
+  </div>
+
+  <!-- ② PRODUCT INTRODUCTION -->
+  <div class="intro">
+    <div class="en-label">PRODUCT INTRODUCTION</div>
+    <div class="intro-title">좋은 기름 한 방울이<br>음식의 품격을 바꿉니다</div>
+    <div class="intro-desc">
+      향기름은 경남 고성에서 직접 재배한 국내산 통깨와 들깨를
+      200℃ 이하 저온 압착 방식으로 짜내 고온 처리 없이 씨앗 본연의 향과
+      영양소를 그대로 보존합니다. 대량 생산 대신 소량 정성 생산을 고집합니다.
+    </div>
+    <div class="intro-deco">향기름 · 香氣陵</div>
+  </div>
+
+  <!-- ③ 제품 구성 -->
+  <div class="product-duo">
+    <div class="duo-title">두 가지 프리미엄 오일 <span>패밀리</span></div>
+    <div class="duo-grid">
+      <div class="duo-card sesame">
+        <div class="duo-emoji">🟡</div>
+        <div class="duo-name sesame">국내산 참기름</div>
+        <div class="duo-desc">
+          경남 고성산 통깨를 200℃ 이하 저온에서 천천히 볶아 압착.
+          황금빛 깊은 향과 고소한 풍미가 특징입니다.
+        </div>
+        <div class="duo-point">
+          <span class="duo-tag s">저온 압착</span>
+          <span class="duo-tag s">국내산 통깨</span>
+        </div>
+      </div>
+      <div class="duo-card perilla">
+        <div class="duo-emoji">🟢</div>
+        <div class="duo-name perilla">국내산 들기름</div>
+        <div class="duo-desc">
+          국내산 들깨를 냉압착 방식으로 짜내 오메가3 함량이
+          풍부하게 보존된 연두빛 신선한 들기름입니다.
+        </div>
+        <div class="duo-point">
+          <span class="duo-tag p">냉압착</span>
+          <span class="duo-tag p">오메가3 풍부</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ④ PRODUCTION PROCESS -->
+  <div class="process">
+    <img src="images/feature_press.jpg" alt="생산 과정">
+    <div class="en-label">PRODUCTION PROCESS</div>
+    <div class="process-title">정성을 담은<br>4단계 제조 과정</div>
+    <div class="process-steps">
+      <div class="proc-item">
+        <div class="proc-step">STEP 01</div>
+        <div class="proc-name">국내산 원료 직접 계약 재배</div>
+        <div class="proc-desc">경남 고성 농가와 직접 계약해 농약·화학비료 없이 재배한 씨앗만 사용</div>
+      </div>
+      <div class="proc-item">
+        <div class="proc-step">STEP 02</div>
+        <div class="proc-name">불순물 선별 · 세척</div>
+        <div class="proc-desc">수작업으로 돌·이물질을 제거하고 깨끗하게 세척해 순수한 씨앗만 선별</div>
+      </div>
+      <div class="proc-item">
+        <div class="proc-step">STEP 03</div>
+        <div class="proc-name">200℃ 이하 저온 압착</div>
+        <div class="proc-desc">고온 처리 없이 저온 압착으로 비타민·오메가3·향기 성분을 그대로 보존</div>
+      </div>
+      <div class="proc-item">
+        <div class="proc-step">STEP 04</div>
+        <div class="proc-name">소량 병입 · 품질 검사</div>
+        <div class="proc-desc">200ml 소용량 유리병에 소량씩 병입해 신선도를 유지하고 출고 전 품질 검사</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ⑤ WHY HYANG-GIREUM -->
+  <div class="why">
+    <div class="why-title">향기름이 <span>특별한 이유</span></div>
+    <div class="why-grid">
+      <div class="why-card">
+        <img src="images/feature_sesame.jpg" alt="국내산">
+        <div class="w-num">01 ORIGIN</div>
+        <div class="w-name">100% 국내산</div>
+        <div class="w-desc">수입산 혼합 없이<br>국내 농가에서<br>직접 계약 재배</div>
+      </div>
+      <div class="why-card">
+        <img src="images/feature_press.jpg" alt="저온 압착">
+        <div class="w-num">02 COLD PRESS</div>
+        <div class="w-name">저온 압착 고집</div>
+        <div class="w-desc">고온 추출 없이<br>영양소와 향기를<br>그대로 살립니다</div>
+      </div>
+      <div class="why-card">
+        <img src="images/feature_sesame.jpg" alt="소량 생산">
+        <div class="w-num">03 SMALL BATCH</div>
+        <div class="w-name">소량 정성 생산</div>
+        <div class="w-desc">대량 자동화 대신<br>소량씩 정성껏<br>만드는 장인 기름</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ⑥ HOW TO USE -->
+  <div class="howto">
+    <div class="howto-header">
+      <div class="en-label">RECOMMENDED USE</div>
+      <div class="howto-title">이렇게 활용하세요</div>
+    </div>
+    <div class="howto-img"><img src="images/howto.jpg" alt="활용법"></div>
+    <div class="howto-grid">
+      <div class="use-item">
+        <div class="use-num">1</div>
+        <div class="use-text">
+          <strong>비빔밥 · 나물 무침</strong>
+          <p>참기름 한 방울로 나물과 비빔밥의 풍미를 깊고 고소하게 완성합니다.</p>
+        </div>
+      </div>
+      <div class="use-item">
+        <div class="use-num">2</div>
+        <div class="use-text">
+          <strong>샐러드 드레싱</strong>
+          <p>들기름에 식초·간장을 섞으면 건강한 오리엔탈 드레싱 완성.</p>
+        </div>
+      </div>
+      <div class="use-item">
+        <div class="use-num">3</div>
+        <div class="use-text">
+          <strong>국물 요리 마무리</strong>
+          <p>된장찌개·미역국 완성 전 들기름 한 방울로 깊은 맛을 더합니다.</p>
+        </div>
+      </div>
+      <div class="use-item">
+        <div class="use-num">4</div>
+        <div class="use-text">
+          <strong>빵 · 토스트 디핑</strong>
+          <p>고급 올리브오일처럼 빵에 찍어먹는 새로운 참기름 활용법.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ⑦ 수상 이력 -->
+  <div class="awards">
+    <div class="en-label">AWARDS & CERTIFICATION</div>
+    <div class="awards-title">수상 및 인증 이력</div>
+    <div class="awards-grid">
+      <div class="award-item">
+        <div class="award-icon"><iconify-icon icon="lucide:trophy"></iconify-icon></div>
+        <div class="award-name">대한민국 식품 대상</div>
+        <div class="award-desc">2023 한국식품산업협회<br>전통식품 부문 우수상</div>
+      </div>
+      <div class="award-item">
+        <div class="award-icon"><iconify-icon icon="lucide:leaf"></iconify-icon></div>
+        <div class="award-name">GAP 우수 농산물 인증</div>
+        <div class="award-desc">농림축산식품부 인증<br>농약 안전 기준 통과</div>
+      </div>
+      <div class="award-item">
+        <div class="award-icon"><iconify-icon icon="lucide:badge-check"></iconify-icon></div>
+        <div class="award-name">HACCP 인증</div>
+        <div class="award-desc">식품 안전 관리 인증원<br>안전 위생 기준 통과</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ⑧ LIFESTYLE -->
+  <div class="lifestyle">
+    <img src="images/lifestyle.jpg" alt="향기름 라이프스타일">
+  </div>
+
+  <!-- ⑨ 제품 정보 -->
+  <div class="spec">
+    <div class="spec-title">PRODUCT INFO · 제품 정보</div>
+    <table class="spec-table">
+      <tr><th>제품명</th><td>향기름 국내산 참기름 / 들기름</td></tr>
+      <tr><th>내용량</th><td>200ml (유리병)</td></tr>
+      <tr><th>원재료</th><td>국내산 통깨 100% / 국내산 들깨 100%</td></tr>
+      <tr><th>제조 방식</th><td>저온 압착 (200℃ 이하) · 무첨가</td></tr>
+      <tr><th>인증</th><td>GAP 우수 농산물 · HACCP · 전통식품 인증</td></tr>
+      <tr><th>보관 방법</th><td>직사광선 피해 서늘한 곳 보관 / 개봉 후 냉장 보관</td></tr>
+      <tr><th>소비기한</th><td>제조일로부터 12개월 (개봉 후 3개월 내 섭취)</td></tr>
+      <tr><th>제조국</th><td>대한민국 (경남 고성)</td></tr>
+    </table>
+  </div>
+
+  <!-- ⑩ 주의사항 -->
+  <div class="caution">
+    <div class="caution-title">섭취 시 주의사항</div>
+    <ul>
+      <li>참깨 알레르기가 있으신 분은 섭취를 삼가세요.</li>
+      <li>개봉 후에는 반드시 냉장 보관하시고 3개월 이내에 섭취하세요.</li>
+      <li>직사광선이나 고온 환경에 오래 노출되면 산화가 빨라질 수 있습니다.</li>
+      <li>침전물이 생길 수 있으나 자연스러운 현상으로 품질에 이상이 없습니다.</li>
+      <li>어린이 손에 닿지 않는 곳에 보관하세요.</li>
+    </ul>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta">
+    <div class="cta-sub">SET DISCOUNT</div>
+    <h2>참기름 + 들기름 세트 구매 시<br>15% 할인 + 쇼핑백 증정</h2>
+    <a href="#" class="cta-btn">구매하러 가기</a>
+  </div>
+
+</div>
+</body>
+</html>

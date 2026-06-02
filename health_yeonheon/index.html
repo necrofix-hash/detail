@@ -1,0 +1,2582 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YEONHEON 연헌 — Korean Red Ginseng · Lotus Offering</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;500;700&family=Noto+Sans+KR:wght@300;400;500;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body { overflow-x: hidden; }
+    body {
+      font-family: 'Noto Sans KR', sans-serif;
+      background: #1A1614;
+      color: #F0E8DC;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { width: 100%; max-width: 860px; margin: 0 auto; background: #1A1614; overflow-x: hidden; }
+    img { width: 100%; display: block; max-width: 100%; }
+
+    /* 색상 토큰 — YEONHEON
+       --bg-charcoal: #1A1614 (메인 차콜)
+       --bg-wine: #6B1A2E (와인 메인)
+       --bg-wine-deep: #4A0F1F (딥 와인)
+       --bg-cream: #F0E8DC (크림)
+       --bg-taupe: #A89A8A (웜 토프)
+       --gold: #C9A24A (샴페인 골드)
+       --gold-soft: #A88838 (딥 골드) */
+
+    .serif { font-family: 'Cormorant Garamond', 'Noto Serif KR', serif; letter-spacing: 0.02em; }
+    .latin { font-family: 'Inter', sans-serif; }
+    .gold { color: #C9A24A; }
+    .cream { color: #F0E8DC; }
+    .center { text-align: center; }
+
+    .en-label {
+      font-family: 'Inter', sans-serif;
+      font-size: 11px;
+      letter-spacing: 5px;
+      color: #C9A24A;
+      font-weight: 500;
+      margin-bottom: 18px;
+      text-transform: uppercase;
+    }
+    .ko-sub {
+      font-size: 13.5px;
+      color: rgba(240,232,220,0.65);
+      letter-spacing: 0.05em;
+      margin-top: 14px;
+      line-height: 1.85;
+    }
+    .gold-divider { display: block; width: 28px; height: 1px; background: #C9A24A; margin: 22px auto; }
+
+    /* ① HERO */
+    .hero { position: relative; background: #1A1614; }
+    .hero img { width: 100%; height: auto; display: block; }
+    .hero-overlay {
+      position: absolute; top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      padding: 36px 44px;
+      text-align: center;
+      background: rgba(26,22,20,0.22);
+      backdrop-filter: blur(1px);
+      -webkit-backdrop-filter: blur(1px);
+      width: calc(100% - 80px);
+      max-width: 520px;
+    }
+    .hero-badge {
+      display: inline-block;
+      font-family: 'Inter', sans-serif;
+      font-size: 10px;
+      letter-spacing: 5px;
+      color: #C9A24A;
+      border: 1px solid #C9A24A;
+      padding: 6px 16px;
+      margin-bottom: 22px;
+    }
+    .hero-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 42px; font-weight: 500;
+      color: #F0E8DC; letter-spacing: 0.06em; line-height: 1;
+    }
+    .hero-sub-en {
+      font-family: 'Inter', sans-serif;
+      font-size: 12px; letter-spacing: 4px;
+      color: #C9A24A; margin-top: 12px;
+    }
+    .hero-sub-ko {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 15px; color: rgba(240,232,220,0.92);
+      letter-spacing: 0.04em; line-height: 1.85;
+      margin-top: 22px; padding-top: 22px;
+      border-top: 1px solid rgba(201,162,74,0.35);
+    }
+
+    /* ② 브랜드 오프닝 */
+    .brand-open {
+      background: #1A1614;
+      padding: 110px 44px;
+      text-align: center;
+      position: relative;
+    }
+    .brand-open::before, .brand-open::after {
+      content: '"';
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 90px;
+      color: rgba(201,162,74,0.18);
+      position: absolute;
+      line-height: 1;
+    }
+    .brand-open::before { top: 50px; left: 50%; transform: translateX(-50%); }
+    .brand-open::after { bottom: 30px; left: 50%; transform: translateX(-50%) rotate(180deg); }
+    .brand-mark {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 64px; font-weight: 500;
+      color: #C9A24A; letter-spacing: 0.18em; line-height: 1;
+      margin-bottom: 18px;
+    }
+    .brand-mark-sub {
+      font-family: 'Inter', sans-serif;
+      font-size: 11px; letter-spacing: 6px;
+      color: rgba(240,232,220,0.7);
+      margin-bottom: 36px;
+    }
+    .brand-tag {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 17px; color: #F0E8DC;
+      letter-spacing: 0.04em; line-height: 1.95;
+      max-width: 480px; margin: 0 auto;
+    }
+
+    /* ③ HOOK */
+    .hook { background: #4A0F1F; padding: 150px 40px; text-align: center; }
+    .hook .en-label { color: #C9A24A; }
+    .hook-title {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 28px; font-weight: 400;
+      color: #F0E8DC; letter-spacing: 0.02em;
+      line-height: 1.55; margin-bottom: 30px;
+    }
+    .hook-emphasis {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic; color: #C9A24A;
+      font-size: 32px; padding: 0 4px;
+    }
+    .hook-body {
+      font-size: 14.5px; color: rgba(240,232,220,0.75);
+      line-height: 2.1; max-width: 540px; margin: 0 auto;
+    }
+
+    /* 풀블리드 이미지 섹션 */
+    .full-img { display: block; }
+    .full-img img { width: 100%; height: auto; }
+
+    /* ④⑤ 헤리티지 */
+    .section-dark { background: #1A1614; padding: 180px 40px; text-align: center; }
+    .section-cream { background: #F0E8DC; color: #1A1614; padding: 180px 40px; text-align: center; }
+    .section-wine { background: #6B1A2E; padding: 180px 40px; text-align: center; }
+    .section-deepwine { background: #4A0F1F; padding: 180px 40px; text-align: center; }
+
+    /* 타임라인 (헤리티지 연혁) */
+    .timeline { max-width: 720px; margin: 60px auto 0; }
+    .timeline-item {
+      display: flex; gap: 32px; padding: 32px 0;
+      border-bottom: 1px solid rgba(201,162,74,0.18);
+      align-items: flex-start; text-align: left;
+    }
+    .timeline-item:last-child { border-bottom: none; }
+    .timeline-year {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 28px; color: #C9A24A;
+      flex-shrink: 0; min-width: 110px; line-height: 1;
+    }
+    .timeline-content { flex: 1; }
+    .timeline-name {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 17px; color: #F0E8DC;
+      margin-bottom: 10px; letter-spacing: 0.04em;
+    }
+    .timeline-desc {
+      font-size: 13.5px; color: rgba(240,232,220,0.7);
+      line-height: 1.95;
+    }
+    .section-cream .timeline-name { color: #1A1614; }
+    .section-cream .timeline-desc { color: rgba(26,22,20,0.72); }
+    .section-cream .timeline-item { border-bottom-color: rgba(107,26,46,0.18); }
+    .section-cream .timeline-year { color: #6B1A2E; }
+
+    /* Brand Values 5 */
+    .values-grid {
+      display: grid; grid-template-columns: repeat(5, 1fr);
+      gap: 14px; max-width: 760px; margin: 50px auto 0;
+    }
+    .value-card {
+      padding: 36px 16px; text-align: center;
+      border: 1px solid rgba(201,162,74,0.2);
+      background: rgba(201,162,74,0.04);
+    }
+    .value-icon {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 36px; color: #C9A24A; line-height: 1; margin-bottom: 18px;
+    }
+    .value-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 15px; color: #F0E8DC;
+      letter-spacing: 0.08em; margin-bottom: 8px;
+    }
+    .value-desc {
+      font-size: 11px; color: rgba(240,232,220,0.65);
+      line-height: 1.7;
+    }
+
+    /* Origin Map / Region */
+    .region-detail { max-width: 720px; margin: 50px auto 0; }
+    .region-stats {
+      display: grid; grid-template-columns: 1fr 1fr 1fr;
+      gap: 18px; margin-top: 40px;
+    }
+    .region-stat {
+      text-align: center; padding: 28px 16px;
+      border: 1px solid rgba(201,162,74,0.2);
+    }
+    .region-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 32px; color: #C9A24A; line-height: 1;
+      margin-bottom: 10px;
+    }
+    .region-label {
+      font-size: 10.5px; letter-spacing: 0.18em;
+      color: rgba(240,232,220,0.6);
+      text-transform: uppercase;
+    }
+    .region-ko { font-size: 12px; color: #F0E8DC; margin-top: 6px; letter-spacing: 0.04em; }
+
+    /* 81-day Calendar */
+    .calendar-wrap { max-width: 720px; margin: 50px auto 0; }
+    .calendar-grid {
+      display: grid;
+      grid-template-columns: repeat(9, 1fr);
+      gap: 6px;
+    }
+    .cal-cell {
+      aspect-ratio: 1;
+      background: rgba(201,162,74,0.06);
+      border: 1px solid rgba(201,162,74,0.12);
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 12px; color: rgba(240,232,220,0.55);
+    }
+    .cal-cell.steam { background: rgba(107,26,46,0.45); border-color: #6B1A2E; color: #C9A24A; }
+    .cal-cell.dry { background: rgba(201,162,74,0.18); border-color: rgba(201,162,74,0.3); color: #F0E8DC; }
+    .cal-legend {
+      display: flex; justify-content: center; gap: 24px;
+      margin-top: 30px;
+      font-size: 11px; color: rgba(240,232,220,0.7);
+      letter-spacing: 0.1em;
+    }
+    .cal-legend-dot {
+      display: inline-block; width: 12px; height: 12px;
+      margin-right: 8px; vertical-align: middle;
+    }
+
+    /* Pairing 그리드 */
+    .pairing-grid {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 20px; max-width: 720px; margin: 50px auto 0;
+      text-align: left;
+    }
+    .pairing-card {
+      padding: 30px 24px;
+      background: #fff; color: #1A1614;
+      border: 1px solid rgba(107,26,46,0.15);
+    }
+    .pairing-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 19px; color: #6B1A2E;
+      letter-spacing: 0.06em; margin-bottom: 6px;
+    }
+    .pairing-ko {
+      font-size: 12px; color: rgba(26,22,20,0.6);
+      margin-bottom: 16px; letter-spacing: 0.04em;
+    }
+    .pairing-desc {
+      font-size: 12.5px; color: rgba(26,22,20,0.78);
+      line-height: 1.85;
+    }
+
+    /* Press / Media */
+    .press-grid {
+      display: grid; grid-template-columns: repeat(4, 1fr);
+      gap: 18px; max-width: 720px; margin: 50px auto 0;
+    }
+    .press-card {
+      padding: 32px 18px; text-align: center;
+      border: 1px solid rgba(201,162,74,0.18);
+      background: rgba(201,162,74,0.04);
+    }
+    .press-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 17px; color: #C9A24A;
+      letter-spacing: 0.1em; margin-bottom: 12px;
+    }
+    .press-quote {
+      font-size: 11px; color: rgba(240,232,220,0.7);
+      line-height: 1.75; font-style: italic;
+    }
+
+    /* Brand Mission long copy */
+    .mission-block {
+      max-width: 620px; margin: 40px auto 0;
+      text-align: center;
+    }
+    .mission-line {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 16px; line-height: 2.1;
+      color: rgba(240,232,220,0.85);
+      margin-bottom: 28px;
+    }
+    .section-cream .mission-line { color: rgba(26,22,20,0.78); }
+
+    /* Seasonal */
+    .seasonal-grid {
+      display: grid; grid-template-columns: repeat(4, 1fr);
+      gap: 14px; max-width: 720px; margin: 50px auto 0;
+    }
+    .season-card {
+      padding: 36px 18px; text-align: center;
+      border: 1px solid rgba(201,162,74,0.2);
+      background: rgba(201,162,74,0.04);
+    }
+    .season-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 18px; color: #C9A24A;
+      letter-spacing: 0.08em; margin-bottom: 6px;
+    }
+    .season-ko {
+      font-size: 13px; color: #F0E8DC;
+      margin-bottom: 18px; letter-spacing: 0.04em;
+    }
+    .season-desc {
+      font-size: 11.5px; color: rgba(240,232,220,0.65);
+      line-height: 1.85;
+    }
+
+    /* Awards */
+    .awards-grid {
+      display: grid; grid-template-columns: repeat(2, 1fr);
+      gap: 18px; max-width: 720px; margin: 50px auto 0;
+    }
+    .award-card {
+      padding: 36px 28px; text-align: left;
+      border: 1px solid rgba(201,162,74,0.22);
+      background: rgba(201,162,74,0.05);
+    }
+    .award-year {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 26px; color: #C9A24A; line-height: 1;
+      margin-bottom: 12px;
+    }
+    .award-name {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 16px; color: #F0E8DC;
+      letter-spacing: 0.04em; margin-bottom: 8px;
+    }
+    .award-desc {
+      font-size: 12.5px; color: rgba(240,232,220,0.65);
+      line-height: 1.85;
+    }
+
+    /* Founder Letter */
+    .letter-block {
+      max-width: 600px; margin: 50px auto 0;
+      text-align: left; padding: 0 0;
+    }
+    .letter-line {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 15px; line-height: 2.1;
+      color: rgba(26,22,20,0.82);
+      margin-bottom: 22px;
+    }
+    .letter-sign {
+      margin-top: 50px; padding-top: 30px;
+      border-top: 1px solid rgba(107,26,46,0.2);
+      text-align: right;
+    }
+    .letter-sign-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 24px; color: #6B1A2E; letter-spacing: 0.06em;
+      margin-bottom: 6px;
+    }
+    .letter-sign-title {
+      font-size: 11px; letter-spacing: 0.18em;
+      color: rgba(26,22,20,0.6);
+    }
+
+    /* Occasion Grid */
+    .occasion-grid {
+      display: grid; grid-template-columns: repeat(5, 1fr);
+      gap: 12px; max-width: 760px; margin: 50px auto 0;
+    }
+    .occ-card {
+      padding: 36px 12px; text-align: center;
+      border: 1px solid rgba(201,162,74,0.22);
+      background: rgba(201,162,74,0.05);
+    }
+    .occ-icon {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 28px; color: #C9A24A;
+      margin-bottom: 14px; line-height: 1;
+    }
+    .occ-name {
+      font-size: 13px; color: #F0E8DC;
+      letter-spacing: 0.04em; margin-bottom: 6px;
+    }
+    .occ-en {
+      font-size: 9.5px; letter-spacing: 0.18em;
+      color: rgba(240,232,220,0.55);
+      text-transform: uppercase;
+    }
+
+    /* Story Long-form */
+    .story-block {
+      max-width: 600px; margin: 50px auto 0;
+      text-align: center; padding: 0;
+    }
+    .story-quote {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 28px; color: #C9A24A;
+      letter-spacing: 0.04em; line-height: 1.5;
+      margin-bottom: 36px; font-style: italic;
+    }
+    .story-body {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 15px; line-height: 2.1;
+      color: rgba(240,232,220,0.85);
+      text-align: left;
+    }
+    .story-body p { margin-bottom: 22px; }
+    .story-meta {
+      margin-top: 36px;
+      font-size: 12px; letter-spacing: 0.18em;
+      color: rgba(240,232,220,0.5);
+    }
+
+    /* Value justification */
+    .value-just-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 18px; max-width: 720px; margin: 50px auto 0;
+    }
+    .vj-card {
+      padding: 38px 22px; text-align: center;
+      border: 1px solid rgba(107,26,46,0.18);
+      background: #fff; color: #1A1614;
+    }
+    .vj-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 38px; color: #6B1A2E; line-height: 1;
+      margin-bottom: 14px;
+    }
+    .vj-name {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 14px; color: #1A1614;
+      letter-spacing: 0.04em; margin-bottom: 12px;
+    }
+    .vj-desc {
+      font-size: 11.5px; color: rgba(26,22,20,0.65);
+      line-height: 1.85;
+    }
+
+    /* Sustainability */
+    .sustain-list {
+      max-width: 700px; margin: 50px auto 0;
+      text-align: left;
+    }
+    .sustain-item {
+      padding: 28px 0;
+      border-bottom: 1px solid rgba(107,26,46,0.18);
+      display: flex; gap: 24px; align-items: flex-start;
+    }
+    .sustain-item:last-child { border-bottom: none; }
+    .sustain-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 24px; color: #6B1A2E;
+      flex-shrink: 0; min-width: 50px;
+    }
+    .sustain-content { flex: 1; }
+    .sustain-name {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 15px; color: #1A1614;
+      letter-spacing: 0.04em; margin-bottom: 8px;
+    }
+    .sustain-desc {
+      font-size: 12.5px; color: rgba(26,22,20,0.72);
+      line-height: 1.95;
+    }
+
+    .sec-title {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 26px; font-weight: 400;
+      letter-spacing: 0.04em; line-height: 1.5;
+      margin-bottom: 18px;
+    }
+    .section-cream .sec-title { color: #1A1614; }
+    .sec-body {
+      font-size: 14.5px; line-height: 2.05;
+      max-width: 560px; margin: 22px auto 0;
+    }
+    .section-dark .sec-body, .section-deepwine .sec-body, .section-wine .sec-body {
+      color: rgba(240,232,220,0.78);
+    }
+    .section-cream .sec-body { color: rgba(26,22,20,0.78); }
+    .section-cream .en-label, .section-cream .gold-divider { color: #6B1A2E; background: #6B1A2E; }
+    .section-cream .gold-divider { background: #6B1A2E; }
+
+    /* 4-card 그리드 (헤리티지 stats) */
+    .stat-grid {
+      display: grid; grid-template-columns: repeat(4, 1fr);
+      gap: 18px; max-width: 720px; margin: 50px auto 0;
+    }
+    .stat-card {
+      background: rgba(201,162,74,0.06);
+      border: 1px solid rgba(201,162,74,0.2);
+      padding: 30px 16px; text-align: center;
+    }
+    .stat-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 36px; color: #C9A24A; line-height: 1;
+      margin-bottom: 12px;
+    }
+    .stat-label {
+      font-size: 11px; letter-spacing: 0.15em;
+      color: rgba(240,232,220,0.65); text-transform: uppercase;
+    }
+    .stat-ko {
+      font-size: 12px; color: rgba(240,232,220,0.85);
+      margin-top: 8px; line-height: 1.5;
+    }
+
+    /* Master 인물 섹션 */
+    .master {
+      background: #F0E8DC; color: #1A1614;
+      padding: 0;
+    }
+    .master-img img { width: 100%; }
+    .master-text { padding: 130px 40px; text-align: center; }
+    .master-quote {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 19px; line-height: 1.85;
+      color: #1A1614; max-width: 540px;
+      margin: 30px auto; font-style: italic;
+    }
+    .master-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 24px; color: #6B1A2E;
+      letter-spacing: 0.08em; margin-top: 30px;
+    }
+    .master-title {
+      font-size: 12px; letter-spacing: 0.2em;
+      color: rgba(26,22,20,0.6); margin-top: 6px;
+    }
+
+    /* 비교표 (root) */
+    .compare-root {
+      background: #1A1614; color: #F0E8DC;
+      padding: 150px 40px; text-align: center;
+    }
+    .compare-grid {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 18px; max-width: 720px; margin: 40px auto 0;
+    }
+    .compare-cell {
+      background: rgba(201,162,74,0.05);
+      border: 1px solid rgba(201,162,74,0.2);
+      padding: 36px 24px; text-align: center;
+    }
+    .compare-cell.highlight {
+      background: rgba(107,26,46,0.4);
+      border: 1px solid #C9A24A;
+    }
+    .compare-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 50px; color: #C9A24A; line-height: 1;
+    }
+    .compare-name { font-size: 14px; letter-spacing: 0.2em; margin: 14px 0 8px; }
+    .compare-desc { font-size: 12px; color: rgba(240,232,220,0.65); line-height: 1.7; }
+
+    /* 풀와이드 hero (root_hero) */
+    .full-hero {
+      position: relative;
+      background: #1A1614;
+    }
+    .full-hero img { width: 100%; }
+    .full-hero-cap {
+      position: absolute;
+      bottom: 50px; left: 50%;
+      transform: translateX(-50%);
+      text-align: center;
+      width: calc(100% - 60px);
+      max-width: 480px;
+    }
+    .full-hero-cap .en-label { color: #C9A24A; margin-bottom: 12px; }
+    .full-hero-cap-title {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 22px; color: #F0E8DC;
+      letter-spacing: 0.04em; line-height: 1.5;
+    }
+
+    /* Process steps */
+    .process { background: #4A0F1F; padding: 150px 40px; }
+    .process-steps {
+      max-width: 700px; margin: 50px auto 0;
+    }
+    .process-step {
+      display: flex; gap: 28px; padding: 30px 0;
+      border-bottom: 1px solid rgba(201,162,74,0.18);
+      align-items: flex-start;
+    }
+    .process-step:last-child { border-bottom: none; }
+    .process-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 38px; color: #C9A24A;
+      flex-shrink: 0; line-height: 1; min-width: 60px;
+    }
+    .process-content { flex: 1; text-align: left; }
+    .process-name {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 18px; color: #F0E8DC;
+      margin-bottom: 8px; letter-spacing: 0.04em;
+    }
+    .process-desc {
+      font-size: 13.5px; color: rgba(240,232,220,0.68);
+      line-height: 1.95;
+    }
+
+    /* 진세노사이드 데이터 바 */
+    .data-section { background: #1A1614; padding: 150px 40px; }
+    .data-bars { max-width: 620px; margin: 50px auto 0; }
+    .data-bar { margin-bottom: 28px; }
+    .data-bar-label {
+      display: flex; justify-content: space-between;
+      align-items: baseline;
+      font-size: 13.5px; color: #F0E8DC;
+      margin-bottom: 12px; letter-spacing: 0.04em;
+    }
+    .data-bar-val {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 22px; color: #C9A24A;
+    }
+    .data-bar-track {
+      height: 4px; background: rgba(201,162,74,0.15);
+      border-radius: 2px; overflow: hidden;
+    }
+    .data-bar-fill {
+      height: 100%; background: linear-gradient(90deg, #C9A24A, #A88838);
+    }
+
+    /* 4 카드 그리드 (성분) */
+    .ingredients-section {
+      background: #F0E8DC; color: #1A1614;
+      padding: 100px 40px;
+    }
+    .ingr-grid {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 16px; max-width: 720px; margin: 50px auto 0;
+    }
+    .ingr-card {
+      background: #fff;
+      border: 1px solid rgba(107,26,46,0.15);
+      padding: 36px 28px;
+      display: flex; flex-direction: column;
+      min-height: 220px;
+    }
+    .ingr-name-en {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 22px; color: #6B1A2E;
+      letter-spacing: 0.06em; line-height: 1.2;
+    }
+    .ingr-name-ko {
+      font-size: 13.5px; color: rgba(26,22,20,0.7);
+      margin-top: 6px; letter-spacing: 0.04em;
+    }
+    .ingr-divider { width: 24px; height: 1px; background: #C9A24A; margin: 18px 0; }
+    .ingr-desc { font-size: 12.5px; color: rgba(26,22,20,0.7); line-height: 1.85; }
+    .ingr-tag {
+      margin-top: auto; padding-top: 20px;
+      font-size: 10px; letter-spacing: 0.2em;
+      color: #6B1A2E; text-transform: uppercase;
+    }
+
+    /* 비교표 (브랜드) */
+    .compare-section { background: #1A1614; padding: 150px 40px; }
+    .compare-table {
+      width: 100%; max-width: 720px;
+      margin: 50px auto 0;
+      border-collapse: collapse;
+      table-layout: fixed;
+      font-size: 12px;
+    }
+    .compare-table th, .compare-table td {
+      padding: 18px 8px; text-align: center;
+      border-bottom: 1px solid rgba(201,162,74,0.18);
+      word-break: keep-all;
+    }
+    .compare-table th {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 14px; color: #C9A24A;
+      letter-spacing: 0.08em;
+      font-weight: 500;
+      padding-bottom: 22px;
+    }
+    .compare-table td:first-child {
+      text-align: left; padding-left: 12px;
+      color: rgba(240,232,220,0.72);
+      font-size: 11.5px;
+    }
+    .compare-table .col-ours {
+      background: rgba(107,26,46,0.25);
+      color: #F0E8DC;
+    }
+    .compare-table .col-ours .check { color: #C9A24A; }
+    .compare-table td .check {
+      font-size: 14px;
+    }
+    .compare-table .col-other { color: rgba(240,232,220,0.42); }
+
+    /* 인증 마크 */
+    .certs-section { background: #F0E8DC; color: #1A1614; padding: 150px 40px; }
+    .certs-grid {
+      display: grid; grid-template-columns: repeat(4, 1fr);
+      gap: 14px; max-width: 700px; margin: 40px auto 0;
+    }
+    .cert-card {
+      border: 1px solid rgba(107,26,46,0.2);
+      padding: 30px 12px; text-align: center;
+    }
+    .cert-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 17px; color: #6B1A2E; letter-spacing: 0.06em;
+    }
+    .cert-desc {
+      font-size: 10.5px; color: rgba(26,22,20,0.6);
+      letter-spacing: 0.05em; margin-top: 10px; line-height: 1.5;
+    }
+
+    /* 특허·인증 비주얼 쇼케이스 */
+    .certs-visual { background: #1A1614; padding: 130px 40px; text-align: center; }
+    .certs-visual-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 28px; max-width: 1080px; margin: 60px auto 0;
+    }
+    .cert-figure {
+      margin: 0;
+      background: rgba(240,232,220,0.04);
+      border: 1px solid rgba(201,162,74,0.22);
+      padding: 22px 22px 24px;
+    }
+    .cert-figure img {
+      width: 100%; height: auto; display: block;
+      box-shadow: 0 16px 40px rgba(0,0,0,0.42);
+    }
+    .cert-figure figcaption { margin-top: 22px; }
+    .cert-fig-name {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 17px; color: #C9A24A;
+      letter-spacing: 0.04em;
+      margin-bottom: 8px;
+    }
+    .cert-fig-desc {
+      font-size: 12px; color: rgba(240,232,220,0.7);
+      letter-spacing: 0.03em; line-height: 1.6;
+    }
+    .certs-visual .sec-body.center {
+      max-width: 680px; margin: 0 auto;
+    }
+
+    /* 박스 클로즈드 / 오픈 / 리본 */
+    .product-detail {
+      background: #1A1614; padding: 160px 40px;
+      text-align: center;
+    }
+    .pd-img-wrap {
+      max-width: 700px; margin: 40px auto 0;
+    }
+
+    /* 스틱 페어 (스틱 hero + 푸어) */
+    .stick-pair { background: #6B1A2E; padding: 100px 0; }
+    .stick-pair .stick-imgs {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 0;
+    }
+    .stick-pair .stick-text {
+      padding: 70px 40px 0; text-align: center;
+    }
+
+    /* HOW TO USE 4단계 */
+    .howto { background: #4A0F1F; padding: 130px 40px; }
+    .howto-img-wrap { max-width: 720px; margin: 40px auto; }
+    .howto-steps {
+      display: grid; grid-template-columns: repeat(4, 1fr);
+      gap: 14px; max-width: 720px; margin: 40px auto 0;
+    }
+    .howto-step {
+      text-align: center;
+      padding: 30px 12px;
+      background: rgba(201,162,74,0.06);
+      border: 1px solid rgba(201,162,74,0.18);
+    }
+    .howto-num {
+      width: 36px; height: 36px;
+      border: 1px solid #C9A24A; color: #C9A24A;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      margin: 0 auto 16px;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 16px;
+    }
+    .howto-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 16px; color: #F0E8DC;
+      margin-bottom: 8px; letter-spacing: 0.06em;
+    }
+    .howto-ko { font-size: 11px; color: rgba(240,232,220,0.65); letter-spacing: 0.04em; }
+
+    /* 임상 결과 3컬럼 */
+    .clinical { background: #F0E8DC; color: #1A1614; padding: 150px 40px; }
+    .clinical-img-wrap { max-width: 720px; margin: 40px auto; }
+    .clinical-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 20px; max-width: 720px; margin: 50px auto 0;
+    }
+    .clinical-cell {
+      text-align: center;
+      padding: 40px 20px;
+      background: #fff;
+      border: 1px solid rgba(107,26,46,0.15);
+    }
+    .clinical-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 56px; color: #6B1A2E; line-height: 1;
+    }
+    .clinical-label {
+      font-size: 11px; letter-spacing: 0.15em;
+      color: rgba(26,22,20,0.6); margin-top: 14px;
+      text-transform: uppercase;
+    }
+    .clinical-ko {
+      font-size: 13px; color: #1A1614;
+      margin-top: 8px; letter-spacing: 0.04em;
+    }
+    .clinical-cell.alt .clinical-num { color: #A88838; }
+
+    /* 라이프스타일 (이미지 + 카피) */
+    .lifestyle-block {
+      background: #1A1614;
+    }
+    .lifestyle-block .lf-img { display: block; }
+    .lifestyle-block .lf-text {
+      padding: 130px 40px; text-align: center;
+    }
+
+    /* 효도 / 오피스 / 엘더 (인물컷 모음) */
+    .moment-section { background: #4A0F1F; padding: 0; }
+    .moment-section .moment-img { display: block; }
+    .moment-section .moment-text {
+      padding: 130px 40px; text-align: center;
+    }
+
+    /* Editor / Expert 인용 */
+    .expert {
+      background: #F0E8DC; color: #1A1614;
+    }
+    .expert-img img { width: 100%; }
+    .expert-text { padding: 130px 40px; text-align: center; }
+    .expert-quote {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 17px; line-height: 1.95;
+      color: #1A1614; max-width: 520px;
+      margin: 30px auto; font-style: italic;
+    }
+    .expert-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 21px; color: #6B1A2E;
+      letter-spacing: 0.08em; margin-top: 26px;
+    }
+    .expert-title {
+      font-size: 11px; letter-spacing: 0.2em;
+      color: rgba(26,22,20,0.6); margin-top: 6px;
+    }
+
+    /* 리뷰 */
+    .reviews { background: #1A1614; padding: 150px 40px; }
+    .review-grid {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 14px; max-width: 720px; margin: 40px auto 0;
+    }
+    .review-card {
+      background: rgba(201,162,74,0.04);
+      border: 1px solid rgba(201,162,74,0.18);
+      overflow: hidden;
+    }
+    .review-card img { width: 100%; }
+    .review-content { padding: 28px 22px; }
+    .review-rating {
+      color: #C9A24A; font-size: 13px;
+      letter-spacing: 0.15em; margin-bottom: 12px;
+    }
+    .review-text {
+      font-size: 13px; line-height: 1.85;
+      color: rgba(240,232,220,0.85);
+      margin-bottom: 20px;
+    }
+    .review-meta {
+      font-size: 11px; color: rgba(240,232,220,0.55);
+      letter-spacing: 0.08em; padding-top: 12px;
+      border-top: 1px solid rgba(201,162,74,0.15);
+    }
+
+    /* FAQ */
+    .faq { background: #F0E8DC; color: #1A1614; padding: 150px 40px; }
+    .faq-list {
+      max-width: 700px; margin: 50px auto 0;
+    }
+    .faq-item {
+      padding: 26px 0;
+      border-bottom: 1px solid rgba(107,26,46,0.18);
+    }
+    .faq-q {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 15px; color: #6B1A2E;
+      letter-spacing: 0.02em;
+      margin-bottom: 12px;
+      line-height: 1.55;
+    }
+    .faq-q::before { content: 'Q. '; color: #C9A24A; font-family: 'Cormorant Garamond', serif; }
+    .faq-a {
+      font-size: 13px; color: rgba(26,22,20,0.78);
+      line-height: 1.95; padding-left: 22px;
+    }
+    .faq-a::before { content: 'A. '; color: #6B1A2E; font-weight: 500; margin-left: -22px; padding-right: 6px; }
+
+    /* SPEC */
+    .spec { background: #1A1614; padding: 150px 40px; }
+    .spec-img-wrap { max-width: 720px; margin: 40px auto; }
+    .spec-table {
+      width: 100%; max-width: 700px;
+      margin: 40px auto 0;
+      border-collapse: collapse;
+      font-size: 12.5px;
+      table-layout: fixed;
+    }
+    .spec-table tr { border-bottom: 1px solid rgba(201,162,74,0.15); }
+    .spec-table th {
+      width: 30%; padding: 18px 12px;
+      font-family: 'Inter', sans-serif;
+      font-size: 11px; letter-spacing: 0.15em;
+      color: #C9A24A; text-align: left; font-weight: 500;
+      text-transform: uppercase;
+      vertical-align: top;
+    }
+    .spec-table td {
+      padding: 18px 12px;
+      color: rgba(240,232,220,0.82);
+      line-height: 1.75;
+      word-break: keep-all;
+    }
+
+    /* CTA */
+    .cta { background: #4A0F1F; padding: 0; }
+    .cta-img img { width: 100%; }
+    .cta-text {
+      padding: 90px 40px; text-align: center;
+    }
+    .cta-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 38px; color: #C9A24A;
+      letter-spacing: 0.12em; margin-bottom: 22px;
+    }
+    .cta-tag {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 16px; color: #F0E8DC;
+      letter-spacing: 0.04em; line-height: 1.85;
+      max-width: 480px; margin: 0 auto 36px;
+    }
+    .cta-button {
+      display: inline-block;
+      padding: 18px 48px;
+      background: #C9A24A; color: #1A1614;
+      font-family: 'Inter', sans-serif;
+      font-size: 13px; letter-spacing: 0.25em;
+      text-decoration: none;
+      border: 1px solid #C9A24A;
+    }
+    .cta-foot {
+      font-size: 11px; color: rgba(240,232,220,0.4);
+      letter-spacing: 0.15em; margin-top: 36px;
+    }
+
+    /* 모바일 */
+    @media (max-width: 600px) {
+      .hero-overlay { padding: 26px 28px; width: calc(100% - 50px); }
+      .hero-title { font-size: 32px; }
+      .brand-mark { font-size: 44px; letter-spacing: 0.14em; }
+      .brand-open { padding: 80px 30px; }
+      .hook { padding: 80px 28px; }
+      .hook-title { font-size: 22px; }
+      .hook-emphasis { font-size: 26px; }
+      .section-dark, .section-cream, .section-wine, .section-deepwine { padding: 80px 28px; }
+      .sec-title { font-size: 21px; }
+      .stat-grid { grid-template-columns: repeat(2, 1fr); }
+      .master-text { padding: 60px 28px; }
+      .master-quote { font-size: 16px; }
+      .compare-root { padding: 80px 28px; }
+      .compare-grid { grid-template-columns: 1fr; }
+      .full-hero-cap { bottom: 30px; padding: 0 20px; }
+      .full-hero-cap-title { font-size: 18px; }
+      .process { padding: 80px 28px; }
+      .process-step { gap: 18px; padding: 24px 0; }
+      .process-num { font-size: 30px; min-width: 44px; }
+      .process-name { font-size: 16px; }
+      .process-desc { font-size: 12.5px; }
+      .data-section { padding: 80px 28px; }
+      .ingredients-section { padding: 80px 28px; }
+      .ingr-grid { grid-template-columns: 1fr; }
+      .compare-section { padding: 80px 28px; }
+      .compare-table { font-size: 11px; }
+      .compare-table th { font-size: 12px; padding: 14px 4px; }
+      .compare-table td { padding: 14px 4px; }
+      .compare-table td:first-child { padding-left: 6px; font-size: 10.5px; }
+      .certs-section { padding: 70px 28px; }
+      .certs-grid { grid-template-columns: 1fr 1fr; }
+      .certs-visual { padding: 70px 22px; }
+      .certs-visual-grid { grid-template-columns: 1fr; gap: 18px; max-width: 420px; }
+      .cert-figure { padding: 16px 16px 18px; }
+      .product-detail { padding: 80px 28px; }
+      .stick-pair { padding: 80px 0; }
+      .stick-pair .stick-text { padding: 50px 28px 0; }
+      .howto { padding: 80px 28px; }
+      .howto-steps { grid-template-columns: 1fr 1fr; }
+      .clinical { padding: 80px 28px; }
+      .clinical-grid { grid-template-columns: 1fr; gap: 14px; }
+      .clinical-num { font-size: 44px; }
+      .clinical-cell { padding: 30px 18px; }
+      .lifestyle-block .lf-text { padding: 60px 28px; }
+      .moment-section .moment-text { padding: 60px 28px; }
+      .expert-text { padding: 60px 28px; }
+      .expert-quote { font-size: 15px; }
+      .reviews { padding: 80px 28px; }
+      .review-grid { grid-template-columns: 1fr; }
+      .faq { padding: 80px 28px; }
+      .spec { padding: 80px 28px; }
+      .spec-table { font-size: 11.5px; }
+      .spec-table th { width: 35%; font-size: 10px; padding: 14px 8px; }
+      .spec-table td { padding: 14px 8px; }
+      .cta-text { padding: 70px 28px; }
+      .cta-title { font-size: 30px; }
+      .cta-button { padding: 16px 32px; font-size: 12px; letter-spacing: 0.2em; }
+      .values-grid { grid-template-columns: repeat(2, 1fr); }
+      .press-grid { grid-template-columns: 1fr 1fr; }
+      .region-stats { grid-template-columns: 1fr; gap: 12px; }
+      .pairing-grid { grid-template-columns: 1fr; }
+      .seasonal-grid { grid-template-columns: 1fr 1fr; }
+      .occasion-grid { grid-template-columns: repeat(2, 1fr); }
+      .awards-grid { grid-template-columns: 1fr; }
+      .value-just-grid { grid-template-columns: 1fr; }
+      .timeline-item { gap: 18px; padding: 24px 0; }
+      .timeline-year { font-size: 22px; min-width: 70px; }
+      .timeline-name { font-size: 15px; }
+      .calendar-grid { gap: 4px; }
+      .cal-cell { font-size: 9px; }
+      .sustain-item { gap: 16px; padding: 22px 0; }
+      .sustain-num { font-size: 20px; min-width: 36px; }
+      .letter-line { font-size: 14px; }
+      .story-quote { font-size: 22px; }
+      .story-body { font-size: 14px; }
+    }
+  </style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- ① HERO -->
+  <section class="hero">
+    <img src="images/hero_typography.jpg" alt="YEONHEON Hero">
+  </section>
+
+  <!-- ② 브랜드 오프닝 -->
+  <section class="brand-open">
+    <div class="brand-mark">YEONHEON</div>
+    <div class="brand-mark-sub">蓮獻 · 연꽃의 헌사</div>
+    <p class="brand-tag">
+      서울에서 시작된 럭셔리 한방의 새로운 헌사.<br>
+      육년근 홍삼의 가장 깊은 진정과 풍부를,<br>
+      연꽃처럼 정갈히 담아 올립니다.
+    </p>
+  </section>
+
+  <!-- ③ HOOK -->
+  <section class="hook">
+    <span class="en-label">QUESTION</span>
+    <h2 class="hook-title">
+      당신이 보내는 그 선물,<br>
+      <span class="hook-emphasis">진짜 가치</span>를 담고 있나요?
+    </h2>
+    <span class="gold-divider"></span>
+    <p class="hook-body">
+      홍삼은 단순한 건강식품이 아닙니다.<br>
+      육년의 시간이 응축된 한 뿌리,<br>
+      대대로 이어진 장인의 손길,<br>
+      그리고 받는 사람을 향한 마음의 무게.<br><br>
+      연헌은 그 모든 가치를 한 상자에 담습니다.
+    </p>
+  </section>
+
+  <!-- ④ Heritage Field (full-bleed) -->
+  <section class="full-img">
+    <img src="images/heritage_field.jpg" alt="Korean Ginseng Heritage Field">
+  </section>
+
+  <!-- ⑤ Heritage Soil + 카피 + 4 stat -->
+  <section class="section-dark">
+    <span class="en-label">ORIGIN · 1,300 YEARS OF HERITAGE</span>
+    <h2 class="sec-title">육년근, 그 시간의 깊이</h2>
+    <span class="gold-divider"></span>
+    <p class="sec-body">
+      한반도에서 자라난 홍삼은 1,300년 동안 동아시아 왕실의 진상품이었습니다.
+      특히 육년근(六年根)은 진세노사이드의 함량이 정점에 이르는, 단 6년에 한 번만 수확되는 귀한 뿌리입니다.
+      연헌은 풍기·금산의 청정 산지에서 6년을 견뎌낸 뿌리만을 선별합니다.
+    </p>
+    <div class="stat-grid">
+      <div class="stat-card">
+        <div class="stat-num">6</div>
+        <div class="stat-label">YEARS</div>
+        <div class="stat-ko">육년 재배</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">37</div>
+        <div class="stat-label">SAPONINS</div>
+        <div class="stat-ko">진세노사이드 종류</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">8.2%</div>
+        <div class="stat-label">EXTRACT</div>
+        <div class="stat-ko">고농축 추출률</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">100%</div>
+        <div class="stat-label">DOMESTIC</div>
+        <div class="stat-ko">국내 6년근</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑥ Heritage Soil img -->
+  <section class="full-img">
+    <img src="images/heritage_soil.jpg" alt="Ginseng growing in soil">
+  </section>
+
+  <!-- ⑥-2 HISTORY TIMELINE -->
+  <section class="section-deepwine">
+    <span class="en-label">1,300 YEARS · KOREAN GINSENG TIMELINE</span>
+    <h2 class="sec-title">왕실의 진상품에서, 당신의 헌사로</h2>
+    <span class="gold-divider"></span>
+    <p class="sec-body">
+      신라 시대부터 오늘까지, 한반도의 홍삼은 시대의 격을 결정해온 단 하나의 한방 원료였습니다.
+    </p>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-year">7C</div>
+        <div class="timeline-content">
+          <div class="timeline-name">신라 시대 · 진상품의 시작</div>
+          <p class="timeline-desc">『삼국사기』에 처음 기록된 인삼. 신라 왕실은 인삼을 당나라 황실에 바치는 핵심 외교 자산으로 활용했습니다.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-year">10C</div>
+        <div class="timeline-content">
+          <div class="timeline-name">고려 시대 · 구증구포 정립</div>
+          <p class="timeline-desc">구증구포 비방이 한방 의서에 기록됨. 이때부터 백삼이 아닌 '홍삼(紅蔘)'이라는 이름이 자리잡습니다.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-year">15C</div>
+        <div class="timeline-content">
+          <div class="timeline-name">조선 세종 · 동의보감의 완성</div>
+          <p class="timeline-desc">『동의보감』은 홍삼의 약성을 체계화하고 6년근의 가치를 명문화. 왕실 진상품 등급 기준이 만들어집니다.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-year">19C</div>
+        <div class="timeline-content">
+          <div class="timeline-name">조선 정조 · 풍기·금산 명산지 확립</div>
+          <p class="timeline-desc">정조 임금 시기, 풍기와 금산 일대가 6년근 홍삼의 공식 진상지로 지정. 오늘날까지 그 지위가 이어지고 있습니다.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-year">1899</div>
+        <div class="timeline-content">
+          <div class="timeline-name">대한제국 · 산업화의 시작</div>
+          <p class="timeline-desc">고종 황제가 인삼 전매제를 시행. 한반도 홍삼이 근대 산업으로서의 첫 발을 내딛습니다.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-year">2000s</div>
+        <div class="timeline-content">
+          <div class="timeline-name">현대 · 진세노사이드 과학</div>
+          <p class="timeline-desc">진세노사이드 7종 분류 체계 확립. 구증구포의 비방이 분자 수준에서 검증됩니다.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-year">2026</div>
+        <div class="timeline-content">
+          <div class="timeline-name">YEONHEON · 1,300년의 헌사</div>
+          <p class="timeline-desc">연헌은 이 모든 시간의 깊이를 한 박스에 응축합니다. 현대의 도구로 옛 마음을 다시 짓는 일.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑥-3 ORIGIN MAP / REGION -->
+  <section class="section-cream">
+    <span class="en-label" style="color:#6B1A2E">SINGLE ORIGIN · 풍기 · 금산</span>
+    <h2 class="sec-title">단일산지의 깊이</h2>
+    <span class="gold-divider" style="background:#6B1A2E"></span>
+    <p class="sec-body">
+      좋은 6년근은 어디서나 자라지 않습니다. 토양의 미네랄, 일조량, 강수량,
+      그리고 1,300년 동안 축적된 지역의 노하우가 만나야 비로소 진세노사이드의 정점에 닿는 한 뿌리가 완성됩니다.
+    </p>
+    <div class="region-detail">
+      <div class="region-stats">
+        <div class="region-stat">
+          <div class="region-num">600m</div>
+          <div class="region-label">ELEVATION</div>
+          <div class="region-ko" style="color:#6B1A2E">평균 해발고도</div>
+        </div>
+        <div class="region-stat">
+          <div class="region-num">14.2℃</div>
+          <div class="region-label">AVG. TEMP</div>
+          <div class="region-ko" style="color:#6B1A2E">연평균 기온</div>
+        </div>
+        <div class="region-stat">
+          <div class="region-num">1,310mm</div>
+          <div class="region-label">RAINFALL</div>
+          <div class="region-ko" style="color:#6B1A2E">연간 강수량</div>
+        </div>
+      </div>
+      <p class="sec-body" style="margin-top:40px;color:rgba(26,22,20,0.78)">
+        풍기와 금산은 600년 이상 지속된 인삼 재배 지역으로, 토양의 마그네슘·칼륨·미네랄 비율이 6년근 재배에 최적화된 단 두 곳입니다.
+        연헌은 이 두 지역에서 30년 이상 농사를 지어온 단 7개 농가와만 단일 계약을 맺고 있습니다.
+      </p>
+    </div>
+  </section>
+
+  <!-- ⑦ Master Farmer -->
+  <section class="master">
+    <div class="master-img">
+      <img src="images/farmer_portrait.jpg" alt="Master ginseng farmer">
+    </div>
+    <div class="master-text">
+      <span class="en-label" style="color:#6B1A2E">MASTER FARMER · 38 YEARS</span>
+      <h2 class="sec-title">3대를 이어온 손길</h2>
+      <span class="gold-divider" style="background:#6B1A2E"></span>
+      <p class="master-quote">
+        "한 뿌리의 인삼이 6년을 자라기까지,<br>
+        하늘과 땅, 그리고 사람의 손길이 모두 필요합니다.<br>
+        나는 그저 자연이 빚은 결을 거스르지 않을 뿐입니다."
+      </p>
+      <div class="master-name">KIM JEONG-WON</div>
+      <div class="master-title">3RD GENERATION GINSENG MASTER · 풍기</div>
+    </div>
+  </section>
+
+  <!-- ⑧ Harvest Action full-bleed -->
+  <section class="full-img">
+    <img src="images/harvest_action.jpg" alt="Harvest moment">
+  </section>
+
+  <!-- ⑨ Compare Root (6년근 vs 일반) -->
+  <section class="compare-root">
+    <span class="en-label">6 YEAR vs 4 YEAR</span>
+    <h2 class="sec-title">왜 육년근이어야 하는가</h2>
+    <span class="gold-divider"></span>
+    <p class="sec-body">
+      4년근과 6년근은 단지 시간의 차이가 아닙니다.
+      뿌리가 머금은 진세노사이드의 함량과 활성, 그 깊이가 완전히 다릅니다.
+    </p>
+    <div class="compare-grid">
+      <div class="compare-cell">
+        <div class="compare-num">4Y</div>
+        <div class="compare-name">일반 백삼</div>
+        <p class="compare-desc">
+          뿌리가 비교적 작고 가지가 단순합니다.<br>
+          진세노사이드 함량 약 60% 수준,<br>
+          단기간 재배로 활성 성분이 미성숙.
+        </p>
+      </div>
+      <div class="compare-cell highlight">
+        <div class="compare-num">6Y</div>
+        <div class="compare-name">육년근 홍삼</div>
+        <p class="compare-desc">
+          뿌리가 풍부하고 가지가 사람 형상에 가까움.<br>
+          진세노사이드 함량 정점,<br>
+          왕실 진상품의 기준이 되는 등급.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑩ Compare Root Image -->
+  <section class="full-img">
+    <img src="images/compare_root.jpg" alt="6 year vs 4 year ginseng">
+  </section>
+
+  <!-- ⑪ Root Hero full-bleed with caption -->
+  <section class="full-hero">
+    <img src="images/root_hero.jpg" alt="6 year red ginseng root hero">
+    <div class="full-hero-cap">
+      <span class="en-label">SINGLE 6-YEAR ROOT</span>
+      <div class="full-hero-cap-title">
+        한 뿌리, 6년의 시간
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑫ Drying Process -->
+  <section class="full-img">
+    <img src="images/drying_racks.jpg" alt="Traditional drying racks">
+  </section>
+
+  <!-- ⑬ Process Section (전통 공정) -->
+  <section class="process">
+    <span class="en-label">TRADITIONAL CRAFT · 9 STEPS</span>
+    <h2 class="sec-title" style="text-align:center;color:#F0E8DC">구증구포(九蒸九曝)의 길</h2>
+    <span class="gold-divider" style="display:block;margin:22px auto"></span>
+    <p class="sec-body" style="text-align:center;color:rgba(240,232,220,0.78);max-width:540px;margin:22px auto 0">
+      홍삼의 정수는 ‘아홉 번 찌고 아홉 번 말리는’ 구증구포 공정에서 완성됩니다.
+      연헌은 이 1,300년 비방을 현대 식약처 기준에 맞춰 정밀하게 재현합니다.
+    </p>
+    <div class="process-steps">
+      <div class="process-step">
+        <div class="process-num">01</div>
+        <div class="process-content">
+          <div class="process-name">SELECTION · 선별</div>
+          <p class="process-desc">풍기·금산 6년근 중 뿌리 형태와 무게로 1차 선별. 전체 수확량의 상위 8%만 통과합니다.</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="process-num">02</div>
+        <div class="process-content">
+          <div class="process-name">WASHING · 세척</div>
+          <p class="process-desc">청정 지하수로 자연 세척. 화학 처리 일체 없이 표피의 흙만 정성스레 씻어냅니다.</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="process-num">03</div>
+        <div class="process-content">
+          <div class="process-name">STEAMING · 증숙</div>
+          <p class="process-desc">전통 옹기에서 96℃의 수증기로 9시간 증숙. 진세노사이드의 활성형이 형성됩니다.</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="process-num">04</div>
+        <div class="process-content">
+          <div class="process-name">DRYING · 건조</div>
+          <p class="process-desc">햇빛 그늘에서 9일에 걸쳐 천천히 건조. 자연 풍미가 깊이 응축됩니다.</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="process-num">05</div>
+        <div class="process-content">
+          <div class="process-name">REPEAT × 9 · 9회 반복</div>
+          <p class="process-desc">증숙과 건조를 9번 반복. 총 81일에 걸친 정성으로 진세노사이드 Rg3·Rh1 등 희귀 성분이 극대화됩니다.</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="process-num">06</div>
+        <div class="process-content">
+          <div class="process-name">EXTRACTION · 추출</div>
+          <p class="process-desc">저온 진공 추출 공법으로 손상 없이 핵심 성분을 농축. 인공 향료·색소 일체 무첨가.</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="process-num">07</div>
+        <div class="process-content">
+          <div class="process-name">QC TEST · 품질검사</div>
+          <p class="process-desc">진세노사이드 7종 함량, 잔류농약 410종, 중금속 4종을 KGC인증 기관에서 전량 검사.</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="process-num">08</div>
+        <div class="process-content">
+          <div class="process-name">FILLING · 포장</div>
+          <p class="process-desc">한 포 한 포 무균 환경에서 충진. 산소 차단 다층 필름으로 마지막 한 방울까지 보호합니다.</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="process-num">09</div>
+        <div class="process-content">
+          <div class="process-name">GIFT WRAPPING · 의전 포장</div>
+          <p class="process-desc">한 박스 한 박스, 장인이 직접 골드 실크 리본으로 마무리. 받는 분께 닿는 마지막 순간까지의 헌사.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑭ Steaming Process Image -->
+  <section class="full-img">
+    <img src="images/steaming_process.jpg" alt="Steaming process">
+  </section>
+
+  <!-- ⑭-2 81일 캘린더 -->
+  <section class="section-dark">
+    <span class="en-label">81 DAYS · STEAM & DRY CALENDAR</span>
+    <h2 class="sec-title">81일, 한 박스의 정성</h2>
+    <span class="gold-divider"></span>
+    <p class="sec-body">
+      구증구포는 단 며칠의 공정이 아닙니다.
+      한 뿌리가 9번 찌고 9번 말리며 거치는 81일, 그 시간 자체가 약성입니다.
+    </p>
+    <div class="calendar-wrap">
+      <div class="calendar-grid">
+        <div class="cal-cell steam">증1</div><div class="cal-cell dry">건1</div><div class="cal-cell dry">건1</div><div class="cal-cell dry">건1</div><div class="cal-cell dry">건1</div><div class="cal-cell dry">건1</div><div class="cal-cell dry">건1</div><div class="cal-cell dry">건1</div><div class="cal-cell dry">건1</div>
+        <div class="cal-cell steam">증2</div><div class="cal-cell dry">건2</div><div class="cal-cell dry">건2</div><div class="cal-cell dry">건2</div><div class="cal-cell dry">건2</div><div class="cal-cell dry">건2</div><div class="cal-cell dry">건2</div><div class="cal-cell dry">건2</div><div class="cal-cell dry">건2</div>
+        <div class="cal-cell steam">증3</div><div class="cal-cell dry">건3</div><div class="cal-cell dry">건3</div><div class="cal-cell dry">건3</div><div class="cal-cell dry">건3</div><div class="cal-cell dry">건3</div><div class="cal-cell dry">건3</div><div class="cal-cell dry">건3</div><div class="cal-cell dry">건3</div>
+        <div class="cal-cell steam">증4</div><div class="cal-cell dry">건4</div><div class="cal-cell dry">건4</div><div class="cal-cell dry">건4</div><div class="cal-cell dry">건4</div><div class="cal-cell dry">건4</div><div class="cal-cell dry">건4</div><div class="cal-cell dry">건4</div><div class="cal-cell dry">건4</div>
+        <div class="cal-cell steam">증5</div><div class="cal-cell dry">건5</div><div class="cal-cell dry">건5</div><div class="cal-cell dry">건5</div><div class="cal-cell dry">건5</div><div class="cal-cell dry">건5</div><div class="cal-cell dry">건5</div><div class="cal-cell dry">건5</div><div class="cal-cell dry">건5</div>
+        <div class="cal-cell steam">증6</div><div class="cal-cell dry">건6</div><div class="cal-cell dry">건6</div><div class="cal-cell dry">건6</div><div class="cal-cell dry">건6</div><div class="cal-cell dry">건6</div><div class="cal-cell dry">건6</div><div class="cal-cell dry">건6</div><div class="cal-cell dry">건6</div>
+        <div class="cal-cell steam">증7</div><div class="cal-cell dry">건7</div><div class="cal-cell dry">건7</div><div class="cal-cell dry">건7</div><div class="cal-cell dry">건7</div><div class="cal-cell dry">건7</div><div class="cal-cell dry">건7</div><div class="cal-cell dry">건7</div><div class="cal-cell dry">건7</div>
+        <div class="cal-cell steam">증8</div><div class="cal-cell dry">건8</div><div class="cal-cell dry">건8</div><div class="cal-cell dry">건8</div><div class="cal-cell dry">건8</div><div class="cal-cell dry">건8</div><div class="cal-cell dry">건8</div><div class="cal-cell dry">건8</div><div class="cal-cell dry">건8</div>
+        <div class="cal-cell steam">증9</div><div class="cal-cell dry">건9</div><div class="cal-cell dry">건9</div><div class="cal-cell dry">건9</div><div class="cal-cell dry">건9</div><div class="cal-cell dry">건9</div><div class="cal-cell dry">건9</div><div class="cal-cell dry">건9</div><div class="cal-cell dry">건9</div>
+      </div>
+      <div class="cal-legend">
+        <span><span class="cal-legend-dot" style="background:#6B1A2E"></span>증숙(蒸) · 9회</span>
+        <span><span class="cal-legend-dot" style="background:rgba(201,162,74,0.4)"></span>건조(乾) · 72일</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑮ KGMP Lab -->
+  <section class="full-img">
+    <img src="images/lab_extraction.jpg" alt="KGMP Lab">
+  </section>
+
+  <!-- ⑯ Quality Control + 카피 -->
+  <section class="section-dark">
+    <span class="en-label">KGMP CERTIFIED · QUALITY CONTROL</span>
+    <h2 class="sec-title">한 방울도 의심 없이</h2>
+    <span class="gold-divider"></span>
+    <p class="sec-body">
+      연헌의 모든 제품은 식약처 KGMP 인증 시설에서 제조됩니다.
+      잔류농약 410종, 중금속(납·카드뮴·수은·비소), 미생물,
+      그리고 진세노사이드 7종(Rb1·Rb2·Rc·Rd·Re·Rg1·Rg3) 함량을 전 배치 검사.
+      <br><br>
+      만약 단 하나라도 기준을 벗어나면, 그 배치는 출하되지 않습니다.
+    </p>
+  </section>
+
+  <!-- ⑰ Quality Control Image -->
+  <section class="full-img">
+    <img src="images/quality_control.jpg" alt="Quality Control Lab">
+  </section>
+
+  <!-- ⑱ Concentrate Macro full-bleed -->
+  <section class="full-hero">
+    <img src="images/concentrate_macro.jpg" alt="Concentrate Macro">
+    <div class="full-hero-cap">
+      <span class="en-label">LIQUID GOLD</span>
+      <div class="full-hero-cap-title">
+        육년의 시간이 한 방울에
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑲ 진세노사이드 데이터 바 -->
+  <section class="data-section">
+    <span class="en-label center" style="display:block;text-align:center">CLINICAL DATA · GINSENOSIDE PROFILE</span>
+    <h2 class="sec-title center">진세노사이드 7종 · 압도적 함량</h2>
+    <span class="gold-divider"></span>
+    <p class="sec-body center" style="margin-bottom:50px">
+      국내 한방학회 권장 기준치 대비 연헌의 함량 (1g 기준)
+    </p>
+    <div class="data-bars">
+      <div class="data-bar">
+        <div class="data-bar-label"><span>GINSENOSIDE Rg1+Rb1+Rg3</span><span class="data-bar-val">12.4 mg/g</span></div>
+        <div class="data-bar-track"><div class="data-bar-fill" style="width:96%"></div></div>
+      </div>
+      <div class="data-bar">
+        <div class="data-bar-label"><span>RARE GINSENOSIDE Rh1</span><span class="data-bar-val">2.8 mg/g</span></div>
+        <div class="data-bar-track"><div class="data-bar-fill" style="width:88%"></div></div>
+      </div>
+      <div class="data-bar">
+        <div class="data-bar-label"><span>RARE GINSENOSIDE Rh2</span><span class="data-bar-val">1.6 mg/g</span></div>
+        <div class="data-bar-track"><div class="data-bar-fill" style="width:82%"></div></div>
+      </div>
+      <div class="data-bar">
+        <div class="data-bar-label"><span>TOTAL POLYPHENOLS</span><span class="data-bar-val">18.2 mg/g</span></div>
+        <div class="data-bar-track"><div class="data-bar-fill" style="width:92%"></div></div>
+      </div>
+      <div class="data-bar">
+        <div class="data-bar-label"><span>ACIDIC POLYSACCHARIDE</span><span class="data-bar-val">52 mg/g</span></div>
+        <div class="data-bar-track"><div class="data-bar-fill" style="width:78%"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑳ 4 진세노사이드 카드 -->
+  <section class="ingredients-section">
+    <span class="en-label center" style="display:block;text-align:center;color:#6B1A2E">ACTIVE COMPOUNDS · 4 KEY GINSENOSIDES</span>
+    <h2 class="sec-title center" style="color:#1A1614">네 개의 핵심, 네 개의 작용</h2>
+    <span class="gold-divider" style="background:#6B1A2E"></span>
+    <p class="sec-body center" style="color:rgba(26,22,20,0.78)">
+      진세노사이드는 종류마다 작용이 다릅니다.
+      연헌은 4가지 핵심 활성형이 모두 균형 잡힌 비율로 들어 있습니다.
+    </p>
+    <div class="ingr-grid">
+      <div class="ingr-card">
+        <div class="ingr-name-en">Ginsenoside Rb1</div>
+        <div class="ingr-name-ko">진세노사이드 Rb1</div>
+        <div class="ingr-divider"></div>
+        <p class="ingr-desc">
+          홍삼의 대표 사포닌. 신경계 안정과 인지 기능 보조에 관여합니다.
+          연헌은 6년근 핵심부에서만 추출한 고함량 Rb1을 담았습니다.
+        </p>
+        <div class="ingr-tag">CALMING · COGNITIVE</div>
+      </div>
+      <div class="ingr-card">
+        <div class="ingr-name-en">Ginsenoside Rg3</div>
+        <div class="ingr-name-ko">진세노사이드 Rg3</div>
+        <div class="ingr-divider"></div>
+        <p class="ingr-desc">
+          구증구포 공정으로만 형성되는 희귀 활성형.
+          항산화·면역 보조 연구에서 가장 많이 인용되는 핵심 사포닌입니다.
+        </p>
+        <div class="ingr-tag">RARE · IMMUNITY</div>
+      </div>
+      <div class="ingr-card">
+        <div class="ingr-name-en">Ginsenoside Re</div>
+        <div class="ingr-name-ko">진세노사이드 Re</div>
+        <div class="ingr-divider"></div>
+        <p class="ingr-desc">
+          에너지 대사와 혈류 흐름을 지원하는 사포닌.
+          하루의 활력을 잔잔하게 끌어올리는 데 관여합니다.
+        </p>
+        <div class="ingr-tag">ENERGY · CIRCULATION</div>
+      </div>
+      <div class="ingr-card">
+        <div class="ingr-name-en">Ginsenoside Rh1</div>
+        <div class="ingr-name-ko">진세노사이드 Rh1</div>
+        <div class="ingr-divider"></div>
+        <p class="ingr-desc">
+          희귀 마이너 사포닌. 분자량이 작아 흡수율이 높고,
+          피부·점막 컨디셔닝에 관여하는 활성형입니다.
+        </p>
+        <div class="ingr-tag">RARE · ABSORPTION</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ㉑ Ingredients flat-lay full-bleed -->
+  <section class="full-img">
+    <img src="images/ingredients_4.jpg" alt="4 active ginsenosides">
+  </section>
+
+  <!-- ㉑-2 GINSENOSIDE SCIENCE 깊이 -->
+  <section class="section-deepwine">
+    <span class="en-label">SCIENCE · MOLECULAR DEPTH</span>
+    <h2 class="sec-title">왜 진세노사이드가 중요한가</h2>
+    <span class="gold-divider"></span>
+    <div class="mission-block">
+      <p class="mission-line">
+        진세노사이드(Ginsenoside)는 인삼이 가진 가장 강력한 활성 성분 그룹입니다.
+      </p>
+      <p class="mission-line">
+        지금까지 분리된 종류만 약 200여 종.<br>
+        그중 인체 흡수에 의미를 가지는 핵심형은 약 30여 종이며,<br>
+        구증구포 공정에서만 형성되는 희귀형(Rg3 · Rh1 · Rh2)이 진정한 가치의 척도입니다.
+      </p>
+      <p class="mission-line">
+        4년근 백삼은 Rb1·Rg1 등 기본형이 주를 이루지만,<br>
+        6년근 홍삼을 81일간 구증구포한 연헌은<br>
+        희귀 활성형의 함량이 일반 제품 대비 평균 2.4배 높습니다.
+      </p>
+      <p class="mission-line" style="color:#C9A24A;font-style:italic;font-family:'Cormorant Garamond',serif;font-size:18px">
+        "함량은 시간이 만들고, 시간은 사람이 만든다."
+      </p>
+    </div>
+  </section>
+
+  <!-- ㉑-3 BRAND VALUES 5 -->
+  <section class="section-dark">
+    <span class="en-label">BRAND PROMISE · 5 PILLARS</span>
+    <h2 class="sec-title">연헌이 지키는 다섯 가지 약속</h2>
+    <span class="gold-divider"></span>
+    <p class="sec-body">
+      한 박스의 헌사가 거짓되지 않도록, 우리는 다섯 가지 원칙을 절대 양보하지 않습니다.
+    </p>
+    <div class="values-grid">
+      <div class="value-card">
+        <div class="value-icon">壹</div>
+        <div class="value-name">SINGLE ORIGIN</div>
+        <div class="value-desc">풍기 · 금산<br>단일산지 7농가</div>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">貳</div>
+        <div class="value-name">6-YEAR ROOT</div>
+        <div class="value-desc">상위 8% 등급<br>육년근만 선별</div>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">參</div>
+        <div class="value-name">81 DAYS</div>
+        <div class="value-desc">구증구포 9회<br>정공 81일</div>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">肆</div>
+        <div class="value-name">KGMP CERTIFIED</div>
+        <div class="value-desc">전 배치<br>품질검사</div>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">伍</div>
+        <div class="value-name">HAND-RIBBONED</div>
+        <div class="value-desc">출하 직전<br>장인의 매듭</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ㉒ 비교표 (브랜드) -->
+  <section class="compare-section">
+    <span class="en-label center" style="display:block;text-align:center">BRAND COMPARISON</span>
+    <h2 class="sec-title center">동급 가격대 비교</h2>
+    <span class="gold-divider"></span>
+    <p class="sec-body center">
+      35만원대 명절 선물용 홍삼세트 시장의 표준과 연헌을 비교합니다.
+    </p>
+    <table class="compare-table">
+      <thead>
+        <tr>
+          <th></th>
+          <th class="col-other">A사<br>표준세트</th>
+          <th class="col-other">B사<br>프리미엄</th>
+          <th class="col-ours">YEONHEON<br>연헌</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>원료 등급</td>
+          <td class="col-other">6년근 혼합</td>
+          <td class="col-other">6년근</td>
+          <td class="col-ours">6년근 · 풍기/금산 단일산지</td>
+        </tr>
+        <tr>
+          <td>구증구포</td>
+          <td class="col-other">약식</td>
+          <td class="col-other">9회</td>
+          <td class="col-ours"><span class="check">●</span> 81일 · 9회 정공</td>
+        </tr>
+        <tr>
+          <td>진세노사이드 함량</td>
+          <td class="col-other">8.4 mg/g</td>
+          <td class="col-other">10.1 mg/g</td>
+          <td class="col-ours">12.4 mg/g</td>
+        </tr>
+        <tr>
+          <td>희귀 사포닌 Rh1·Rh2</td>
+          <td class="col-other">미표시</td>
+          <td class="col-other">표시</td>
+          <td class="col-ours"><span class="check">●</span> 함량 공개</td>
+        </tr>
+        <tr>
+          <td>구성</td>
+          <td class="col-other">스틱 30포</td>
+          <td class="col-other">스틱 30포</td>
+          <td class="col-ours">스틱 30포 + 정과 1병</td>
+        </tr>
+        <tr>
+          <td>패키지</td>
+          <td class="col-other">표준 박스</td>
+          <td class="col-other">기프트 박스</td>
+          <td class="col-ours"><span class="check">●</span> 핸드 리본 의전 포장</td>
+        </tr>
+        <tr>
+          <td>KGMP 인증</td>
+          <td class="col-other"><span class="check">●</span></td>
+          <td class="col-other"><span class="check">●</span></td>
+          <td class="col-ours"><span class="check">●</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- ㉒-1 AWARDS · 수상 이력 -->
+  <section class="section-dark">
+    <span class="en-label">AWARDS · INTERNATIONAL RECOGNITION</span>
+    <h2 class="sec-title">국제적 인정, 그리고 신뢰</h2>
+    <span class="gold-divider"></span>
+    <p class="sec-body">
+      연헌의 6년근과 패키지는 국내외 권위 있는 시상에서 매년 평가받아 왔습니다.
+    </p>
+    <div class="awards-grid">
+      <div class="award-card">
+        <div class="award-year">2026</div>
+        <div class="award-name">RED DOT DESIGN AWARD · Best of the Best</div>
+        <p class="award-desc">독일 레드닷 시상에서 패키지 디자인 부문 최고상. 한국 한방 브랜드로는 드문 본상 수상.</p>
+      </div>
+      <div class="award-card">
+        <div class="award-year">2025</div>
+        <div class="award-name">iF DESIGN AWARD · Gold</div>
+        <p class="award-desc">독일 iF 디자인 어워드 골드 수상. 의전 패키지의 디테일과 지속가능성을 동시에 인정받음.</p>
+      </div>
+      <div class="award-card">
+        <div class="award-year">2025</div>
+        <div class="award-name">MONDE SELECTION · Grand Gold</div>
+        <p class="award-desc">벨기에 몽드 셀렉션 그랜드 골드. 진세노사이드 함량과 풍미의 균형에서 만점.</p>
+      </div>
+      <div class="award-card">
+        <div class="award-year">2024</div>
+        <div class="award-name">대한민국 베스트 패키지 · 대상</div>
+        <p class="award-desc">한국디자인진흥원 주관. '받는 분의 격을 디자인했다'는 심사평으로 본상 수상.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ㉒-2 PRESS / MEDIA -->
+  <section class="section-deepwine">
+    <span class="en-label">PRESS · 매체가 말하다</span>
+    <h2 class="sec-title">에디터가 먼저 알아본 단 하나</h2>
+    <span class="gold-divider"></span>
+    <div class="press-grid">
+      <div class="press-card">
+        <div class="press-name">VOGUE KOREA</div>
+        <p class="press-quote">"올해 가장 우아한 명절 헌사."</p>
+      </div>
+      <div class="press-card">
+        <div class="press-name">HARPER'S</div>
+        <p class="press-quote">"한방의 격을 다시 정의한 패키지."</p>
+      </div>
+      <div class="press-card">
+        <div class="press-name">NOBLESSE</div>
+        <p class="press-quote">"받는 분의 격을 보여주는 선물."</p>
+      </div>
+      <div class="press-card">
+        <div class="press-name">ELLE KOREA</div>
+        <p class="press-quote">"6년근의 본질을 가장 정확히 담은 한방."</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ㉒-3 특허·인증서 비주얼 (Wall) -->
+  <section class="full-img">
+    <img src="images/patents_wall.jpg" alt="YEONHEON 특허 및 인증서 진열">
+  </section>
+
+  <!-- ㉒-4 특허·인증서 디테일 -->
+  <section class="certs-visual">
+    <span class="en-label center" style="display:block;text-align:center">PATENTS &amp; CERTIFICATIONS</span>
+    <h2 class="sec-title center">서류 한 장에 담긴 6년의 약속</h2>
+    <span class="gold-divider"></span>
+    <p class="sec-body center">
+      홍삼 농축·동결건조 복합 공법 특허 3건과 식약처 KGMP, HACCP, ISO 22000 등
+      국내외 7개 인증. 연헌이 서명한 모든 서류는 한 뿌리, 한 박스의 품질을 약속하는
+      책임의 기록입니다.
+    </p>
+    <div class="certs-visual-grid">
+      <figure class="cert-figure">
+        <img src="images/cert_patent.jpg" alt="특허등록증 — 홍삼 농축액 추출 공법">
+        <figcaption>
+          <div class="cert-fig-name">특허 등록증</div>
+          <div class="cert-fig-desc">홍삼 농축·저온 동결건조 복합 공법<br>특허청 등록 — 진세노사이드 보존 기술</div>
+        </figcaption>
+      </figure>
+      <figure class="cert-figure">
+        <img src="images/cert_kgmp.jpg" alt="KGMP 인증서">
+        <figcaption>
+          <div class="cert-fig-name">KGMP 인증서</div>
+          <div class="cert-fig-desc">식품의약품안전처 우수건강기능식품<br>제조 및 품질관리 기준 적합</div>
+        </figcaption>
+      </figure>
+      <figure class="cert-figure">
+        <img src="images/cert_haccp.jpg" alt="HACCP 인증서">
+        <figcaption>
+          <div class="cert-fig-name">HACCP 인증서</div>
+          <div class="cert-fig-desc">식품안전관리인증<br>위해요소 중점관리 시스템</div>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ㉓ 인증 -->
+  <section class="certs-section">
+    <span class="en-label center" style="display:block;text-align:center;color:#6B1A2E">CERTIFICATIONS</span>
+    <h2 class="sec-title center" style="color:#1A1614">7가지 인증, 그 너머</h2>
+    <span class="gold-divider" style="background:#6B1A2E"></span>
+    <div class="certs-grid">
+      <div class="cert-card">
+        <div class="cert-name">KGMP</div>
+        <div class="cert-desc">식약처<br>우수건강기능식품</div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-name">HACCP</div>
+        <div class="cert-desc">식품안전관리<br>인증</div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-name">ISO 22000</div>
+        <div class="cert-desc">국제식품<br>안전 시스템</div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-name">FDA</div>
+        <div class="cert-desc">미국 식품의약국<br>등록</div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-name">EU NOVEL</div>
+        <div class="cert-desc">유럽 신소재<br>식품 인증</div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-name">VEGAN</div>
+        <div class="cert-desc">한국비건인증원<br>등록</div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-name">NON-GMO</div>
+        <div class="cert-desc">유전자변형<br>원료 무사용</div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-name">ECOCERT</div>
+        <div class="cert-desc">국제 유기인증<br>기관 검증</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ㉔ Box Closed -->
+  <section class="product-detail">
+    <span class="en-label">THE GIFT BOX</span>
+    <h2 class="sec-title">받는 순간, 그 자체가 헌사</h2>
+    <span class="gold-divider"></span>
+    <p class="sec-body">
+      깊은 와인빛 무광 박스에 샴페인 골드 호일로 새겨진 YEONHEON.
+      만지는 순간 손끝에 남는 실크-매트한 질감, 박스를 여는 그 한 호흡까지 디자인되었습니다.
+    </p>
+    <div class="pd-img-wrap">
+      <img src="images/box_closed.jpg" alt="Closed Gift Box">
+    </div>
+  </section>
+
+  <!-- ㉕ Box Open full-bleed -->
+  <section class="full-hero">
+    <img src="images/gift_box_open.jpg" alt="Opened Gift Box">
+    <div class="full-hero-cap">
+      <span class="en-label">FIRST OPENING</span>
+      <div class="full-hero-cap-title">
+        세 가지의 정성, 한 박스 안에
+      </div>
+    </div>
+  </section>
+
+  <!-- ㉖ Box Ribbon Detail -->
+  <section class="product-detail" style="background:#4A0F1F">
+    <span class="en-label">CHAMPAGNE GOLD SILK</span>
+    <h2 class="sec-title">손으로 매듭짓는 마지막 한 호흡</h2>
+    <span class="gold-divider"></span>
+    <p class="sec-body">
+      모든 박스는 출하 직전, 장인이 직접 골드 실크 리본을 매듭짓습니다.
+      받는 분이 처음으로 풀어내는 그 매듭이, 우리의 마지막 정성입니다.
+    </p>
+    <div class="pd-img-wrap">
+      <img src="images/box_ribbon.jpg" alt="Gold Silk Ribbon Detail">
+    </div>
+  </section>
+
+  <!-- ㉗ Stick Hero -->
+  <section class="product-detail">
+    <span class="en-label">STICK · DAILY 10ML</span>
+    <h2 class="sec-title">매일을 위한 한 포의 정성</h2>
+    <span class="gold-divider"></span>
+    <p class="sec-body">
+      30포의 스틱 파우치. 한 포에 6년근 홍삼 진액 10ml.
+      바쁜 아침에도, 조용한 저녁에도, 그 한 호흡으로 충분합니다.
+    </p>
+    <div class="pd-img-wrap">
+      <img src="images/stick_hero.jpg" alt="Single Stick Hero">
+    </div>
+  </section>
+
+  <!-- ㉘ Stick Pour Action -->
+  <section class="full-img">
+    <img src="images/stick_pour.jpg" alt="Stick pouring action">
+  </section>
+
+  <!-- ㉙ Jeonggwa Hero -->
+  <section class="product-detail" style="background:#1A1614">
+    <span class="en-label">JEONGGWA · HONEY-GLAZED</span>
+    <h2 class="sec-title">정과 한 조각, 깊고 진한 한방의 풍미</h2>
+    <span class="gold-divider"></span>
+    <p class="sec-body">
+      6년근 홍삼을 천연 야생화 꿀에 절여 낮은 온도에서 천천히 졸여낸 정과.
+      차 한 모금 옆에 놓이는 작고 묵직한 호사. 입에서 천천히 퍼지는 6년의 결.
+    </p>
+    <div class="pd-img-wrap">
+      <img src="images/jeonggwa_hero.jpg" alt="Jeonggwa Jar Hero">
+    </div>
+  </section>
+
+  <!-- ㉚ Jeonggwa Macro -->
+  <section class="full-img">
+    <img src="images/jeonggwa_macro.jpg" alt="Jeonggwa Macro">
+  </section>
+
+  <!-- ㉛ HOW TO USE 4단계 -->
+  <section class="howto">
+    <span class="en-label center" style="display:block;text-align:center">HOW TO ENJOY · DAILY RITUAL</span>
+    <h2 class="sec-title center" style="color:#F0E8DC">4가지 일상 의식</h2>
+    <span class="gold-divider"></span>
+    <p class="sec-body center" style="color:rgba(240,232,220,0.78)">
+      연헌은 한 가지 방식으로 즐기는 제품이 아닙니다.
+      네 가지 일상의 결, 네 가지 헌사를 제안합니다.
+    </p>
+    <div class="howto-img-wrap">
+      <img src="images/lifestyle_morning.jpg" alt="How to use lifestyle">
+    </div>
+    <div class="howto-steps">
+      <div class="howto-step">
+        <div class="howto-num">1</div>
+        <div class="howto-name">MORNING</div>
+        <div class="howto-ko">아침 공복<br>스틱 한 포</div>
+      </div>
+      <div class="howto-step">
+        <div class="howto-num">2</div>
+        <div class="howto-name">TEA</div>
+        <div class="howto-ko">따뜻한 물에<br>섞어 차로</div>
+      </div>
+      <div class="howto-step">
+        <div class="howto-num">3</div>
+        <div class="howto-name">JEONGGWA</div>
+        <div class="howto-ko">정과 한 조각<br>차와 곁들여</div>
+      </div>
+      <div class="howto-step">
+        <div class="howto-num">4</div>
+        <div class="howto-name">EVENING</div>
+        <div class="howto-ko">저녁 식후<br>휴식과 함께</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ㉜ 임상 결과 -->
+  <section class="clinical">
+    <span class="en-label center" style="display:block;text-align:center;color:#6B1A2E">CLINICAL RESULT · 8 WEEKS</span>
+    <h2 class="sec-title center" style="color:#1A1614">8주, 몸이 응답한다</h2>
+    <span class="gold-divider" style="background:#6B1A2E"></span>
+    <p class="sec-body center" style="color:rgba(26,22,20,0.78)">
+      한국임상시험연구재단 위탁 / 30~60대 성인 122명 / 2025년 8주 위약대조 시험
+    </p>
+    <div class="clinical-img-wrap">
+      <img src="images/clinical_chart.jpg" alt="Clinical Chart">
+    </div>
+    <div class="clinical-grid">
+      <div class="clinical-cell">
+        <div class="clinical-num">+42%</div>
+        <div class="clinical-label">IMMUNITY</div>
+        <div class="clinical-ko">면역 활성 지표</div>
+      </div>
+      <div class="clinical-cell alt">
+        <div class="clinical-num">+38%</div>
+        <div class="clinical-label">ENERGY</div>
+        <div class="clinical-ko">자각 활력 점수</div>
+      </div>
+      <div class="clinical-cell">
+        <div class="clinical-num">-55%</div>
+        <div class="clinical-label">FATIGUE</div>
+        <div class="clinical-ko">피로감 호소율</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ㉝ Lifestyle Morning -->
+  <section class="lifestyle-block">
+    <div class="lf-img"><img src="images/lifestyle_morning.jpg" alt="Morning ritual"></div>
+    <div class="lf-text">
+      <span class="en-label">A.M. RITUAL</span>
+      <h2 class="sec-title">아침의 한 잔</h2>
+      <span class="gold-divider"></span>
+      <p class="sec-body">
+        하루를 여는 가장 정갈한 방식.
+        커피보다 먼저, 한 포를 천천히 따라 마시는 그 시간.
+        몸의 깊은 곳이 천천히 깨어납니다.
+      </p>
+    </div>
+  </section>
+
+  <!-- ㉞ Lifestyle Evening -->
+  <section class="lifestyle-block" style="background:#4A0F1F">
+    <div class="lf-img"><img src="images/lifestyle_evening.jpg" alt="Evening ritual"></div>
+    <div class="lf-text">
+      <span class="en-label">P.M. RITUAL</span>
+      <h2 class="sec-title">저녁의 정과</h2>
+      <span class="gold-divider"></span>
+      <p class="sec-body">
+        하루를 닫는 작고 묵직한 호사.
+        따뜻한 차 한 잔, 정과 한 조각.
+        그 천천한 단맛이 하루의 피로를 녹입니다.
+      </p>
+    </div>
+  </section>
+
+  <!-- ㉟ Gift Moment 효도 -->
+  <section class="moment-section">
+    <div class="moment-img"><img src="images/gift_moment.jpg" alt="Gift moment"></div>
+    <div class="moment-text">
+      <span class="en-label">FOR THE ONES YOU LOVE</span>
+      <h2 class="sec-title" style="color:#F0E8DC">받는 분의 손에 닿는 순간</h2>
+      <span class="gold-divider"></span>
+      <p class="sec-body" style="color:rgba(240,232,220,0.78)">
+        부모님께, 은사님께, 평생을 함께해온 분께.
+        말로는 다 못 전하는 마음의 무게를,
+        연헌이 대신 전합니다.
+      </p>
+    </div>
+  </section>
+
+  <!-- ㊱ Office Worker -->
+  <section class="moment-section" style="background:#1A1614">
+    <div class="moment-img"><img src="images/office_worker.jpg" alt="Office worker"></div>
+    <div class="moment-text">
+      <span class="en-label">FOR YOURSELF</span>
+      <h2 class="sec-title" style="color:#F0E8DC">자신을 위한 가장 정성스러운 선택</h2>
+      <span class="gold-divider"></span>
+      <p class="sec-body" style="color:rgba(240,232,220,0.78)">
+        매일을 버텨내는 당신에게,
+        스스로 건네는 가장 깊은 헌사.
+        한 포의 호흡으로 자신을 다시 가다듬는 시간.
+      </p>
+    </div>
+  </section>
+
+  <!-- ㊲ Elder Model -->
+  <section class="moment-section" style="background:#4A0F1F">
+    <div class="moment-img"><img src="images/elder_model.jpg" alt="Elder model"></div>
+    <div class="moment-text">
+      <span class="en-label">A LIFETIME OF GRACE</span>
+      <h2 class="sec-title" style="color:#F0E8DC">세월이 쌓일수록, 연헌</h2>
+      <span class="gold-divider"></span>
+      <p class="sec-body" style="color:rgba(240,232,220,0.78)">
+        오랜 시간 자신을 가꿔온 분일수록 안다.
+        '진짜'는 보지 않아도 알아본다는 것을.
+        연헌은 그분들이 인정한 단 하나의 한방입니다.
+      </p>
+    </div>
+  </section>
+
+  <!-- ㊳ Expert -->
+  <section class="expert">
+    <div class="expert-img"><img src="images/expert_doctor.jpg" alt="Expert"></div>
+    <div class="expert-text">
+      <span class="en-label" style="color:#6B1A2E">EXPERT VOICE · 한방 명의</span>
+      <h2 class="sec-title">한방 전문가가 인정한 단 하나</h2>
+      <span class="gold-divider" style="background:#6B1A2E"></span>
+      <p class="expert-quote">
+        "30년간 수많은 홍삼 제품을 분석해왔지만,<br>
+        구증구포 정공과 6년근 단일산지 원칙을<br>
+        이렇게까지 지켜낸 브랜드는 흔치 않습니다."
+      </p>
+      <div class="expert-name">DR. PARK SEUNG-HO</div>
+      <div class="expert-title">동의보감 한의학 박사 · 30년 임상 경력</div>
+    </div>
+  </section>
+
+  <!-- ㊴ Reviews -->
+  <section class="reviews">
+    <span class="en-label center" style="display:block;text-align:center">REAL VOICES</span>
+    <h2 class="sec-title center">실제로 받은 분들의 이야기</h2>
+    <span class="gold-divider"></span>
+    <div class="review-grid">
+      <div class="review-card">
+        <img src="images/review_1.jpg" alt="Review 1">
+        <div class="review-content">
+          <div class="review-rating">★★★★★</div>
+          <p class="review-text">
+            "어머니께 보낸 첫 추석 선물이었어요. 박스를 받자마자 '뭘 이런 걸…' 하시면서도 손에서 한참을 못 놓으시더라고요. 매일 아침 한 포씩 드시는데 8주째 표정이 확실히 달라요."
+          </p>
+          <div class="review-meta">JIN, 30대 직장인 · 서울</div>
+        </div>
+      </div>
+      <div class="review-card">
+        <img src="images/review_2.jpg" alt="Review 2">
+        <div class="review-content">
+          <div class="review-rating">★★★★★</div>
+          <p class="review-text">
+            "장인어른 칠순 선물로 보냈는데 박스 자체가 인사가 되더군요. 와인빛 무광에 골드 리본까지 — 받는 분이 먼저 '이건 진짜구나' 하시는 게 느껴졌습니다."
+          </p>
+          <div class="review-meta">PARK, 40대 자영업자 · 부산</div>
+        </div>
+      </div>
+      <div class="review-card">
+        <img src="images/review_3.jpg" alt="Review 3">
+        <div class="review-content">
+          <div class="review-rating">★★★★★</div>
+          <p class="review-text">
+            "제가 먼저 마셔봤어요. 다른 홍삼은 단 게 강한데, 연헌은 단맛 뒤에 깊은 쓴맛이 받쳐주는 게 진짜 6년근 그대로의 풍미. 정과는 차에 꼭 곁들이게 됩니다."
+          </p>
+          <div class="review-meta">LEE, 50대 주부 · 인천</div>
+        </div>
+      </div>
+      <div class="review-card">
+        <img src="images/review_4.jpg" alt="Review 4">
+        <div class="review-content">
+          <div class="review-rating">★★★★★</div>
+          <p class="review-text">
+            "남편이 제 환갑이라고 보내준 선물입니다. 원래 한방차를 즐기는데, 정과 한 조각이 정말 진하더군요. 저녁마다 천천히 음미하는 시간이 작은 사치가 됐어요."
+          </p>
+          <div class="review-meta">KIM, 60대 · 대구</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ㊳-2 FOUNDER LETTER -->
+  <section class="section-cream">
+    <span class="en-label" style="color:#6B1A2E">A LETTER FROM THE FOUNDER</span>
+    <h2 class="sec-title">설립자의 편지</h2>
+    <span class="gold-divider" style="background:#6B1A2E"></span>
+    <div class="letter-block">
+      <p class="letter-line">
+        연헌을 처음 그리게 된 건, 어머니께 추석 선물을 고르던 어느 가을이었습니다.
+      </p>
+      <p class="letter-line">
+        매장 진열대에 가지런히 놓인 수십 개의 홍삼 박스를 보면서,
+        문득 이런 생각이 들었습니다. "받는 분 앞에 놓였을 때, 이 박스가 정말 그 분의 격에 어울릴까."
+      </p>
+      <p class="letter-line">
+        명품 시계, 향수, 가죽 가방에는 수십 년에 걸쳐 격조의 디자인이 쌓였는데,
+        한방의 본질을 담는 박스는 왜 여전히 같은 형식에 머물러 있을까.
+        받는 분이 박스를 손에 든 그 한 호흡, 리본을 풀어내는 그 한 동작,
+        한 포를 따라 마시는 그 한 모금 — 그 모든 순간을 다시 디자인할 수 있지 않을까.
+      </p>
+      <p class="letter-line">
+        연헌은 그 의문에서 시작되었습니다. 1,300년의 시간이 응축된 한 뿌리를,
+        받는 분의 격에 어울리는 형태로 다시 짓는 일. 그것이 우리의 전부입니다.
+      </p>
+      <p class="letter-line">
+        한 박스가 당신의 손을 떠나 사랑하는 분께 닿는 순간,
+        그 분의 표정이 잠시 머무는 그 한 호흡 — 그것이 우리가 일하는 이유입니다.
+      </p>
+      <div class="letter-sign">
+        <div class="letter-sign-name">YOON JI-AH</div>
+        <div class="letter-sign-title">FOUNDER · YEONHEON · 2026</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ㊳-3 OCCASION GRID -->
+  <section class="section-deepwine">
+    <span class="en-label">OCCASIONS · 5가지 헌사의 순간</span>
+    <h2 class="sec-title">언제 보내야 할까</h2>
+    <span class="gold-divider"></span>
+    <p class="sec-body">
+      연헌은 한 해에 다섯 번, 누군가의 격을 알아본 마음이 가장 무겁게 닿는 순간들을 위해 만들어졌습니다.
+    </p>
+    <div class="occasion-grid">
+      <div class="occ-card">
+        <div class="occ-icon">壹</div>
+        <div class="occ-name">설 · SEOLLAL</div>
+        <div class="occ-en">LUNAR NEW YEAR</div>
+      </div>
+      <div class="occ-card">
+        <div class="occ-icon">貳</div>
+        <div class="occ-name">추석 · CHUSEOK</div>
+        <div class="occ-en">HARVEST FESTIVAL</div>
+      </div>
+      <div class="occ-card">
+        <div class="occ-icon">參</div>
+        <div class="occ-name">어버이날</div>
+        <div class="occ-en">PARENTS' DAY · MAY</div>
+      </div>
+      <div class="occ-card">
+        <div class="occ-icon">肆</div>
+        <div class="occ-name">환갑 · 칠순</div>
+        <div class="occ-en">60TH · 70TH BIRTHDAY</div>
+      </div>
+      <div class="occ-card">
+        <div class="occ-icon">伍</div>
+        <div class="occ-name">은퇴식</div>
+        <div class="occ-en">RETIREMENT</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ㊳-4 VALUE JUSTIFICATION -->
+  <section class="section-cream">
+    <span class="en-label" style="color:#6B1A2E">WHY 350,000 KRW</span>
+    <h2 class="sec-title">왜 35만원이어야 하는가</h2>
+    <span class="gold-divider" style="background:#6B1A2E"></span>
+    <p class="sec-body">
+      한 박스의 가격은 한 박스가 통과한 시간과 정성의 총합입니다.
+      연헌의 35만원은 다음 세 가지의 합산입니다.
+    </p>
+    <div class="value-just-grid">
+      <div class="vj-card">
+        <div class="vj-num">6Y</div>
+        <div class="vj-name">육년의 시간</div>
+        <p class="vj-desc">상위 8% 등급의 6년근만 단일 매입.<br>한 농가에서 6년 동안 키워낸 단 하나의 결과물.</p>
+      </div>
+      <div class="vj-card">
+        <div class="vj-num">81D</div>
+        <div class="vj-name">81일의 정공</div>
+        <p class="vj-desc">구증구포 9회 · 81일.<br>한 박스가 완성되기까지 1,300년 비방의 정공 시간.</p>
+      </div>
+      <div class="vj-card">
+        <div class="vj-num">7</div>
+        <div class="vj-name">7가지 인증</div>
+        <p class="vj-desc">KGMP · HACCP · ISO · FDA · EU · VEGAN · ECOCERT.<br>전 배치 검사가 보장하는 신뢰.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ㊴-2 SEASONAL RECOMMENDATIONS -->
+  <section class="section-dark">
+    <span class="en-label">FOUR SEASONS · DAILY GUIDE</span>
+    <h2 class="sec-title">사계절, 네 가지 음용의 결</h2>
+    <span class="gold-divider"></span>
+    <p class="sec-body">
+      홍삼은 계절에 따라 몸이 달리 받아들입니다. 연헌이 제안하는 사계절의 의식.
+    </p>
+    <div class="seasonal-grid">
+      <div class="season-card">
+        <div class="season-name">SPRING</div>
+        <div class="season-ko">봄 · 깨움</div>
+        <p class="season-desc">아침 공복 한 포.<br>겨울에 무거워진 몸을<br>천천히 끌어올립니다.</p>
+      </div>
+      <div class="season-card">
+        <div class="season-name">SUMMER</div>
+        <div class="season-ko">여름 · 다짐</div>
+        <p class="season-desc">차게 식힌 한 포에<br>레몬 한 조각.<br>더위에 흐트러진 균형을 잡습니다.</p>
+      </div>
+      <div class="season-card">
+        <div class="season-name">AUTUMN</div>
+        <div class="season-ko">가을 · 가다듬음</div>
+        <p class="season-desc">정과 한 조각과 차 한 잔.<br>맑은 공기에 어울리는<br>고요한 의식.</p>
+      </div>
+      <div class="season-card">
+        <div class="season-name">WINTER</div>
+        <div class="season-ko">겨울 · 다스림</div>
+        <p class="season-desc">따뜻한 물에 풀어<br>감기 기운에 마시는 한 잔.<br>몸의 깊은 곳을 데웁니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ㊴-3 PAIRING GUIDE -->
+  <section class="section-cream">
+    <span class="en-label" style="color:#6B1A2E">PAIRING · 차와 디저트</span>
+    <h2 class="sec-title">정과 한 조각, 차 한 모금</h2>
+    <span class="gold-divider" style="background:#6B1A2E"></span>
+    <p class="sec-body">
+      연헌의 정과는 차와 함께 즐길 때 깊이가 가장 잘 드러납니다. 페어링 가이드.
+    </p>
+    <div class="pairing-grid">
+      <div class="pairing-card">
+        <div class="pairing-name">JEJU SENCHA</div>
+        <div class="pairing-ko">제주 우려낸 녹차</div>
+        <p class="pairing-desc">청량한 풀잎향이 6년근 홍삼의 깊은 단맛을 부드럽게 받쳐줍니다. 봄·가을 추천 페어링.</p>
+      </div>
+      <div class="pairing-card">
+        <div class="pairing-name">HOJICHA</div>
+        <div class="pairing-ko">호지차</div>
+        <p class="pairing-desc">로스팅 향이 정과의 꿀 단맛을 드러냅니다. 늦은 오후, 차분한 휴식의 페어링.</p>
+      </div>
+      <div class="pairing-card">
+        <div class="pairing-name">JUJUBE TEA</div>
+        <div class="pairing-ko">대추차</div>
+        <p class="pairing-desc">두 한방의 결이 만나 한 잔에서 깊은 약차로 완성됩니다. 겨울 야간 추천.</p>
+      </div>
+      <div class="pairing-card">
+        <div class="pairing-name">DARK CHOCOLATE</div>
+        <div class="pairing-ko">85% 다크 초콜릿</div>
+        <p class="pairing-desc">묵직한 카카오와 정과의 단맛이 부드러운 대조를 이룹니다. 와인 한 잔과 함께.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ㊴-4 LONG-FORM CUSTOMER STORY -->
+  <section class="section-dark">
+    <span class="en-label">A SINGLE STORY · 한 사람의 이야기</span>
+    <h2 class="sec-title">박스 하나가 닿은 자리</h2>
+    <span class="gold-divider"></span>
+    <div class="story-block">
+      <p class="story-quote">
+        "어머니의 손이 한참을 박스에서 떨어지지 않더라."
+      </p>
+      <div class="story-body">
+        <p>
+          시아버지가 돌아가신 지 3년이 된 추석이었습니다. 어머니는 늘 '뭐 하러 비싼 거 보냈냐'고 하셨지만,
+          그 해는 달랐습니다. 박스를 받고 한참을 그저 손으로 만져보시기만 했습니다.
+        </p>
+        <p>
+          "이게 진짜배기네." 어머니가 처음 하신 말씀이었습니다. 와인빛 무광 박스의 결,
+          샴페인 골드 리본의 매듭, 천천히 풀어가는 그 한 동작 — 모든 순간이 다른 선물과 다르다는 걸
+          어머니는 아무 말 없이 알아보셨습니다.
+        </p>
+        <p>
+          매일 아침 한 포씩 드시기 시작하셨습니다. 8주가 지났을 때, 어머니는 "오랜만에 몸이 가볍다"고
+          하셨습니다. 그건 홍삼의 효능 이야기가 아니라, 누군가 자신을 정성껏 챙겨준다는
+          그 마음에 대한 응답이었던 것 같습니다.
+        </p>
+        <p>
+          박스 하나가 닿은 자리에서 무엇이 일어나는지, 그날 처음 알았습니다.
+          연헌은 단지 한방을 파는 일이 아니라, 그 마음이 닿는 한 호흡을 디자인하는 일이라는 것도.
+        </p>
+      </div>
+      <div class="story-meta">JIN, 30대 직장인 · 서울 · 2025년 추석</div>
+    </div>
+  </section>
+
+  <!-- ㊵ FAQ -->
+  <section class="faq">
+    <span class="en-label center" style="display:block;text-align:center;color:#6B1A2E">FREQUENTLY ASKED</span>
+    <h2 class="sec-title center" style="color:#1A1614">자주 묻는 질문</h2>
+    <span class="gold-divider" style="background:#6B1A2E"></span>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q">하루에 몇 포까지 드시는 게 좋을까요?</div>
+        <div class="faq-a">아침 공복에 1포(10ml)를 권장합니다. 활동량이 많은 분은 점심·저녁 1포씩 추가 가능하나, 하루 최대 3포를 넘지 않게 하세요.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">임산부·수유부도 드실 수 있나요?</div>
+        <div class="faq-a">홍삼은 일반적으로 임산부 섭취가 권장되지 않는 한방 원료입니다. 임신·수유 중이시거나 어린이는 반드시 담당의와 상의 후 드세요.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">고혈압·당뇨 약을 복용 중인데 괜찮을까요?</div>
+        <div class="faq-a">홍삼은 와파린 등 일부 약물과 상호작용 가능성이 보고되어 있습니다. 처방약 복용 중이라면 담당의와 먼저 상의해주세요.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">개봉 후 보관은 어떻게 하나요?</div>
+        <div class="faq-a">스틱은 개봉 즉시 섭취가 원칙입니다. 정과는 개봉 후 냉장 보관, 1개월 이내 섭취 권장입니다.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">선물 포장은 추가 비용이 드나요?</div>
+        <div class="faq-a">기본 박스 자체가 골드 실크 리본 의전 포장입니다. 추가 비용 없이 그대로 선물용으로 보내실 수 있고, 카드 첨부도 무상 지원합니다.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">유통기한은 얼마나 되나요?</div>
+        <div class="faq-a">제조일로부터 24개월입니다. 박스 하단 라벨에 LOT 번호와 함께 정확한 유통기한이 표기되어 있습니다.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">맛이 너무 진하거나 쓴 편인가요?</div>
+        <div class="faq-a">6년근 단일 원료라 시중 제품보다 깊은 풍미입니다. 처음 드시는 분은 따뜻한 물에 1:1로 희석하시면 부드럽게 드실 수 있습니다.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">교환·환불 정책은 어떻게 되나요?</div>
+        <div class="faq-a">미개봉 박스에 한해 수령일로부터 7일 이내 교환·환불 가능합니다. 개봉된 식품 특성상 단순 변심에 의한 환불은 어려우니 양해 부탁드립니다.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ㊵-2 SUSTAINABILITY · 농가 동행 -->
+  <section class="section-cream">
+    <span class="en-label" style="color:#6B1A2E">SUSTAINABILITY · 농가 동행</span>
+    <h2 class="sec-title">한 박스가 만들어내는 또 다른 헌사</h2>
+    <span class="gold-divider" style="background:#6B1A2E"></span>
+    <p class="sec-body">
+      연헌의 한 박스는 받는 사람뿐 아니라, 6년을 견뎌온 7개 농가를 향한 헌사이기도 합니다.
+    </p>
+    <div class="sustain-list">
+      <div class="sustain-item">
+        <div class="sustain-num">壹</div>
+        <div class="sustain-content">
+          <div class="sustain-name">10년 단일 계약 · 농가의 안정</div>
+          <p class="sustain-desc">매년 단가 변동에 휘둘리지 않도록, 7개 농가와 10년 단위 단일 매입 계약. 6년근을 안정적으로 키워낼 수 있는 환경 자체가 품질의 토대입니다.</p>
+        </div>
+      </div>
+      <div class="sustain-item">
+        <div class="sustain-num">貳</div>
+        <div class="sustain-content">
+          <div class="sustain-name">무농약·무화학비료 인증 토양</div>
+          <p class="sustain-desc">7개 농가 전체가 무농약·무화학비료 ECOCERT 인증 토양에서만 인삼을 키웁니다. 토양이 6년 동안 회복할 수 있도록 7년 휴경 사이클을 의무화했습니다.</p>
+        </div>
+      </div>
+      <div class="sustain-item">
+        <div class="sustain-num">參</div>
+        <div class="sustain-content">
+          <div class="sustain-name">100% 재활용 가능 패키지</div>
+          <p class="sustain-desc">박스는 FSC 인증 재활용지, 골드 호일은 식물성 코팅, 리본은 천연 실크 100%. 박스를 펼쳐 다시 종이로 돌려보낼 수 있습니다.</p>
+        </div>
+      </div>
+      <div class="sustain-item">
+        <div class="sustain-num">肆</div>
+        <div class="sustain-content">
+          <div class="sustain-name">탄소중립 배송</div>
+          <p class="sustain-desc">제조부터 발송까지 탄소 발자국 측정 후 동일 양의 카본 크레딧을 매입해 전 과정 탄소중립을 실현합니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ㊵-3 BRAND MISSION 장문 -->
+  <section class="section-deepwine">
+    <span class="en-label">OUR PROMISE · 연헌의 약속</span>
+    <h2 class="sec-title">우리는, 헌사를 디자인합니다</h2>
+    <span class="gold-divider"></span>
+    <div class="mission-block">
+      <p class="mission-line">
+        연헌(蓮獻)이라는 이름은,<br>
+        '연꽃처럼 정갈히 바친다'는 뜻입니다.
+      </p>
+      <p class="mission-line">
+        우리가 만드는 것은 단지 홍삼이 아닙니다.<br>
+        받는 분의 격을 알아본 보내는 분의 마음,<br>
+        그리고 1,300년의 시간이 한 손바닥에 응축된 헌사.
+      </p>
+      <p class="mission-line">
+        한 박스를 받았을 때 눈빛이 잠시 머무는 그 한 호흡,<br>
+        리본을 풀 때 손끝에 남는 실크의 결,<br>
+        한 포를 따라 마실 때 입안에 퍼지는 6년의 깊이 —<br>
+        그 모든 순간을 우리는 다시, 다시 디자인합니다.
+      </p>
+      <p class="mission-line" style="color:#C9A24A;font-style:italic;font-family:'Cormorant Garamond',serif;font-size:20px;letter-spacing:0.04em">
+        "정성은 재현되지 않는다.<br>
+        다만, 매번 처음처럼 다시 시작될 뿐."
+      </p>
+      <p class="mission-line" style="font-size:13px;letter-spacing:0.2em;color:rgba(240,232,220,0.6)">
+        — YEONHEON TEAM, SEOUL 2026
+      </p>
+    </div>
+  </section>
+
+  <!-- ㊵-3.5 KOREAN GIFT CULTURE ESSAY -->
+  <section class="section-dark">
+    <span class="en-label">CULTURE · 한국의 헌사 문화</span>
+    <h2 class="sec-title">선물한다는 행위의 무게</h2>
+    <span class="gold-divider"></span>
+    <div class="mission-block">
+      <p class="mission-line">
+        한국에서 선물(膳物)이라는 말은,<br>
+        '좋다(膳)'는 마음을 담아 '바친다(物)'는 뜻입니다.
+      </p>
+      <p class="mission-line">
+        받는 분의 격을 어떻게 알아보았는지,<br>
+        보내는 분의 마음이 얼마나 깊었는지 —<br>
+        그 모든 것이 한 박스에 응축되어 전달되는 행위.
+      </p>
+      <p class="mission-line">
+        그래서 우리에게 선물은 '주는 일'이 아니라 '바치는 일'입니다.<br>
+        받는 분이 박스를 손에 든 그 한 호흡에서<br>
+        보내는 분의 격이 결정됩니다.
+      </p>
+      <p class="mission-line" style="color:#C9A24A;font-style:italic;font-family:'Cormorant Garamond',serif;font-size:18px">
+        "받는 분의 격을 알아본 것은,<br>
+        결국 보내는 분의 격이다."
+      </p>
+    </div>
+  </section>
+
+  <!-- ㊵-3.6 BEHIND THE SCENES · 제조시설 이야기 -->
+  <section class="section-deepwine">
+    <span class="en-label">BEHIND THE SCENES · 제조시설</span>
+    <h2 class="sec-title">한 박스가 떠나기까지</h2>
+    <span class="gold-divider"></span>
+    <p class="sec-body">
+      연헌의 한 박스가 당신의 손에 닿기까지, 풍기에서 서울까지 정확히 87일이 걸립니다.
+      그중 81일은 구증구포 정공에, 5일은 KGMP 품질검사에, 마지막 1일은 장인의 의전 포장에 쓰입니다.
+    </p>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-year">D-87</div>
+        <div class="timeline-content">
+          <div class="timeline-name">풍기·금산 단일계약 7농가에서 6년근 수확</div>
+          <p class="timeline-desc">10월 첫 서리 직후 수확. 뿌리 무게·가지 형태로 1차 선별 후 상위 8%만 통과.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-year">D-86</div>
+        <div class="timeline-content">
+          <div class="timeline-name">청정 지하수 세척 · 화학처리 일체 없음</div>
+          <p class="timeline-desc">표피의 흙만 정성스레 씻어낸 후 다음 단계로. 세척에서 손상된 뿌리는 즉시 제외.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-year">D-85</div>
+        <div class="timeline-content">
+          <div class="timeline-name">구증구포 시작 · 옹기에서 96℃ 9시간</div>
+          <p class="timeline-desc">전통 옹기에 한 뿌리씩 정렬해 첫 증숙. 이때부터 81일의 정공이 시작됩니다.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-year">D-4</div>
+        <div class="timeline-content">
+          <div class="timeline-name">진세노사이드 7종 함량 검사 · KGMP</div>
+          <p class="timeline-desc">전 배치 함량 검사. 단 한 항목이라도 기준 미달이면 출하 보류 후 재검사.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-year">D-2</div>
+        <div class="timeline-content">
+          <div class="timeline-name">스틱 충진 · 정과 병입 · 박스 인쇄</div>
+          <p class="timeline-desc">무균 환경에서 한 포 한 포 충진. 와인빛 박스에 골드 호일 워드마크가 압인됩니다.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-year">D-0</div>
+        <div class="timeline-content">
+          <div class="timeline-name">장인의 손으로 골드 실크 리본 매듭</div>
+          <p class="timeline-desc">출하 직전, 한 박스 한 박스 장인의 손으로 매듭. 그리고 당신의 주소로 배송됩니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ㊶ Spec Flatlay full-bleed -->
+  <section class="full-img">
+    <img src="images/spec_flatlay.jpg" alt="Full set flat-lay">
+  </section>
+
+  <!-- ㊷ SPEC TABLE -->
+  <section class="spec">
+    <span class="en-label center" style="display:block;text-align:center">PRODUCT SPECIFICATION</span>
+    <h2 class="sec-title center" style="color:#F0E8DC">제품 정보</h2>
+    <span class="gold-divider"></span>
+    <table class="spec-table">
+      <tr><th>BRAND</th><td>YEONHEON 연헌 (蓮獻)</td></tr>
+      <tr><th>PRODUCT</th><td>YEONHEON Premium Korean Red Ginseng Gift Set · 연헌 프리미엄 홍삼 선물세트</td></tr>
+      <tr><th>COMPOSITION</th><td>홍삼 진액 스틱 30포 (10ml × 30) + 홍삼 정과 1병 (120g)</td></tr>
+      <tr><th>NET WEIGHT</th><td>총 420g (스틱 300g + 정과 120g)</td></tr>
+      <tr><th>RAW MATERIAL</th><td>국내산 6년근 홍삼 100% (풍기·금산 단일산지)</td></tr>
+      <tr><th>EXTRACT RATIO</th><td>홍삼 농축액 70% 이상 (g당 진세노사이드 12.4mg+)</td></tr>
+      <tr><th>HONEY</th><td>국내산 천연 야생화 꿀 (정과 함량 30%)</td></tr>
+      <tr><th>SHELF LIFE</th><td>제조일로부터 24개월</td></tr>
+      <tr><th>STORAGE</th><td>직사광선 피해 서늘한 곳, 개봉 후 정과는 냉장 보관</td></tr>
+      <tr><th>MANUFACTURING</th><td>대한민국 · KGMP 인증 시설 / HACCP / ISO 22000</td></tr>
+      <tr><th>BOX SIZE</th><td>320 × 220 × 95mm (와인 무광 리지드 페이퍼 박스)</td></tr>
+      <tr><th>RIBBON</th><td>샴페인 골드 실크 리본 · 핸드 매듭</td></tr>
+      <tr><th>GIFT CARD</th><td>무상 동봉 (구매 시 메시지 입력)</td></tr>
+      <tr><th>NOTICE</th><td>임산부·수유부·만성질환자·약물 복용자는 담당의와 상의 후 섭취</td></tr>
+      <tr><th>STICK NUTRITION (10ML 1포)</th><td>열량 38kcal · 탄수화물 9g (당류 7g) · 단백질 0.2g · 지방 0g · 나트륨 6mg · 진세노사이드 124μg</td></tr>
+      <tr><th>JEONGGWA NUTRITION (1조각 4G)</th><td>열량 12kcal · 탄수화물 3g (당류 2.4g) · 단백질 0.05g · 지방 0g · 나트륨 1mg · 진세노사이드 50μg</td></tr>
+      <tr><th>PRIMARY INGREDIENTS</th><td>국내산 6년근 홍삼 농축액 · 정제수 · 자일로올리고당 · 천연 야생화 꿀</td></tr>
+      <tr><th>ALLERGEN</th><td>해당 없음 (무 글루텐 · 무 유제품 · 무 견과)</td></tr>
+      <tr><th>CAFFEINE</th><td>0mg (카페인 무첨가)</td></tr>
+      <tr><th>ALCOHOL</th><td>0% (무알코올)</td></tr>
+      <tr><th>VEGAN</th><td>한국비건인증원 등록 (제 V-2025-1042호)</td></tr>
+      <tr><th>RECOMMENDED INTAKE</th><td>1일 1~3포 권장 · 아침 공복 또는 식후 30분</td></tr>
+      <tr><th>WARRANTY</th><td>미개봉 박스 7일 이내 교환·환불 가능 · 카드 첨부 무상</td></tr>
+      <tr><th>SHIPPING</th><td>전국 무료배송 · 주문 후 1~2 영업일 발송</td></tr>
+      <tr><th>CUSTOMER CARE</th><td>평일 10:00~18:00 · 1:1 컨시어지 응대</td></tr>
+    </table>
+  </section>
+
+  <!-- ㊷-2 CLOSING POETIC MOMENT -->
+  <section class="section-deepwine">
+    <span class="en-label">A FINAL OFFERING</span>
+    <h2 class="sec-title">한 박스의 마지막 한 호흡</h2>
+    <span class="gold-divider"></span>
+    <div class="mission-block">
+      <p class="mission-line" style="font-family:'Cormorant Garamond',serif;font-size:22px;font-style:italic;color:#C9A24A">
+        "선물은 받는 분이 풀어내는 동안<br>
+        가장 큰 의미가 된다."
+      </p>
+      <p class="mission-line">
+        리본을 푸는 손의 망설임,<br>
+        박스를 여는 그 한 호흡,<br>
+        와인빛 안쪽에 정렬된 30포의 정성을 마주하는 시선 —<br>
+        그 모든 순간이 보내는 분의 마음을 대신 전합니다.
+      </p>
+      <p class="mission-line">
+        연헌은 그 한 호흡까지 디자인합니다.<br>
+        받는 분의 격에 어울리는, 가장 정갈한 헌사로.
+      </p>
+    </div>
+  </section>
+
+  <!-- ㊸ CTA -->
+  <section class="cta">
+    <div class="cta-img"><img src="images/cta_final.jpg" alt="CTA Final"></div>
+    <div class="cta-text">
+      <span class="en-label">YEONHEON · LOTUS OFFERING</span>
+      <h2 class="cta-title">蓮獻</h2>
+      <p class="cta-tag">
+        가장 깊은 마음을, 가장 정갈히 담아.<br>
+        연헌의 헌사가, 당신의 마음을 대신합니다.
+      </p>
+      <a href="#" class="cta-button">SHOP NOW · 구매하기</a>
+      <div class="cta-foot">FREE GIFT WRAPPING · WORLDWIDE SHIPPING · CARD INCLUDED</div>
+    </div>
+  </section>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>나의수프 — 나조차 챙기지 못한 오늘의 한 끼</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Noto Sans KR', sans-serif; background: #FAF6F1; color: #3A2E22; font-weight: 300; }
+    .wrap { width: 100%; max-width: 860px; margin: 0 auto; background: #FAF6F1; }
+    img { width: 100%; display: block; }
+
+    /* 공통 타이포 */
+    .label { font-size: 10px; letter-spacing: 4px; color: #B5824A; margin-bottom: 14px; font-weight: 400; text-transform: uppercase; }
+    .title { font-size: 22px; font-weight: 400; line-height: 1.7; color: #3A2E22; }
+    .body  { font-size: 13px; color: #8B7A6E; line-height: 2.0; font-weight: 300; }
+
+    /* ① 오프닝 — 로고 + 첫 카피 */
+    .opening { padding: 96px 44px 80px; text-align: center; background: #FAF6F1; }
+    .opening .label { font-size: 15px; }
+    .brand-mark {
+      font-family: 'Playfair Display', serif;
+      font-size: 76px; font-style: italic; font-weight: 400;
+      color: #3A2E22; margin-bottom: 18px;
+    }
+    .brand-divider { width: 30px; height: 1px; background: #B5824A; margin: 0 auto 28px; }
+    .opening-line {
+      font-size: 29px; font-weight: 400; line-height: 1.7; color: #3A2E22;
+    }
+    .opening-line strong { color: #B5824A; font-weight: 500; font-size: 19px; }
+
+    /* ② 히어로 플랫레이 — full-width */
+    .hero-img { width: 100%; }
+
+    /* ③ 제품 라인업 — L/R 2-col */
+    .lineup { padding: 80px 36px 88px; background: #FAF6F1; }
+    .lineup-head { text-align: center; margin-bottom: 56px; }
+    .lineup-head .label { color: #B5824A; }
+    .lineup-head h2 {
+      font-size: 22px; font-weight: 400; color: #3A2E22; line-height: 1.6;
+    }
+    .lineup-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    .lineup-card {
+      background: #fff; padding: 0 0 32px;
+    }
+    .lineup-card img { aspect-ratio: 4/3; object-fit: cover; }
+    .lineup-card .pad { padding: 28px 24px 0; text-align: center; }
+    .lineup-flavor {
+      font-size: 11px; letter-spacing: 3px; color: #B5824A; margin-bottom: 10px;
+    }
+    .lineup-name {
+      font-size: 18px; font-weight: 500; color: #3A2E22; margin-bottom: 8px;
+    }
+    .lineup-tag {
+      font-size: 12px; color: #8B7A6E; line-height: 1.8; font-weight: 300;
+    }
+    .lineup-pack {
+      font-size: 11px; color: #B5824A; margin-top: 14px; letter-spacing: 1px;
+    }
+
+    /* ④ 자문 카피 — center, 짙은 베이지 배경 */
+    .question { background: #2E2419; padding: 96px 44px; text-align: center; }
+    .question-q {
+      font-size: 26px; font-weight: 300; color: #FAF6F1; line-height: 1.7;
+    }
+    .question-q strong {
+      display: block; color: #E0AE7A; font-weight: 400; margin-top: 14px;
+      font-family: 'Playfair Display', serif; font-style: italic; font-size: 32px;
+    }
+
+    /* ⑤ USP 3블록 — 세로 */
+    .usp { padding: 88px 44px; background: #FAF6F1; }
+    .usp-head { text-align: center; margin-bottom: 56px; }
+    .usp-head h2 { font-size: 20px; font-weight: 400; color: #3A2E22; line-height: 1.7; }
+    .usp-block {
+      padding: 32px 0; border-top: 1px solid #E8DFD3;
+      display: grid; grid-template-columns: 60px 1fr; gap: 20px; align-items: start;
+    }
+    .usp-block:last-child { border-bottom: 1px solid #E8DFD3; }
+    .usp-num {
+      font-family: 'Playfair Display', serif; font-style: italic;
+      font-size: 28px; color: #B5824A; font-weight: 400;
+    }
+    .usp-text .t { font-size: 16px; font-weight: 500; color: #3A2E22; margin-bottom: 8px; line-height: 1.6; }
+    .usp-text .d { font-size: 12px; color: #8B7A6E; line-height: 2.0; }
+    .usp-text .d br.m-only { display: none; }
+    @media (max-width: 480px) {
+      .usp-text .d br.m-only { display: inline; }
+    }
+
+    /* ⑥ 영양사 프로필 — L 텍스트 / R 인물 */
+    .nutritionist { background: #F2EBE2; padding: 80px 36px; }
+    .nutri-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: center; }
+    .nutri-text .label { color: #B5824A; }
+    .nutri-quote {
+      font-size: 18px; font-weight: 400; color: #3A2E22; line-height: 1.8;
+      margin-bottom: 28px;
+    }
+    .nutri-meta { font-size: 12px; color: #8B7A6E; line-height: 1.9; }
+    .nutri-meta strong { display: block; color: #3A2E22; font-weight: 500; font-size: 14px; margin-bottom: 4px; }
+    .nutri-img img { aspect-ratio: 4/5; object-fit: cover; }
+
+    /* ⑦ 브랜드 스토리 — center */
+    .story { padding: 88px 44px; text-align: center; background: #FAF6F1; }
+    .story h2 {
+      font-family: 'Playfair Display', serif; font-style: italic;
+      font-size: 26px; color: #3A2E22; font-weight: 400; margin-bottom: 28px;
+    }
+    .story p { font-size: 14px; color: #6A5A4E; line-height: 2.2; font-weight: 300; }
+    .story p + p { margin-top: 18px; }
+
+    /* ⑧ 라이프스타일 — full-width */
+    .lifestyle-img { width: 100%; }
+
+    /* ⑨ 수프 클로즈업 — full-width */
+    .closeup-img { width: 100%; }
+
+    /* ⑩⑪ 슬로건 — center */
+    .slogan-1 { padding: 96px 44px; text-align: center; background: #FAF6F1; }
+    .slogan-1-text {
+      font-size: 30px; font-weight: 300; line-height: 1.6; color: #3A2E22;
+    }
+    .slogan-1-text strong {
+      display: block; font-family: 'Playfair Display', serif; font-style: italic;
+      font-size: 38px; color: #B5824A; font-weight: 400; margin-top: 12px;
+    }
+
+    .slogan-2 { padding: 96px 44px; text-align: center; background: #2E2419; }
+    .slogan-2-text { font-size: 22px; font-weight: 300; line-height: 1.9; color: #FAF6F1; }
+    .slogan-2-text strong { color: #E0AE7A; font-weight: 400; display: block; margin-top: 14px; }
+
+    /* ⑫ 제품 + 재료 — L 제품 / R 재료 */
+    .ingredients { padding: 80px 36px; background: #F2EBE2; }
+    .ing-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: center; }
+    .ing-img img { aspect-ratio: 4/3; object-fit: cover; }
+    .ing-text .label { color: #B5824A; }
+    .ing-text h3 { font-size: 18px; font-weight: 500; color: #3A2E22; margin-bottom: 22px; line-height: 1.5; }
+    .ing-list { list-style: none; padding: 0; margin: 0; }
+    .ing-list li {
+      font-size: 13px; color: #6A5A4E; line-height: 1.6; font-weight: 300;
+      padding: 11px 0; border-bottom: 1px solid #E0D5C5;
+      display: flex; align-items: baseline;
+    }
+    .ing-list li:last-child { border-bottom: none; }
+    .ing-list li::before {
+      content: "·"; color: #B5824A; margin-right: 10px; font-weight: 500;
+    }
+    .ing-no {
+      margin-top: 22px; padding: 14px 18px; background: #FAF6F1;
+      font-size: 11px; letter-spacing: 1px; color: #B5824A; text-align: center;
+      font-weight: 400;
+    }
+
+    /* ⑬ 리뷰 4개 — 각 행 L 아바타 / R 텍스트 */
+    .reviews { padding: 88px 36px; background: #FAF6F1; }
+    .reviews-head { text-align: center; margin-bottom: 50px; }
+    .reviews-head h2 { font-size: 20px; font-weight: 400; color: #3A2E22; line-height: 1.7; }
+    .review-item {
+      display: grid; grid-template-columns: 80px 1fr; gap: 20px;
+      padding: 26px 0; border-top: 1px solid #E8DFD3;
+      align-items: start;
+    }
+    .review-item:last-child { border-bottom: 1px solid #E8DFD3; }
+    .review-avatar {
+      width: 80px; height: 80px; border-radius: 50%; overflow: hidden;
+    }
+    .review-avatar img { width: 100%; height: 100%; object-fit: cover; }
+    .review-stars { font-size: 13px; color: #B5824A; letter-spacing: 2px; margin-bottom: 6px; }
+    .review-text {
+      font-size: 13px; color: #3A2E22; line-height: 1.9; font-weight: 400;
+      margin-bottom: 10px;
+    }
+    .review-meta { font-size: 11px; color: #8B7A6E; font-weight: 300; text-align: right; }
+    .review-meta strong { color: #3A2E22; font-weight: 500; }
+
+    /* ⑭ 클로징 — center */
+    .closing { padding: 110px 44px; text-align: center; background: #FAF6F1; border-top: 1px solid #E8DFD3; }
+    .closing-line {
+      font-size: 24px; font-weight: 300; line-height: 1.9; color: #3A2E22;
+      margin-bottom: 36px;
+    }
+    .closing-brand {
+      font-family: 'Playfair Display', serif; font-style: italic;
+      font-size: 30px; color: #B5824A; font-weight: 400; margin-bottom: 18px;
+    }
+    .closing-foot {
+      font-size: 10px; letter-spacing: 4px; color: #B0A098;
+      margin-top: 14px; text-transform: uppercase;
+    }
+
+    /* 공통 spacing 작은 화면 보정 */
+    @media (max-width: 480px) {
+      .opening, .lineup, .question, .usp, .nutritionist,
+      .story, .slogan-1, .slogan-2, .ingredients, .reviews, .closing
+      { padding-left: 24px; padding-right: 24px; }
+      .lineup-grid, .nutri-grid, .ing-grid { grid-template-columns: 1fr; }
+      .nutri-img, .ing-img { order: -1; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+
+    <!-- ① 오프닝 -->
+    <section class="opening">
+      <div class="brand-mark">na ui soup</div>
+      <div class="brand-divider"></div>
+      <div class="label">나의수프</div>
+      <p class="opening-line">
+        나조차 챙기지 못한<br>
+        <strong>오늘의 한 끼</strong>
+      </p>
+    </section>
+
+    <!-- ② 히어로 플랫레이 -->
+    <div class="hero-img">
+      <img src="images/hero_new.jpg" alt="나의수프 단호박 양송이 5팩 박스 헤로 플랫레이">
+    </div>
+
+    <!-- ③ 제품 라인업 -->
+    <section class="lineup">
+      <div class="lineup-head">
+        <div class="label">PRODUCT LINEUP</div>
+        <h2>오늘은 어떤 한 끼가 필요하세요?</h2>
+      </div>
+      <div class="lineup-grid">
+        <div class="lineup-card">
+          <img src="images/pack_pumpkin.jpg" alt="단호박 수프 5팩 박스">
+          <div class="pad">
+            <div class="lineup-flavor">PUMPKIN</div>
+            <div class="lineup-name">단호박 수프</div>
+            <div class="lineup-tag">달큰하고 든든한 아침</div>
+            <div class="lineup-pack">5 PACK · 1 BOX</div>
+          </div>
+        </div>
+        <div class="lineup-card">
+          <img src="images/pack_mushroom.jpg" alt="양송이 수프 5팩 박스">
+          <div class="pad">
+            <div class="lineup-flavor">MUSHROOM</div>
+            <div class="lineup-name">양송이 수프</div>
+            <div class="lineup-tag">고소하고 진한 한 끼</div>
+            <div class="lineup-pack">5 PACK · 1 BOX</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ④ 자문 -->
+    <section class="question">
+      <p class="question-q">
+        아이 도시락은 매일 챙기면서
+        <strong>나는, 나를 챙기고 있니?</strong>
+      </p>
+    </section>
+
+    <!-- ⑤ USP 3블록 -->
+    <section class="usp">
+      <div class="usp-head">
+        <div class="label">WHY 나의수프</div>
+        <h2>바쁜 아침에도, 늦은 저녁에도</h2>
+      </div>
+      <div class="usp-block">
+        <div class="usp-num">01</div>
+        <div class="usp-text">
+          <div class="t">5분이면 충분한 진짜 한 끼</div>
+          <div class="d">데우고, 따르고, 한 입.<br class="m-only"> 가장 짧은 시간에 가장 든든하게.</div>
+        </div>
+      </div>
+      <div class="usp-block">
+        <div class="usp-num">02</div>
+        <div class="usp-text">
+          <div class="t">방부제 무첨가 · 그날 아침의 재료</div>
+          <div class="d">국내산 단호박과 양송이, 유기농 우유.<br class="m-only"> 오래 두려 만든 수프가 아니라, 오늘 먹으려 만든 수프.</div>
+        </div>
+      </div>
+      <div class="usp-block">
+        <div class="usp-num">03</div>
+        <div class="usp-text">
+          <div class="t">1박스 5팩 · 일주일이 든든해요</div>
+          <div class="d">월화수목금, 매일 아침 한 팩씩.<br class="m-only"> 나를 챙기는 일이 일상이 되도록.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ⑥ 영양사 프로필 -->
+    <section class="nutritionist">
+      <div class="nutri-grid">
+        <div class="nutri-text">
+          <div class="label">FROM THE NUTRITIONIST</div>
+          <p class="nutri-quote">
+            "한 끼를 거르는 엄마들이<br>
+            너무 많아요.<br>
+            제가 매일 그랬으니까요."
+          </p>
+          <div class="nutri-meta">
+            <strong>영양사 김지윤</strong>
+            두 아이의 엄마 · 13년차 영양사<br>
+            워킹맘을 위한 한 끼 연구가
+          </div>
+        </div>
+        <div class="nutri-img">
+          <img src="images/nutritionist.jpg" alt="영양사 김지윤">
+        </div>
+      </div>
+    </section>
+
+    <!-- ⑦ 브랜드 스토리 -->
+    <section class="story">
+      <div class="label">BRAND STORY</div>
+      <h2>나의수프</h2>
+      <p>
+        나의수프는 워킹맘 영양사가 만든 브랜드입니다.<br>
+        출근 전 화장대 앞 5분, 퇴근 후 식탁의 5분 —<br>
+        가장 바쁜 시간에 가장 든든한 한 끼가 되고 싶었어요.
+      </p>
+      <p>
+        아이를 위해 챙기던 그 마음 그대로,<br>
+        오늘은 당신을 위해 한 그릇.
+      </p>
+    </section>
+
+    <!-- ⑧ 라이프스타일 -->
+    <div class="lifestyle-img">
+      <img src="images/lifestyle_morning.jpg" alt="아침 부엌, 한 팩을 그릇에 따르는 워킹맘의 손">
+    </div>
+
+    <!-- ⑨ 수프 클로즈업 -->
+    <div class="closeup-img">
+      <img src="images/soup_closeup.jpg" alt="단호박 수프 한 그릇 톱뷰">
+    </div>
+
+    <!-- ⑩ 슬로건 1 -->
+    <section class="slogan-1">
+      <p class="slogan-1-text">
+        오늘만큼은
+        <strong>나를 위한 5분</strong>
+      </p>
+    </section>
+
+    <!-- ⑪ 슬로건 2 -->
+    <section class="slogan-2">
+      <p class="slogan-2-text">
+        한 팩의 따뜻함이
+        <strong>오늘의 나를 안아줍니다</strong>
+      </p>
+    </section>
+
+    <!-- ⑫ 제품 + 재료 -->
+    <section class="ingredients">
+      <div class="ing-grid">
+        <div class="ing-img">
+          <img src="images/pack_pumpkin.jpg" alt="나의수프 패키지">
+        </div>
+        <div class="ing-text">
+          <div class="label">INGREDIENTS</div>
+          <h3>단순한 재료, 진한 위로</h3>
+          <ul class="ing-list">
+            <li>국내산 단호박 · 양송이</li>
+            <li>유기농 우유</li>
+            <li>천일염 · 통후추</li>
+            <li>약간의 버터</li>
+          </ul>
+          <div class="ing-no">NO 방부제 · NO MSG · NO 인공색소</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ⑬ 리뷰 4개 -->
+    <section class="reviews">
+      <div class="reviews-head">
+        <div class="label">REAL REVIEW</div>
+        <h2>오늘도 한 끼를 챙긴 분들의 이야기</h2>
+      </div>
+
+      <div class="review-item">
+        <div class="review-avatar"><img src="images/review_1.jpg" alt="김지영 님"></div>
+        <div>
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">출근 전에 한 팩, 정말 든든해요. 점심까지 안 배고파요.</p>
+          <div class="review-meta"><strong>김지영</strong> · 30대 워킹맘</div>
+        </div>
+      </div>
+
+      <div class="review-item">
+        <div class="review-avatar"><img src="images/review_2.jpg" alt="박수진 님"></div>
+        <div>
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">야근 후 집에 와서 데우기만 하면 되니까 너무 좋아요. 따뜻한 한 그릇이 위로가 돼요.</p>
+          <div class="review-meta"><strong>박수진</strong> · 40대 워킹맘</div>
+        </div>
+      </div>
+
+      <div class="review-item">
+        <div class="review-avatar"><img src="images/review_3.jpg" alt="이서연 님"></div>
+        <div>
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">아이 등원시키고 나만 챙기는 시간, 이거면 됩니다. 진하고 부드러운 맛이 좋아요.</p>
+          <div class="review-meta"><strong>이서연</strong> · 30대 워킹맘</div>
+        </div>
+      </div>
+
+      <div class="review-item">
+        <div class="review-avatar"><img src="images/review_4.jpg" alt="최은희 님"></div>
+        <div>
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">엄마가 되고 처음으로 나를 챙긴다는 느낌이에요. 아침마다 작은 의식이 생겼어요.</p>
+          <div class="review-meta"><strong>최은희</strong> · 50대 워킹맘</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ⑭ 클로징 -->
+    <section class="closing">
+      <p class="closing-line">
+        오늘은<br>
+        나에게도<br>
+        따뜻한 한 끼
+      </p>
+      <div class="closing-brand">na ui soup</div>
+      <div class="closing-foot">나의수프</div>
+    </section>
+
+  </div>
+</body>
+</html>

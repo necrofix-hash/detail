@@ -1,0 +1,1494 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OBÉLIE — Ampoule Essentielle | 오벨리 앰플</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;500;700&family=Noto+Sans+KR:wght@300;400;500;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body { overflow-x: hidden; }
+    body {
+      font-family: 'Noto Sans KR', sans-serif;
+      background: #EFE8DC;
+      color: #2A241B;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { width: 100%; max-width: 860px; margin: 0 auto; background: #EFE8DC; overflow-x: hidden; }
+    img { width: 100%; display: block; max-width: 100%; }
+
+    /*
+      --bg-cream: #EFE8DC   (메인 BG)
+      --bg-khaki: #8C7A5B   (미드 카키)
+      --bg-deep: #2A241B    (딥 엄버 텍스트/다크 섹션)
+      --bg-mid: #D9CBB1     (미드 베이지)
+      --gold: #B89968       (브라스 골드)
+      --gold-soft: #9C8254
+      --text-dark: #2A241B
+    */
+
+    .en-label {
+      font-family: 'Inter', sans-serif;
+      font-size: 11px;
+      letter-spacing: 5px;
+      color: #9C8254;
+      font-weight: 500;
+      margin-bottom: 18px;
+      text-transform: uppercase;
+    }
+    .ko-sub {
+      font-size: 13.5px;
+      color: rgba(42,36,27,0.65);
+      letter-spacing: 0.05em;
+      margin-top: 14px;
+      line-height: 1.8;
+    }
+    .gold-divider {
+      display: block;
+      width: 28px;
+      height: 1px;
+      background: #B89968;
+      margin: 22px auto;
+    }
+
+    /* ① HERO — 모바일 풀필링 2:3 */
+    .hero {
+      position: relative;
+      background: #EFE8DC;
+    }
+    .hero img { width: 100%; height: auto; display: block; }
+
+    /* ② 브랜드 오프닝 */
+    .brand-open {
+      padding: 100px 40px;
+      text-align: center;
+      background: #EFE8DC;
+    }
+    .brand-mark {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 72px;
+      font-weight: 600;
+      color: #2A241B;
+      letter-spacing: 0.04em;
+      line-height: 1;
+      margin-bottom: 14px;
+    }
+    .brand-tagline-en {
+      font-family: 'Inter', sans-serif;
+      font-size: 11px;
+      letter-spacing: 6px;
+      color: rgba(42,36,27,0.55);
+      margin-bottom: 36px;
+    }
+    .brand-statement {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 22px;
+      color: #2A241B;
+      line-height: 2;
+      letter-spacing: 0.02em;
+      max-width: 580px;
+      margin: 0 auto;
+    }
+    .brand-statement em {
+      color: #9C8254;
+      font-style: italic;
+      font-family: 'Cormorant Garamond', serif;
+    }
+
+    /* ③ 후크 — 카키 다크 카드 */
+    .hook {
+      padding: 110px 40px;
+      background: #2A241B;
+      color: #EFE8DC;
+      text-align: center;
+    }
+    .hook .en-label { color: #B89968; }
+    .hook .question-mark {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 80px;
+      color: #B89968;
+      line-height: 1;
+      margin-bottom: 24px;
+    }
+    .hook .question-mark.close {
+      margin-bottom: 0;
+      margin-top: 36px;
+      transform: rotate(180deg);
+    }
+    .hook h2 {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 30px;
+      font-weight: 500;
+      line-height: 1.6;
+      letter-spacing: 0.01em;
+    }
+    .hook h2 strong {
+      color: #B89968;
+      font-weight: 700;
+    }
+    .hook-desc {
+      font-size: 15px;
+      color: rgba(239,232,220,0.72);
+      line-height: 2;
+      margin-top: 32px;
+      max-width: 540px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* ④ 산지/연구소 */
+    .origin {
+      background: #EFE8DC;
+      padding: 100px 0 0;
+    }
+    .origin-text {
+      text-align: center;
+      padding: 0 40px 60px;
+    }
+    .origin h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 38px;
+      color: #2A241B;
+      letter-spacing: 0.04em;
+      line-height: 1.2;
+      margin-bottom: 24px;
+    }
+    .origin-ko {
+      font-size: 16px;
+      color: rgba(42,36,27,0.7);
+      line-height: 1.95;
+      max-width: 520px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .origin-img { display: block; }
+    .origin-detail {
+      padding: 70px 40px 100px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+    }
+    .origin-card {
+      background: #FFF;
+      border: 1px solid rgba(184,153,104,0.25);
+      padding: 36px 28px;
+      text-align: center;
+    }
+    .origin-card .num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 38px;
+      color: #9C8254;
+      line-height: 1;
+      margin-bottom: 10px;
+    }
+    .origin-card .label-en {
+      font-family: 'Inter', sans-serif;
+      font-size: 10px;
+      letter-spacing: 3px;
+      color: rgba(42,36,27,0.5);
+      margin-bottom: 14px;
+    }
+    .origin-card .label-ko {
+      font-size: 14px;
+      color: #2A241B;
+      line-height: 1.7;
+    }
+
+    /* ⑤ 마스터 포뮬레이터 */
+    .blender {
+      background: #D9CBB1;
+      padding: 100px 0;
+    }
+    .blender-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 0;
+    }
+    .blender img { object-fit: cover; height: 100%; min-height: 540px; }
+    .blender-text { padding: 0 50px; }
+    .blender-text h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 32px;
+      color: #2A241B;
+      letter-spacing: 0.04em;
+      line-height: 1.3;
+      margin: 16px 0 20px;
+    }
+    .blender-text p {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 14.5px;
+      color: rgba(42,36,27,0.78);
+      line-height: 2;
+      letter-spacing: 0.02em;
+    }
+    .blender-quote {
+      margin-top: 30px;
+      padding: 20px 0 20px 22px;
+      border-left: 2px solid #9C8254;
+      font-family: 'Noto Serif KR', serif;
+      font-size: 13.5px;
+      color: #2A241B;
+      line-height: 1.9;
+      font-style: italic;
+    }
+    .blender-name {
+      margin-top: 18px;
+      font-family: 'Inter', sans-serif;
+      font-size: 11px;
+      letter-spacing: 3px;
+      color: rgba(42,36,27,0.55);
+    }
+
+    /* ⑥ 핵심 성분 */
+    .harvest-section {
+      background: #EFE8DC;
+      text-align: center;
+    }
+    .harvest-text {
+      padding: 100px 40px 60px;
+    }
+    .harvest-text h2 {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 30px;
+      color: #2A241B;
+      line-height: 1.5;
+      font-weight: 500;
+      margin-bottom: 22px;
+    }
+    .harvest-text h2 em {
+      color: #9C8254;
+      font-style: italic;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 36px;
+    }
+    .harvest-text p {
+      font-size: 15px;
+      color: rgba(42,36,27,0.7);
+      line-height: 1.95;
+      max-width: 540px;
+      margin: 0 auto;
+    }
+    .harvest-img {
+      padding: 0 0 100px;
+    }
+
+    /* ⑦ 텍스처 */
+    .press {
+      background: #2A241B;
+      color: #EFE8DC;
+      padding: 100px 0;
+    }
+    .press-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 0;
+    }
+    .press img { object-fit: cover; height: 100%; min-height: 540px; }
+    .press-text { padding: 0 50px; }
+    .press-text .en-label { color: #B89968; }
+    .press-text h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 32px;
+      color: #EFE8DC;
+      letter-spacing: 0.04em;
+      line-height: 1.3;
+      margin: 16px 0 20px;
+    }
+    .press-text p {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 14.5px;
+      color: rgba(239,232,220,0.78);
+      line-height: 2;
+      letter-spacing: 0.02em;
+    }
+    .press-spec {
+      margin-top: 36px;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 20px;
+    }
+    .press-spec-item {
+      text-align: center;
+      padding: 18px 8px;
+      background: rgba(184,153,104,0.08);
+      border: 1px solid rgba(184,153,104,0.3);
+    }
+    .press-spec-item .v {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 26px;
+      color: #B89968;
+      letter-spacing: 0.04em;
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+    .press-spec-item .l {
+      font-family: 'Inter', sans-serif;
+      font-size: 9px;
+      letter-spacing: 2px;
+      color: rgba(239,232,220,0.5);
+    }
+
+    /* ⑧ 데이터 바 */
+    .data {
+      padding: 100px 40px;
+      background: #2A241B;
+      color: #EFE8DC;
+      text-align: center;
+      border-top: 1px solid rgba(184,153,104,0.18);
+    }
+    .data .en-label { color: #B89968; }
+    .data h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 38px;
+      color: #EFE8DC;
+      letter-spacing: 0.04em;
+      line-height: 1.3;
+      margin-bottom: 18px;
+    }
+    .data-sub {
+      font-size: 13.5px;
+      color: rgba(239,232,220,0.6);
+      line-height: 1.95;
+      margin-bottom: 60px;
+      max-width: 520px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .data-bars {
+      max-width: 580px;
+      margin: 0 auto;
+      text-align: left;
+    }
+    .data-bar { margin-bottom: 32px; }
+    .data-bar-head {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 10px;
+      font-family: 'Inter', sans-serif;
+    }
+    .data-bar-name {
+      font-size: 13px;
+      color: rgba(239,232,220,0.85);
+      letter-spacing: 1px;
+    }
+    .data-bar-val {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 22px;
+      color: #B89968;
+      font-weight: 500;
+    }
+    .data-bar-track {
+      height: 4px;
+      background: rgba(239,232,220,0.1);
+      border-radius: 2px;
+      overflow: hidden;
+    }
+    .data-bar-fill {
+      height: 100%;
+      background: linear-gradient(90deg, #9C8254, #B89968);
+    }
+    .data-note {
+      margin-top: 50px;
+      font-family: 'Inter', sans-serif;
+      font-size: 10px;
+      letter-spacing: 2px;
+      color: rgba(239,232,220,0.4);
+    }
+
+    /* ⑨ 4 활성 성분 */
+    .varieties {
+      padding: 100px 40px 60px;
+      background: #EFE8DC;
+      color: #2A241B;
+      text-align: center;
+    }
+    .varieties .en-label { color: #9C8254; }
+    .varieties h2 {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 30px;
+      font-weight: 500;
+      line-height: 1.5;
+      margin-bottom: 16px;
+    }
+    .varieties-desc {
+      font-size: 14.5px;
+      color: rgba(42,36,27,0.65);
+      line-height: 1.9;
+      margin-bottom: 50px;
+      max-width: 540px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .varieties-img { padding: 0 0 60px; }
+    .varieties-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+      padding: 0 0 100px;
+    }
+    .v-card {
+      text-align: left;
+      padding: 44px 44px 36px;
+      background: #FFF;
+      border: 1px solid rgba(184,153,104,0.2);
+      display: flex;
+      flex-direction: column;
+    }
+    .v-card .v-name-en {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 22px;
+      color: #9C8254;
+      letter-spacing: 0.05em;
+      margin-bottom: 4px;
+    }
+    .v-card .v-name-ko {
+      font-size: 12px;
+      color: rgba(42,36,27,0.55);
+      letter-spacing: 2px;
+      margin-bottom: 14px;
+    }
+    .v-card .v-desc {
+      font-size: 13px;
+      color: rgba(42,36,27,0.78);
+      line-height: 1.85;
+    }
+    .v-card .v-tag {
+      display: inline-block;
+      align-self: flex-end;
+      margin-top: 24px;
+      padding: 8px 16px;
+      background: #2A241B;
+      color: #B89968;
+      font-size: 10px;
+      letter-spacing: 2px;
+    }
+
+    /* ⑩ 비교 */
+    .compare {
+      padding: 100px 40px;
+      background: #2A241B;
+      color: #EFE8DC;
+    }
+    .compare-head { text-align: center; margin-bottom: 50px; }
+    .compare-head .en-label { color: #B89968; }
+    .compare-head h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 34px;
+      color: #EFE8DC;
+      letter-spacing: 0.04em;
+      line-height: 1.3;
+    }
+    .compare-table {
+      width: 100%;
+      border-collapse: collapse;
+      table-layout: fixed;
+    }
+    .compare-table th, .compare-table td {
+      padding: 18px 14px;
+      text-align: center;
+      font-size: 13px;
+      border-bottom: 1px solid rgba(184,153,104,0.18);
+      word-break: keep-all;
+      overflow-wrap: break-word;
+    }
+    .compare-table th {
+      font-family: 'Inter', sans-serif;
+      font-size: 11px;
+      letter-spacing: 2px;
+      color: rgba(239,232,220,0.5);
+      font-weight: 500;
+      padding-bottom: 14px;
+    }
+    .compare-table th.ours { color: #B89968; font-size: 14px; letter-spacing: 3px; }
+    .compare-table td:first-child {
+      text-align: left;
+      font-family: 'Noto Serif KR', serif;
+      color: rgba(239,232,220,0.7);
+    }
+    .compare-table td.ours {
+      color: #B89968;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 16px;
+      font-weight: 500;
+    }
+    .compare-table td.others { color: rgba(239,232,220,0.45); }
+
+    /* ⑪ 인증 */
+    .certs {
+      padding: 100px 40px;
+      background: #EFE8DC;
+      color: #2A241B;
+      text-align: center;
+    }
+    .certs .en-label { color: #9C8254; }
+    .certs h2 {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 28px;
+      font-weight: 500;
+      line-height: 1.5;
+      margin-bottom: 50px;
+    }
+    .cert-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+    .cert-item {
+      padding: 28px 14px;
+      background: #FFF;
+      border: 1px solid rgba(184,153,104,0.25);
+    }
+    .cert-medal {
+      width: 64px;
+      height: 64px;
+      border: 2px solid #B89968;
+      border-radius: 50%;
+      margin: 0 auto 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 18px;
+      font-style: italic;
+      color: #9C8254;
+      background: rgba(184,153,104,0.06);
+    }
+    .cert-name {
+      font-family: 'Inter', sans-serif;
+      font-size: 11px;
+      letter-spacing: 2px;
+      color: #9C8254;
+      margin-bottom: 6px;
+    }
+    .cert-desc {
+      font-size: 11px;
+      color: rgba(42,36,27,0.6);
+      line-height: 1.7;
+    }
+
+    /* ⑫ HOW TO */
+    .howto-section {
+      padding: 100px 40px;
+      background: #2A241B;
+      color: #EFE8DC;
+    }
+    .howto-section .head { text-align: center; margin-bottom: 50px; }
+    .howto-section .en-label { color: #B89968; }
+    .howto-section h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 36px;
+      color: #EFE8DC;
+      letter-spacing: 0.04em;
+      line-height: 1.3;
+    }
+    .howto-hero {
+      margin-bottom: 50px;
+    }
+    .howto-steps {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr 1fr;
+      gap: 18px;
+    }
+    .howto-step {
+      padding: 26px 18px;
+      background: rgba(184,153,104,0.07);
+      border: 1px solid rgba(184,153,104,0.2);
+      text-align: left;
+    }
+    .howto-step .num {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 28px;
+      color: #B89968;
+      line-height: 1;
+      margin-bottom: 14px;
+    }
+    .howto-step .name {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 15px;
+      color: #EFE8DC;
+      margin-bottom: 8px;
+      letter-spacing: 0.02em;
+    }
+    .howto-step .desc {
+      font-size: 12px;
+      color: rgba(239,232,220,0.6);
+      line-height: 1.7;
+    }
+
+    /* ⑬ Before / After (clinical result) */
+    .clinical {
+      padding: 100px 40px;
+      background: #EFE8DC;
+      color: #2A241B;
+      text-align: center;
+    }
+    .clinical .en-label { color: #9C8254; }
+    .clinical h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 36px;
+      letter-spacing: 0.04em;
+      line-height: 1.3;
+      margin-bottom: 14px;
+    }
+    .clinical-sub {
+      font-size: 14px;
+      color: rgba(42,36,27,0.65);
+      line-height: 1.9;
+      margin-bottom: 50px;
+      max-width: 480px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .clinical-img { padding-bottom: 50px; }
+    .clinical-results {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    .clinical-result {
+      background: #FFF;
+      border: 1px solid rgba(184,153,104,0.25);
+      padding: 30px 18px;
+      text-align: center;
+    }
+    .clinical-result .pct {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 42px;
+      color: #9C8254;
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+    .clinical-result .what {
+      font-size: 12px;
+      color: rgba(42,36,27,0.7);
+      line-height: 1.7;
+      margin-bottom: 6px;
+    }
+    .clinical-result .meta {
+      font-family: 'Inter', sans-serif;
+      font-size: 9px;
+      letter-spacing: 2px;
+      color: rgba(42,36,27,0.4);
+    }
+
+    /* ⑭ 라이프스타일 */
+    .lifestyle-img {
+      background: #EFE8DC;
+    }
+
+    /* ⑮ 뷰티 모델 */
+    .chef {
+      background: #D9CBB1;
+      padding: 100px 0;
+    }
+    .chef-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 0;
+    }
+    .chef img { object-fit: cover; height: 100%; min-height: 600px; }
+    .chef-text { padding: 0 50px; }
+    .chef-text .en-label { color: #9C8254; }
+    .chef-text h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 26px;
+      color: #2A241B;
+      letter-spacing: 0.02em;
+      line-height: 1.5;
+      margin: 16px 0 24px;
+      font-style: italic;
+    }
+    .chef-text h3 em {
+      font-style: normal;
+      color: #9C8254;
+      letter-spacing: 0.06em;
+    }
+    .chef-quote {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 14px;
+      color: rgba(42,36,27,0.78);
+      line-height: 2;
+      letter-spacing: 0.02em;
+      margin-bottom: 28px;
+    }
+    .chef-name {
+      font-family: 'Inter', sans-serif;
+      font-size: 11px;
+      letter-spacing: 3px;
+      color: #2A241B;
+      margin-bottom: 4px;
+    }
+    .chef-title {
+      font-family: 'Inter', sans-serif;
+      font-size: 10px;
+      letter-spacing: 2px;
+      color: rgba(42,36,27,0.55);
+    }
+
+    /* ⑯ 리뷰 */
+    .reviews {
+      padding: 100px 40px;
+      background: #EFE8DC;
+      color: #2A241B;
+      text-align: center;
+    }
+    .reviews-head { margin-bottom: 60px; }
+    .reviews-head .en-label { color: #9C8254; }
+    .reviews-head h2 {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 28px;
+      font-weight: 500;
+      line-height: 1.5;
+    }
+    .review-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      max-width: 720px;
+      margin: 0 auto;
+      text-align: left;
+    }
+    .review {
+      background: #FFF;
+      padding: 32px;
+      display: grid;
+      grid-template-columns: 80px 1fr;
+      gap: 22px;
+      align-items: start;
+      border: 1px solid rgba(184,153,104,0.2);
+    }
+    .review-avatar {
+      width: 80px;
+      height: 80px;
+      overflow: hidden;
+      border-radius: 50%;
+    }
+    .review-avatar img { object-fit: cover; height: 100%; }
+    .review-stars {
+      color: #B89968;
+      font-size: 13px;
+      letter-spacing: 2px;
+      margin-bottom: 10px;
+    }
+    .review-quote {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 14px;
+      color: rgba(42,36,27,0.85);
+      line-height: 1.85;
+      margin-bottom: 12px;
+    }
+    .review-meta {
+      font-family: 'Inter', sans-serif;
+      font-size: 11px;
+      letter-spacing: 2px;
+      color: rgba(42,36,27,0.5);
+    }
+
+    /* ⑰ 스펙 */
+    .spec {
+      background: #2A241B;
+      color: #EFE8DC;
+      padding: 100px 0;
+    }
+    .spec-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+    }
+    .spec img { object-fit: cover; }
+    .spec-text { padding: 0 50px; }
+    .spec-text .en-label { color: #B89968; }
+    .spec-text h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 30px;
+      color: #EFE8DC;
+      letter-spacing: 0.04em;
+      margin-bottom: 24px;
+    }
+    .spec-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    .spec-table tr { border-bottom: 1px solid rgba(184,153,104,0.18); }
+    .spec-table th {
+      width: 110px;
+      padding: 14px 0;
+      font-family: 'Inter', sans-serif;
+      font-size: 11px;
+      letter-spacing: 2px;
+      color: rgba(239,232,220,0.5);
+      text-align: left;
+      font-weight: 500;
+    }
+    .spec-table td {
+      padding: 14px 0;
+      font-size: 13px;
+      color: #EFE8DC;
+      font-family: 'Noto Serif KR', serif;
+    }
+    .ingredients-box {
+      margin-top: 30px;
+      padding: 22px;
+      background: rgba(184,153,104,0.06);
+      border: 1px solid rgba(184,153,104,0.25);
+    }
+    .ingredients-title {
+      font-family: 'Inter', sans-serif;
+      font-size: 11px;
+      letter-spacing: 2px;
+      color: #B89968;
+      margin-bottom: 14px;
+    }
+    .ingredients-list {
+      font-size: 11.5px;
+      color: rgba(239,232,220,0.7);
+      line-height: 1.85;
+      letter-spacing: 0.02em;
+    }
+
+    /* ⑱ CTA */
+    .cta {
+      padding: 110px 40px;
+      background: #EFE8DC;
+      color: #2A241B;
+      text-align: center;
+      border-top: 1px solid rgba(184,153,104,0.25);
+    }
+    .cta-mark {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 26px;
+      color: #9C8254;
+      margin-bottom: 18px;
+    }
+    .cta-mark.close {
+      margin-bottom: 0;
+      margin-top: 40px;
+      transform: rotate(180deg);
+    }
+    .cta h2 {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 28px;
+      color: #2A241B;
+      line-height: 1.6;
+      letter-spacing: 0.02em;
+      margin-bottom: 18px;
+      font-weight: 500;
+    }
+    .cta-sub {
+      font-size: 13.5px;
+      color: rgba(42,36,27,0.6);
+      line-height: 1.9;
+      margin-bottom: 40px;
+    }
+    .cta-btn {
+      display: inline-block;
+      font-family: 'Inter', sans-serif;
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 4px;
+      color: #EFE8DC;
+      background: #2A241B;
+      padding: 18px 56px;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+    .cta-btn:hover { background: #9C8254; }
+    .cta-foot {
+      margin-top: 60px;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 32px;
+      font-weight: 600;
+      color: #9C8254;
+      letter-spacing: 0.06em;
+    }
+    .cta-foot-en {
+      font-family: 'Inter', sans-serif;
+      font-size: 10px;
+      letter-spacing: 5px;
+      color: rgba(42,36,27,0.4);
+      margin-top: 10px;
+    }
+
+    /* 모바일 */
+    @media (max-width: 600px) {
+      .brand-open { padding: 70px 28px; }
+      .brand-mark { font-size: 52px; }
+      .brand-statement { font-size: 17px; line-height: 2; }
+
+      .hook { padding: 70px 28px; }
+      .hook .question-mark { font-size: 60px; }
+      .hook h2 { font-size: 22px; }
+      .hook-desc { font-size: 13.5px; }
+
+      .origin { padding: 70px 0 0; }
+      .origin-text { padding: 0 28px 50px; }
+      .origin h2 { font-size: 28px; }
+      .origin-ko { font-size: 15px; }
+      .origin-detail { padding: 50px 28px 70px; gap: 14px; }
+      .origin-card { padding: 24px 16px; }
+      .origin-card .num { font-size: 30px; }
+
+      .blender { padding: 0; }
+      .blender-grid { grid-template-columns: 1fr; }
+      .blender img { min-height: 0; aspect-ratio: 4/5; }
+      .blender-text { padding: 50px 28px; }
+      .blender-text h3 { font-size: 24px; }
+
+      .harvest-text { padding: 70px 28px 40px; }
+      .harvest-text h2 { font-size: 22px; }
+      .harvest-text h2 em { font-size: 26px; }
+      .harvest-img { padding-bottom: 70px; }
+
+      .press { padding: 0; }
+      .press-grid { grid-template-columns: 1fr; }
+      .press img { min-height: 0; aspect-ratio: 1/1; }
+      .press-text { padding: 50px 28px; }
+      .press-text h3 { font-size: 24px; }
+      .press-spec { gap: 10px; }
+
+      .data { padding: 70px 28px; }
+      .data h2 { font-size: 26px; }
+
+      .varieties { padding: 70px 36px 40px; }
+      .varieties h2 { font-size: 22px; }
+      .varieties-img { padding: 0 4px 60px; }
+      .varieties-grid { grid-template-columns: 1fr; padding: 0 0 70px; gap: 14px; }
+      .v-card { padding: 36px 32px 28px; }
+
+      .compare { padding: 70px 24px; }
+      .compare-head h2 { font-size: 26px; }
+      .compare-table th, .compare-table td { padding: 14px 6px; font-size: 11.5px; }
+      .compare-table td.ours { font-size: 13px; }
+
+      .certs { padding: 70px 28px; }
+      .certs h2 { font-size: 22px; }
+      .cert-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+
+      .howto-section { padding: 70px 28px; }
+      .howto-section h2 { font-size: 26px; }
+      .howto-steps { grid-template-columns: 1fr 1fr; gap: 12px; }
+      .howto-step { padding: 22px 16px; }
+
+      .clinical { padding: 70px 28px; }
+      .clinical h2 { font-size: 26px; }
+      .clinical-results { grid-template-columns: 1fr; gap: 12px; }
+      .clinical-result .pct { font-size: 36px; }
+
+      .chef { padding: 0; }
+      .chef-grid { grid-template-columns: 1fr; }
+      .chef img { min-height: 0; aspect-ratio: 3/4; }
+      .chef-text { padding: 50px 28px; }
+      .chef-text h3 { font-size: 19px; }
+
+      .reviews { padding: 70px 24px; }
+      .reviews h2 { font-size: 22px; }
+      .review { padding: 24px 22px; gap: 16px; grid-template-columns: 64px 1fr; }
+      .review-avatar { width: 64px; height: 64px; }
+      .review-quote { font-size: 13px; }
+
+      .spec { padding: 0; }
+      .spec-grid { grid-template-columns: 1fr; }
+      .spec img { aspect-ratio: 1/1; }
+      .spec-text { padding: 50px 28px; }
+      .spec-text h2 { font-size: 24px; }
+
+      .cta { padding: 80px 28px; }
+      .cta h2 { font-size: 22px; }
+      .cta-btn { padding: 16px 40px; font-size: 12px; letter-spacing: 3px; }
+      .cta-foot { font-size: 26px; }
+    }
+  </style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- ① HERO -->
+  <section class="hero">
+    <img src="images/hero_typography.jpg" alt="OBÉLIE Ampoule Essentielle">
+  </section>
+
+  <!-- ② 브랜드 오프닝 -->
+  <section class="brand-open">
+    <div class="brand-mark">OBÉLIE</div>
+    <div class="brand-tagline-en">CLEAN BEAUTY · PARIS · SINCE 2019</div>
+    <div class="brand-statement">
+      한 방울의 앰플이<br>
+      <em>피부의 한 챕터</em>를 바꿉니다.
+    </div>
+    <span class="gold-divider"></span>
+    <div class="ko-sub" style="max-width: 480px; margin: 0 auto;">
+      OBÉLIE는 파리 단일 연구소에서 직접 추출한<br>
+      식물성 펩타이드와 검증된 활성 성분을 담은<br>
+      프리미엄 앰플 에센셜입니다.
+    </div>
+  </section>
+
+  <!-- ③ 후크 -->
+  <section class="hook">
+    <div class="en-label">QUESTION</div>
+    <div class="question-mark">"</div>
+    <h2>당신의 앰플,<br>정말 <strong>피부 안쪽까지</strong> 도달하나요?</h2>
+    <p class="hook-desc">
+      시중 앰플의 80%는 활성 성분이 1% 이하 또는 피부 흡수율이 낮습니다.<br>
+      OBÉLIE는 트러플 펩타이드 8% · 임상 검증 4중 활성 성분으로<br>
+      앰플의 새 기준을 다시 씁니다.
+    </p>
+    <div class="question-mark close">"</div>
+  </section>
+
+  <!-- ④ 산지 / 연구소 -->
+  <section class="origin">
+    <div class="origin-text">
+      <div class="en-label">ORIGIN — PARIS, FRANCE</div>
+      <h2>Born in a Parisian Atelier</h2>
+      <p class="origin-ko">
+        파리 14구의 단일 연구 아틀리에.<br>
+        15년차 화장품 화학자가 한 처방 한 처방<br>
+        손으로 빚어내는 클린 뷰티의 정석.
+      </p>
+    </div>
+    <div class="origin-img">
+      <img src="images/lab_paris.jpg" alt="파리 연구소 아틀리에">
+    </div>
+    <div class="origin-detail">
+      <div class="origin-card">
+        <div class="num">2019</div>
+        <div class="label-en">FOUNDED IN PARIS</div>
+        <div class="label-ko">파리 14구 단일<br>연구 아틀리에</div>
+      </div>
+      <div class="origin-card">
+        <div class="num">8%</div>
+        <div class="label-en">TRUFFLE PEPTIDE</div>
+        <div class="label-ko">동급 최대 함량의<br>트러플 펩타이드</div>
+      </div>
+      <div class="origin-card">
+        <div class="num">4</div>
+        <div class="label-en">ACTIVE INGREDIENTS</div>
+        <div class="label-ko">임상 검증된<br>4중 활성 성분</div>
+      </div>
+      <div class="origin-card">
+        <div class="num">EWG</div>
+        <div class="label-en">GREEN GRADE</div>
+        <div class="label-ko">EWG 그린 등급<br>전성분 통과</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑤ 마스터 포뮬레이터 -->
+  <section class="blender">
+    <div class="blender-grid">
+      <img src="images/master_formulator.jpg" alt="마스터 포뮬레이터 엘리즈 라우랑">
+      <div class="blender-text">
+        <div class="en-label">MASTER FORMULATOR</div>
+        <h3>15년의 손,<br>한 병의 처방</h3>
+        <p>
+          OBÉLIE의 마스터 포뮬레이터 Élise Laurent는
+          15년간 하이엔드 메종에서 활성 성분 처방을 다뤄온
+          파리지앵 화장품 화학자입니다.
+        </p>
+        <div class="blender-quote">
+          "처방은 거짓말을 하지 않습니다.<br>
+          피부가 받아들이는 만큼만, 손이 검증한 만큼만,<br>
+          한 병에 담을 뿐입니다."
+        </div>
+        <div class="blender-name">— ÉLISE LAURENT, FORMULATOR</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑥ 핵심 성분 -->
+  <section class="harvest-section">
+    <div class="harvest-text">
+      <div class="en-label">HERO INGREDIENT — BLACK TRUFFLE</div>
+      <h2>희소한 검은 보석,<br><em>Black Truffle Peptide</em></h2>
+      <p>
+        한 방울의 트러플 펩타이드를 얻기 위해 1kg의 페리고르 블랙 트러플이 사용됩니다.
+        피부 표피에 빠르게 침투해 콜라겐 합성을 자극하고,
+        항산화·재생·진정의 세 가지 활성을 동시에 전달합니다.
+      </p>
+    </div>
+    <div class="harvest-img">
+      <img src="images/hero_ingredient.jpg" alt="블랙 트러플 펩타이드">
+    </div>
+  </section>
+
+  <!-- ⑦ 텍스처 -->
+  <section class="press">
+    <div class="press-grid">
+      <img src="images/texture_drop.jpg" alt="앰플 텍스처">
+      <div class="press-text">
+        <div class="en-label">TEXTURE · ABSORPTION</div>
+        <h3>한 방울의 무게,<br>72시간의 보습</h3>
+        <p>
+          가볍고 끈적임 없는 워터-오일 듀얼 텍스처.
+          피부 깊은 곳까지 빠르게 침투해 72시간 동안
+          유지되는 시간의 보습을 만들어냅니다.
+        </p>
+        <div class="press-spec">
+          <div class="press-spec-item">
+            <div class="v">8s</div>
+            <div class="l">ABSORPTION</div>
+          </div>
+          <div class="press-spec-item">
+            <div class="v">72h</div>
+            <div class="l">HYDRATION</div>
+          </div>
+          <div class="press-spec-item">
+            <div class="v">5.5</div>
+            <div class="l">SKIN-PH</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑧ 데이터 바 -->
+  <section class="data">
+    <div class="en-label">CLINICAL DATA</div>
+    <h2>The Numbers Don't Lie</h2>
+    <p class="data-sub">
+      한국·프랑스 공동 임상 4주차 결과.<br>
+      30~50대 여성 50명 패널 자체 분석 데이터.
+    </p>
+    <div class="data-bars">
+      <div class="data-bar">
+        <div class="data-bar-head">
+          <div class="data-bar-name">트러플 펩타이드 함량 <span style="font-size:11px;color:rgba(239,232,220,0.5);letter-spacing:1px;">(%)</span></div>
+          <div class="data-bar-val">8.0</div>
+        </div>
+        <div class="data-bar-track"><div class="data-bar-fill" style="width:88%"></div></div>
+      </div>
+      <div class="data-bar">
+        <div class="data-bar-head">
+          <div class="data-bar-name">72시간 보습 유지력 <span style="font-size:11px;color:rgba(239,232,220,0.5);letter-spacing:1px;">(%)</span></div>
+          <div class="data-bar-val">94</div>
+        </div>
+        <div class="data-bar-track"><div class="data-bar-fill" style="width:94%"></div></div>
+      </div>
+      <div class="data-bar">
+        <div class="data-bar-head">
+          <div class="data-bar-name">피부 자극도 <span style="font-size:11px;color:rgba(239,232,220,0.5);letter-spacing:1px;">(*낮을수록 좋음)</span></div>
+          <div class="data-bar-val">0.2</div>
+        </div>
+        <div class="data-bar-track"><div class="data-bar-fill" style="width:8%"></div></div>
+      </div>
+      <div class="data-bar">
+        <div class="data-bar-head">
+          <div class="data-bar-name">항산화 활성도 <span style="font-size:11px;color:rgba(239,232,220,0.5);letter-spacing:1px;">(%)</span></div>
+          <div class="data-bar-val">92</div>
+        </div>
+        <div class="data-bar-track"><div class="data-bar-fill" style="width:92%"></div></div>
+      </div>
+    </div>
+    <div class="data-note">* 2026년 OBÉLIE 자체 임상 · 파리 더모톡스 인증 분석실 기준</div>
+  </section>
+
+  <!-- ⑨ 4 활성 성분 -->
+  <section class="varieties">
+    <div class="en-label">FOUR ACTIVE INGREDIENTS</div>
+    <h2>네 가지 활성 성분이<br>만드는 깊이</h2>
+    <p class="varieties-desc">
+      OBÉLIE는 단일 효능이 아닌, 임상 검증된 네 가지 활성 성분을<br>
+      마스터 포뮬레이터의 손으로 직접 처방합니다.
+    </p>
+    <div class="varieties-img">
+      <img src="images/ingredient_4.jpg" alt="4 활성 성분 — Truffle Peptide, Centella, Bakuchiol, Sea Fennel">
+    </div>
+    <div class="varieties-grid">
+      <div class="v-card">
+        <div class="v-name-en">TRUFFLE PEPTIDE</div>
+        <div class="v-name-ko">트러플 펩타이드 / 8%</div>
+        <div class="v-desc">페리고르 블랙 트러플에서 추출한 안티에이징 코어. 콜라겐 합성을 자극하고 깊은 주름을 채우는 핵심 활성.</div>
+        <div class="v-tag">ANTI-AGING</div>
+      </div>
+      <div class="v-card">
+        <div class="v-name-en">CENTELLA</div>
+        <div class="v-name-ko">병풀 추출물 / 5%</div>
+        <div class="v-desc">진정과 재생의 클래식. 트러블 후 붉어짐과 미세 자극을 빠르게 가라앉히는 가장 안정적인 진정 성분.</div>
+        <div class="v-tag">CALMING</div>
+      </div>
+      <div class="v-card">
+        <div class="v-name-en">BAKUCHIOL</div>
+        <div class="v-name-ko">바쿠치올 / 1%</div>
+        <div class="v-desc">레티놀 대체 식물성 활성. 피부 자극 없이 톤 정돈과 탄력을 동시에 끌어올리는 비건 안티에이징.</div>
+        <div class="v-tag">RENEWAL</div>
+      </div>
+      <div class="v-card">
+        <div class="v-name-en">SEA FENNEL</div>
+        <div class="v-name-ko">씨 페넬 / 2%</div>
+        <div class="v-desc">대서양 해안 식물 추출물. 항산화 활성으로 피부 산화를 막고 광노화로부터 방어하는 가장 청정한 보호막.</div>
+        <div class="v-tag">PROTECTION</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑩ 비교 -->
+  <section class="compare">
+    <div class="compare-head">
+      <div class="en-label">COMPARISON</div>
+      <h2>왜 OBÉLIE인가</h2>
+    </div>
+    <table class="compare-table">
+      <tr>
+        <th></th>
+        <th>일반 앰플</th>
+        <th>프리미엄 앰플</th>
+        <th class="ours">OBÉLIE</th>
+      </tr>
+      <tr>
+        <td>핵심 활성 함량</td>
+        <td class="others">1% 이하</td>
+        <td class="others">3 ~ 5%</td>
+        <td class="ours">트러플 펩타이드 8%</td>
+      </tr>
+      <tr>
+        <td>활성 성분 수</td>
+        <td class="others">단일</td>
+        <td class="others">2 ~ 3종</td>
+        <td class="ours">임상 4중 활성</td>
+      </tr>
+      <tr>
+        <td>보습 유지력</td>
+        <td class="others">8 ~ 12h</td>
+        <td class="others">24 ~ 48h</td>
+        <td class="ours">72h</td>
+      </tr>
+      <tr>
+        <td>피부 자극도</td>
+        <td class="others">중상</td>
+        <td class="others">낮음</td>
+        <td class="ours">0.2 (극저자극)</td>
+      </tr>
+      <tr>
+        <td>비건 / 크루얼티프리</td>
+        <td class="others">미표기</td>
+        <td class="others">일부</td>
+        <td class="ours">100% 인증</td>
+      </tr>
+      <tr>
+        <td>전성분</td>
+        <td class="others">EWG 미통과 다수</td>
+        <td class="others">EWG 그린 일부</td>
+        <td class="ours">EWG 그린 100%</td>
+      </tr>
+      <tr>
+        <td>인증</td>
+        <td class="others">없음</td>
+        <td class="others">VEGAN</td>
+        <td class="ours">VEGAN · EWG · DERMATEST</td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- ⑪ 인증 -->
+  <section class="certs">
+    <div class="en-label">CERTIFIED</div>
+    <h2>국제 무대에서 입증된 안전성</h2>
+    <div class="cert-grid">
+      <div class="cert-item">
+        <div class="cert-medal">V</div>
+        <div class="cert-name">VEGAN</div>
+        <div class="cert-desc">비건 협회<br>인증 처방</div>
+      </div>
+      <div class="cert-item">
+        <div class="cert-medal">EWG</div>
+        <div class="cert-name">EWG GREEN</div>
+        <div class="cert-desc">전성분<br>그린 등급</div>
+      </div>
+      <div class="cert-item">
+        <div class="cert-medal">D</div>
+        <div class="cert-name">DERMATEST</div>
+        <div class="cert-desc">독일 더마테스트<br>5-STAR 인증</div>
+      </div>
+      <div class="cert-item">
+        <div class="cert-medal">CF</div>
+        <div class="cert-name">CRUELTY-FREE</div>
+        <div class="cert-desc">동물 실험<br>전 공정 미실시</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑫ HOW TO USE -->
+  <section class="howto-section">
+    <div class="head">
+      <div class="en-label">HOW TO USE</div>
+      <h2>네 단계, 한 병의 의식</h2>
+    </div>
+    <div class="howto-hero">
+      <img src="images/routine_4.jpg" alt="OBÉLIE 4-step skincare routine">
+    </div>
+    <div class="howto-steps">
+      <div class="howto-step">
+        <div class="num">01</div>
+        <div class="name">CLEANSE</div>
+        <div class="desc">미온수로 부드럽게 세안 후 가볍게 토독여 수분을 남깁니다.</div>
+      </div>
+      <div class="howto-step">
+        <div class="num">02</div>
+        <div class="name">TONE</div>
+        <div class="desc">토너 미스트로 피부 결을 정돈하고 흡수의 길을 엽니다.</div>
+      </div>
+      <div class="howto-step">
+        <div class="num">03</div>
+        <div class="name">AMPOULE</div>
+        <div class="desc">OBÉLIE 앰플 3 ~ 4 방울을 손바닥에 덜어 얼굴 전체에 부드럽게 펼칩니다.</div>
+      </div>
+      <div class="howto-step">
+        <div class="num">04</div>
+        <div class="name">CREAM</div>
+        <div class="desc">크림으로 마무리해 활성 성분과 수분을 피부에 가둡니다.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑬ Before / After -->
+  <section class="clinical">
+    <div class="en-label">CLINICAL RESULT — 8 WEEKS</div>
+    <h2>8주, 피부의 한 챕터</h2>
+    <p class="clinical-sub">
+      30~50대 여성 50명, 4주·8주차 자체 임상 결과.<br>
+      OBÉLIE 앰플 단일 사용 기준입니다.
+    </p>
+    <div class="clinical-img">
+      <img src="images/before_after.jpg" alt="Before / After 8 Weeks">
+    </div>
+    <div class="clinical-results">
+      <div class="clinical-result">
+        <div class="pct">+38%</div>
+        <div class="what">피부 탄력 개선</div>
+        <div class="meta">8 WEEKS</div>
+      </div>
+      <div class="clinical-result">
+        <div class="pct">−42%</div>
+        <div class="what">미세 주름 깊이 감소</div>
+        <div class="meta">8 WEEKS</div>
+      </div>
+      <div class="clinical-result">
+        <div class="pct">+65%</div>
+        <div class="what">피부결 균일도 향상</div>
+        <div class="meta">8 WEEKS</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑭ 라이프스타일 -->
+  <section class="lifestyle-img">
+    <img src="images/lifestyle_morning.jpg" alt="모닝 루틴 라이프스타일">
+  </section>
+
+  <!-- ⑮ 뷰티 모델 -->
+  <section class="chef">
+    <div class="chef-grid">
+      <img src="images/beauty_model.jpg" alt="OBÉLIE Ritual">
+      <div class="chef-text">
+        <div class="en-label">EDITOR'S NOTE</div>
+        <h3>"<em>OBÉLIE</em>는 아침의<br>가장 첫 챕터입니다."</h3>
+        <div class="chef-quote">
+          하루의 시작은 결국 한 방울에서 결정됩니다.
+          어떤 앰플을 두느냐에 따라 그날의 피부 컨디션이 달라지죠.
+          저는 OBÉLIE를 신뢰합니다 —
+          매 시즌 같은 깊이를 보장하는, 흔치 않은 처방이니까요.
+        </div>
+        <div class="chef-name">EDITOR · K.HAN</div>
+        <div class="chef-title">VOGUE KOREA · BEAUTY DIRECTOR</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑯ 리뷰 -->
+  <section class="reviews">
+    <div class="reviews-head">
+      <div class="en-label">REVIEWS</div>
+      <h2>한국 30~50대 여성의 화장대에서</h2>
+    </div>
+    <div class="review-list">
+      <div class="review">
+        <div class="review-avatar"><img src="images/review_1.jpg" alt="리뷰 1"></div>
+        <div class="review-body">
+          <div class="review-stars">★★★★★</div>
+          <div class="review-quote">"파리 출장에서 사 오던 앰플과 거의 동급. 한국에서 이 가격대에 만나기 힘든 깊이입니다. 한 방울만 발라도 다음 날 아침이 달라져요."</div>
+          <div class="review-meta">박○○ · 38세 · 직장인</div>
+        </div>
+      </div>
+      <div class="review">
+        <div class="review-avatar"><img src="images/review_2.jpg" alt="리뷰 2"></div>
+        <div class="review-body">
+          <div class="review-stars">★★★★★</div>
+          <div class="review-quote">"50대가 되니 무거운 크림보다 가벼운 앰플이 훨씬 더 좋습니다. 잔향과 흡수가 살아있어서 화장 전에도 부담 없어요. 선물용으로도 더할 나위 없네요."</div>
+          <div class="review-meta">김○○ · 53세 · 와인 애호가</div>
+        </div>
+      </div>
+      <div class="review">
+        <div class="review-avatar"><img src="images/review_3.jpg" alt="리뷰 3"></div>
+        <div class="review-body">
+          <div class="review-stars">★★★★★</div>
+          <div class="review-quote">"홈케어에 진심인데 앰플을 OBÉLIE로 바꾸고 나서 친구들이 먼저 알아챘어요. '오늘 뭔가 다르다'고. 이 작은 한 방울의 차이가 큰 차이입니다."</div>
+          <div class="review-meta">이○○ · 41세 · 홈케어 마니아</div>
+        </div>
+      </div>
+      <div class="review">
+        <div class="review-avatar"><img src="images/review_4.jpg" alt="리뷰 4"></div>
+        <div class="review-body">
+          <div class="review-stars">★★★★★</div>
+          <div class="review-quote">"화장대 위에 두고 싶은 앰플이라는 게 가장 큰 가치예요. 라벨도 글라스도 우아해서 그대로 노출해두고 씁니다. 선물 받은 아내도 만족합니다."</div>
+          <div class="review-meta">정○○ · 44세 · IT 임원</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑰ 스펙 -->
+  <section class="spec">
+    <div class="spec-grid">
+      <img src="images/bottle_clean.jpg" alt="OBÉLIE bottle">
+      <div class="spec-text">
+        <div class="en-label">PRODUCT INFO</div>
+        <h2>제품 정보</h2>
+        <table class="spec-table">
+          <tr><th>제품명</th><td>OBÉLIE Ampoule Essentielle</td></tr>
+          <tr><th>유형</th><td>안티에이징 앰플 에센셜 (워터-오일 듀얼)</td></tr>
+          <tr><th>제조사</th><td>OBÉLIE Maison · Paris 14e</td></tr>
+          <tr><th>핵심 성분</th><td>Black Truffle Peptide 8% / Centella 5% / Bakuchiol 1% / Sea Fennel 2%</td></tr>
+          <tr><th>용량</th><td>30ml (프로스티드 글라스 보틀 / 기프트 박스 포함)</td></tr>
+          <tr><th>피부 타입</th><td>모든 피부 타입 · 민감성 피부 적합 (Dermatest 5-STAR)</td></tr>
+          <tr><th>유통기한</th><td>제조일로부터 30개월 / 개봉 후 12개월</td></tr>
+          <tr><th>인증</th><td>VEGAN · EWG GREEN · DERMATEST 5★ · CRUELTY-FREE</td></tr>
+        </table>
+        <div class="ingredients-box">
+          <div class="ingredients-title">FULL INGREDIENTS</div>
+          <div class="ingredients-list">
+            정제수, 부틸렌글라이콜, 글리세린, 트러플 추출물(블랙 트러플 펩타이드), 병풀추출물, 바쿠치올, 씨페넬추출물, 나이아신아마이드, 판테놀, 토코페롤(비타민 E), 히알루론산, 스쿠알란, 베타글루칸, 1,2-헥산다이올, 잔탄검, 시트르산, 만데로사이아 자일럼 수액 ··· (전성분 EWG 그린 등급)
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑱ CTA -->
+  <section class="cta">
+    <div class="cta-mark">"</div>
+    <h2>한 방울의 앰플,<br>한 챕터의 피부가 달라집니다.</h2>
+    <p class="cta-sub">
+      파리 단일 아틀리에 · 4중 활성 처방 · 임상 검증<br>
+      OBÉLIE를 당신의 화장대 위에.
+    </p>
+    <a href="#" class="cta-btn">SHOP OBÉLIE</a>
+    <div class="cta-mark close">"</div>
+    <div class="cta-foot">OBÉLIE</div>
+    <div class="cta-foot-en">CLEAN BEAUTY · PARIS · SINCE 2019</div>
+  </section>
+
+</div>
+</body>
+</html>

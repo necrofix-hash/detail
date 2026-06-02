@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>루미에르 핸드워시</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Noto Sans KR', sans-serif; background: #F5F0EB; color: #2A2018; font-weight: 300; }
+    .wrap { width: 100%; max-width: 860px; margin: 0 auto; }
+    img { width: 100%; display: block; }
+
+    .label { font-size: 10px; letter-spacing: 4px; color: #B5714A; margin-bottom: 12px; font-weight: 300; text-align: center; }
+    .title { font-size: 22px; font-weight: 400; line-height: 1.7; color: #2A2018; text-align: center; }
+    .desc  { font-size: 13px; color: #8A7A70; line-height: 2.0; font-weight: 300; }
+
+    /* ① 브랜드 + 제품 히어로 (이미지 배경 + 텍스트 오버레이) */
+    .hero {
+      position: relative;
+      background-image: url('images/hero.jpg');
+      background-size: cover;
+      background-position: center;
+      aspect-ratio: 5 / 4;
+      min-height: 520px;
+    }
+    .hero-text {
+      position: absolute;
+      top: 50%; left: 50%;
+      transform: translate(-50%, calc(-50% + 70px));
+      max-width: 60%;
+      text-align: center;
+    }
+    .hero-brand {
+      font-size: 11px; letter-spacing: 6px; color: #2A2018;
+      font-weight: 300; margin-bottom: 14px;
+    }
+    .hero-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 44px; font-style: italic; font-weight: 400;
+      color: #2A2018; line-height: 1.15; margin-bottom: 20px;
+    }
+    .hero-tagline { font-size: 13px; color: #2A2018; font-weight: 700; line-height: 2.0; }
+
+    /* ② 다크 훅 */
+    .hook { background: #2A2018; padding: 64px 44px; text-align: center; }
+    .hook-q {
+      font-size: 26px; font-weight: 300; color: #fff;
+      line-height: 1.65; margin-bottom: 32px;
+    }
+    .hook-q strong { display: block; color: #D4A07A; font-weight: 300; }
+    .hook-body { font-size: 13px; color: #7A6A60; line-height: 2.1; font-weight: 300; }
+
+    /* ③ 혜택 문장 */
+    .benefit { background: #fff; padding: 64px 44px; text-align: center; }
+    .benefit-main { font-size: 22px; font-weight: 300; line-height: 1.8; color: #2A2018; margin-bottom: 14px; }
+    .benefit-sub { font-size: 13px; color: #8A7A70; line-height: 2.0; font-weight: 300; }
+
+    /* ④ 특징 독립 섹션 */
+    .feat-section { }
+    .feat-section img { display: block; width: 100%; }
+    .feat-text { padding: 52px 44px; text-align: center; }
+    .feat-num { font-size: 10px; letter-spacing: 4px; color: #B5714A; font-weight: 300; margin-bottom: 20px; }
+    .feat-title { font-size: 22px; font-weight: 400; color: #2A2018; line-height: 1.6; margin-bottom: 16px; }
+    .feat-desc { font-size: 13px; color: #8A7A70; line-height: 2.1; font-weight: 300; }
+
+    /* ⑤ 리뷰 3개 */
+    .reviews { background: #fff; padding: 64px 44px; }
+    .review-list { margin-top: 40px; border-top: 1px solid #EDE8E2; }
+    .review-item { padding: 28px 0; border-bottom: 1px solid #EDE8E2; }
+    .review-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+    .review-stars { font-size: 15px; color: #2A2018; letter-spacing: 2px; }
+    .review-badge {
+      font-size: 10px; color: #B5714A; border: 1px solid #D4B090;
+      padding: 3px 10px; letter-spacing: 1px; font-weight: 300;
+    }
+    .review-text { font-size: 13px; color: #5A4A42; line-height: 2.0; font-weight: 300; text-align: left; }
+    .review-meta { display: flex; justify-content: space-between; margin-top: 10px; }
+    .review-name { font-size: 11px; color: #B0A098; font-weight: 300; }
+    .review-date { font-size: 11px; color: #C0B0A8; }
+
+    /* ⑥ 모델샷 */
+    .model { position: relative; }
+    .model img { display: block; }
+    .model-caption {
+      position: absolute; bottom: 0; left: 0; right: 0;
+      padding: 40px 44px;
+      background: linear-gradient(to top, rgba(42,32,24,0.65) 0%, transparent 100%);
+    }
+    .model-caption p { font-size: 18px; color: #fff; font-weight: 300; line-height: 1.7; }
+
+    /* Check 01 — 비교 바 차트 */
+    .check01 { background: #fff; padding: 56px 44px; }
+    .check01-img { margin-top: 40px; }
+    .check01-img img { width: 100%; border-radius: 12px; display: block; aspect-ratio: 16/9; object-fit: cover; }
+    .check01-charts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px; margin-top: 48px; }
+    .chart-block { margin-bottom: 0; }
+    .chart-title { font-size: 13px; color: #2A2018; font-weight: 500; margin-bottom: 14px; }
+    .bar-row { display: flex; align-items: center; gap: 10px; margin-bottom: 7px; }
+    .bar-name { font-size: 11px; color: #8A7A70; width: 58px; flex-shrink: 0; font-weight: 300; }
+    .bar-track { flex: 1; height: 4px; background: #EDE8E2; border-radius: 2px; overflow: hidden; }
+    .bar-fill { height: 100%; border-radius: 2px; background: #D8CFC8; }
+    .bar-fill.ours { background: #B5714A; }
+    .bar-val { font-size: 11px; color: #8A7A70; width: 36px; text-align: right; font-weight: 300; }
+
+    /* ⑧ 손 펌핑 이미지 */
+    .pump-img { }
+    .pump-img img { display: block; }
+
+    /* Check 02 — pH */
+    .check02 { background: #F5F0EB; padding: 56px 44px; }
+    .ph-wrap { margin-top: 40px; }
+    .ph-labels { display: flex; justify-content: space-between; font-size: 10px; color: #A09080; margin-bottom: 8px; font-weight: 300; letter-spacing: 1px; }
+    .ph-bar {
+      height: 10px; border-radius: 20px;
+      background: linear-gradient(to right,
+        #F5A9A3 0%,
+        #F9C5AD 18%,
+        #FDEDBB 38%,
+        #EDE8B0 52%,
+        #BBB69B 65%,
+        #888882 82%,
+        #A8A5A0 100%);
+      position: relative; margin-bottom: 8px;
+    }
+    .ph-marker {
+      position: absolute; top: 50%; left: 30%;
+      transform: translate(-50%, -50%);
+      width: 20px; height: 20px;
+      background: #fff; border: 2.5px solid #B5714A; border-radius: 50%;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+    }
+    .ph-marker::after {
+      content: 'pH 5.5';
+      position: absolute; top: -22px; left: 50%; transform: translateX(-50%);
+      font-size: 9px; color: #B5714A; white-space: nowrap; font-weight: 500; letter-spacing: 0.5px;
+    }
+    .ph-scale { display: flex; justify-content: space-between; font-size: 10px; color: #B0A098; font-weight: 300; }
+    .ph-note {
+      margin-top: 24px; padding: 18px 20px;
+      background: #fff; border-left: 3px solid #B5714A;
+      font-size: 12px; color: #8A7A70; line-height: 1.9; font-weight: 300;
+    }
+    .ph-note strong { display: block; font-size: 13px; font-weight: 400; color: #2A2018; margin-bottom: 4px; }
+    /* 비교 이미지 2개 — 패딩 안에 여백 두고 배치 */
+    .ph-compare { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 32px; padding-bottom: 56px; }
+    .ph-compare-item img { display: block; width: 100%; aspect-ratio: 1/1; object-fit: cover; border-radius: 6px; }
+    .ph-compare-label { padding: 10px 0 0; text-align: center; font-size: 11px; color: #8A7A70; font-weight: 300; }
+
+    /* Check 03 — 라이프스타일 */
+    .check03 { background: #fff; padding: 56px 0; }
+    .check03-text { padding: 0 44px; text-align: center; margin-bottom: 40px; }
+    .check03-imgs { display: flex; flex-direction: column; gap: 24px; }
+    /* 이미지 1: 왼쪽 끝 붙임, 오른쪽 22% 여백 */
+    .check03-img-item:nth-child(1) { padding-right: 22%; }
+    .check03-img-item:nth-child(1) img { display: block; width: 100%; aspect-ratio: 3/2; object-fit: cover; border-radius: 0 6px 6px 0; }
+    .check03-img-item:nth-child(1) .check03-img-label { padding: 10px 0 0 44px; text-align: left; }
+    /* 이미지 2: 오른쪽 끝 붙임, 왼쪽 22% 여백 */
+    .check03-img-item:nth-child(2) { padding-left: 22%; }
+    .check03-img-item:nth-child(2) img { display: block; width: 100%; aspect-ratio: 3/2; object-fit: cover; border-radius: 6px 0 0 6px; }
+    .check03-img-item:nth-child(2) .check03-img-label { padding: 10px 44px 0 0; text-align: right; }
+    .check03-img-label { font-size: 11px; color: #A09080; font-weight: 300; letter-spacing: 1px; }
+
+    /* ⑨ 성분 */
+    .ingredients { background: #2A2018; padding: 64px 44px; }
+    .ingredients .label { color: #B5714A; }
+    .ingredients .title { color: #F0E8E0; margin-bottom: 36px; }
+    .ing-name { text-align: left; }
+    .ing-desc { text-align: left; }
+    .ing-list { border-top: 1px solid #3A3028; }
+    .ing-item {
+      display: flex; gap: 24px; padding: 22px 0;
+      border-bottom: 1px solid #3A3028; align-items: flex-start;
+    }
+    .ing-num { font-size: 10px; color: #B5714A; letter-spacing: 2px; flex-shrink: 0; padding-top: 2px; min-width: 24px; }
+    .ing-name { font-size: 13px; font-weight: 400; color: #E8D8C8; margin-bottom: 6px; }
+    .ing-desc { font-size: 12px; color: #7A6A60; line-height: 1.9; font-weight: 300; }
+
+    /* ⑩ 사용법 */
+    .howto { background: #F5F0EB; padding: 64px 44px; }
+    .howto-img { margin: 32px -44px 0; }
+    .howto-img img { display: block; }
+    .howto-steps { margin-top: 32px; }
+    .step-item { display: flex; gap: 20px; padding: 18px 0; border-bottom: 1px solid #E5DDD5; }
+    .step-item:first-child { padding-top: 0; }
+    .step-num { font-size: 10px; color: #B5714A; letter-spacing: 2px; flex-shrink: 0; padding-top: 3px; }
+    .step-title { font-size: 14px; font-weight: 400; margin-bottom: 5px; }
+    .step-desc { font-size: 12px; color: #8A7A70; line-height: 1.85; font-weight: 300; }
+
+    /* ⑪ 스펙 */
+    .spec { background: #fff; padding: 64px 44px; text-align: center; }
+    .spec table { width: 100%; border-collapse: collapse; margin-top: 32px; text-align: left; }
+    .spec tr { border-bottom: 1px solid #EDE8E2; }
+    .spec th { width: 110px; padding: 16px 0; font-size: 10px; color: #B5714A; text-align: left; font-weight: 300; letter-spacing: 2px; }
+    .spec td { padding: 16px 0; font-size: 13px; color: #2A2018; font-weight: 300; }
+
+    /* ⑫ 주의사항 */
+    .caution { background: #F5F0EB; padding: 48px 44px; text-align: center; }
+    .caution ul { list-style: none; margin-top: 20px; text-align: left; }
+    .caution li { font-size: 12px; color: #A09080; line-height: 2.2; padding-left: 12px; position: relative; }
+    .caution li::before { content: '·'; position: absolute; left: 0; }
+
+    /* CTA */
+    .cta { background: #2A2018; padding: 80px 44px; text-align: center; }
+    .cta .label { color: rgba(181,113,74,0.6); }
+    .cta-title { font-size: 22px; font-weight: 300; color: #F0E8E0; line-height: 1.8; margin-bottom: 8px; }
+    .cta-sub { font-size: 13px; color: #6A5A50; margin-bottom: 36px; font-weight: 300; }
+    .cta-btn {
+      display: inline-block; border: 1px solid #B5714A;
+      color: #B5714A; font-size: 11px; font-weight: 300;
+      padding: 16px 56px; text-decoration: none; letter-spacing: 4px;
+    }
+
+    /* 모바일 */
+    @media (max-width: 600px) {
+      .hero { aspect-ratio: 1/1; min-height: 440px; background-position: center; }
+      .hero-text { left: 50%; max-width: 80%; transform: translate(-50%, calc(-50% + 50px)); }
+      .hero-brand { font-size: 10px; letter-spacing: 4px; margin-bottom: 10px; }
+      .hero-name { font-size: 32px; margin-bottom: 14px; }
+      .hero-tagline { font-size: 11.5px; line-height: 1.8; }
+
+      /* Check 01 — 모바일에서 차트 세로 스택 */
+      .check01 { padding: 40px 24px; }
+      .check01-charts { grid-template-columns: 1fr; gap: 26px; margin-top: 32px; }
+      .check01-img img { aspect-ratio: 4/3; border-radius: 8px; }
+    }
+  </style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- ① 브랜드 + 제품 히어로 (배경 이미지 + 텍스트 오버레이) -->
+  <div class="hero">
+    <div class="hero-text">
+      <div class="hero-brand">LUMIÈRE</div>
+      <div class="hero-name">Hand Wash</div>
+      <div class="hero-tagline">
+        피부 장벽을 지키는 약산성 포뮬라<br>씻을수록 더 촉촉한 손
+      </div>
+    </div>
+  </div>
+
+  <!-- ② 다크 훅 -->
+  <div class="hook">
+    <div class="hook-q">
+      세정 후 건조함<br>불편하신가요?
+      <strong>매일 반복되는 손 씻기<br>이제는 피부까지 지켜야 할 때입니다</strong>
+    </div>
+    <div class="hook-body">
+      대부분의 핸드워시는 pH 8~10의 알칼리성입니다.<br>
+      씻을수록 피부 장벽이 무너지고 수분이 빠져나갑니다.<br>
+      합성 계면활성제는 세정력이 강한 만큼 피부를 자극합니다.
+    </div>
+  </div>
+
+  <!-- ③ 혜택 문장 -->
+  <div class="benefit">
+    <div class="benefit-main">
+      언제 사용해도<br>순하고 촉촉하게
+    </div>
+    <div class="benefit-sub">
+      pH 5.5 약산성 · 히알루론산 트리플 보습 · 천연 보태니컬 향<br>
+      피부과 테스트 완료 · 파라벤 프리
+    </div>
+  </div>
+
+  <!-- ④ 특징 01 — 크리미 폼 -->
+  <div class="feat-section" style="background:#fff;">
+    <img src="images/feature_foam.jpg" alt="크리미 거품">
+    <div class="feat-text">
+      <div class="feat-num">FEATURE 01</div>
+      <div class="feat-title">크리미 리치 폼</div>
+      <div class="feat-desc">소량으로도 풍성한 거품이 형성됩니다<br>구석구석 세정하며 씻고 나서도 전혀 당기지 않아요</div>
+    </div>
+  </div>
+
+  <!-- ④ 특징 02 — 천연 향 -->
+  <div class="feat-section" style="background:#F5F0EB;">
+    <img src="images/feature_scent.jpg" alt="천연 보태니컬 향">
+    <div class="feat-text">
+      <div class="feat-num">FEATURE 02</div>
+      <div class="feat-title">천연 보태니컬 향</div>
+      <div class="feat-desc">라벤더·유칼립투스 천연 오일<br>합성 향료 없이 은은하게 오래 유지됩니다</div>
+    </div>
+  </div>
+
+  <!-- ④ 특징 03 — pH 5.5 -->
+  <div class="feat-section" style="background:#fff;">
+    <img src="images/feature_ph.jpg" alt="pH 5.5 약산성">
+    <div class="feat-text">
+      <div class="feat-num">FEATURE 03</div>
+      <div class="feat-title">pH 5.5 약산성</div>
+      <div class="feat-desc">피부와 동일한 pH로 설계해<br>씻을수록 피부 장벽이 건강하게 유지됩니다</div>
+    </div>
+  </div>
+
+  <!-- ⑤ 리뷰 -->
+  <div class="reviews">
+    <div class="label">CUSTOMER REVIEW</div>
+    <div class="title">실제 사용자 후기</div>
+    <div class="review-list">
+      <div class="review-item">
+        <div class="review-top">
+          <span class="review-stars">★★★★★</span>
+          <span class="review-badge">구매 인증</span>
+        </div>
+        <div class="review-text">핸드워시 쓰고 나서 손이 안 당겨요. 진짜 처음이에요.<br>향도 자극적이지 않고 은은해서 매일 기분 좋게 씻고 있어요.</div>
+        <div class="review-meta">
+          <span class="review-name">건성 피부 · 김지은</span>
+          <span class="review-date">2025.11.03</span>
+        </div>
+      </div>
+      <div class="review-item">
+        <div class="review-top">
+          <span class="review-stars">★★★★★</span>
+          <span class="review-badge">구매 인증</span>
+        </div>
+        <div class="review-text">아이 피부가 예민해서 항상 무향 제품만 썼는데 이건 천연 향이라 괜찮더라고요.<br>거품도 풍성하고 애들도 좋아해요.</div>
+        <div class="review-meta">
+          <span class="review-name">예민성 피부 · 박서연</span>
+          <span class="review-date">2025.10.28</span>
+        </div>
+      </div>
+      <div class="review-item">
+        <div class="review-top">
+          <span class="review-stars">★★★★★</span>
+          <span class="review-badge">구매 인증</span>
+        </div>
+        <div class="review-text">욕실이 갑자기 고급스러워진 느낌. 디자인도 예쁘고 향도 딱 적당해요.<br>재구매 무조건 합니다.</div>
+        <div class="review-meta">
+          <span class="review-name">일반 피부 · 이민재</span>
+          <span class="review-date">2025.10.15</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ⑥ 모델샷 -->
+  <div class="model">
+    <img src="images/model.jpg" alt="모델샷">
+    <div class="model-caption">
+      <p>이미 많은 분들이 경험한<br>촉촉한 차이를 만나보세요</p>
+    </div>
+  </div>
+
+  <!-- Check 01 — 비교 바 차트 -->
+  <div class="check01">
+    <div class="label">CHECK 01</div>
+    <div class="title">다른 핸드워시와<br>무엇이 다를까요?</div>
+    <div class="check01-img">
+      <img src="images/feature_foam.jpg" alt="풍성한 거품">
+    </div>
+    <div class="check01-charts">
+      <div class="chart-block">
+        <div class="chart-title">보습 지속 시간</div>
+        <div class="bar-row"><span class="bar-name">일반 제품</span><div class="bar-track"><div class="bar-fill" style="width:15%"></div></div><span class="bar-val">3H</span></div>
+        <div class="bar-row"><span class="bar-name">프리미엄</span><div class="bar-track"><div class="bar-fill" style="width:45%"></div></div><span class="bar-val">8H</span></div>
+        <div class="bar-row"><span class="bar-name">LUMIÈRE</span><div class="bar-track"><div class="bar-fill ours" style="width:100%"></div></div><span class="bar-val">72H</span></div>
+      </div>
+      <div class="chart-block">
+        <div class="chart-title">피부 자극 지수</div>
+        <div class="bar-row"><span class="bar-name">일반 제품</span><div class="bar-track"><div class="bar-fill" style="width:80%"></div></div><span class="bar-val">높음</span></div>
+        <div class="bar-row"><span class="bar-name">프리미엄</span><div class="bar-track"><div class="bar-fill" style="width:45%"></div></div><span class="bar-val">중간</span></div>
+        <div class="bar-row"><span class="bar-name">LUMIÈRE</span><div class="bar-track"><div class="bar-fill ours" style="width:8%"></div></div><span class="bar-val">최저</span></div>
+      </div>
+      <div class="chart-block">
+        <div class="chart-title">세균 제거율</div>
+        <div class="bar-row"><span class="bar-name">일반 제품</span><div class="bar-track"><div class="bar-fill" style="width:65%"></div></div><span class="bar-val">65%</span></div>
+        <div class="bar-row"><span class="bar-name">LUMIÈRE</span><div class="bar-track"><div class="bar-fill ours" style="width:100%"></div></div><span class="bar-val">99.9%</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ⑧ 손 펌핑 이미지 -->
+  <div class="pump-img">
+    <img src="images/howto.jpg" alt="사용 장면">
+  </div>
+
+  <!-- Check 02 — pH -->
+  <div class="check02">
+    <div class="label">CHECK 02</div>
+    <div class="title">피부 균형을 지켜주는<br>약산성 핸드워시</div>
+    <div class="ph-wrap">
+      <div class="ph-labels">
+        <span>산성</span><span>중성</span><span>알칼리성</span>
+      </div>
+      <div class="ph-bar">
+        <div class="ph-marker"></div>
+      </div>
+      <div class="ph-scale">
+        <span>pH 1</span><span>pH 7</span><span>pH 14</span>
+      </div>
+      <div class="ph-note">
+        <strong>건강한 피부의 pH 범위 · pH 4.5~5.5 약산성</strong>
+        루미에르는 피부와 동일한 pH로 설계되어 씻을수록 피부 장벽이 건강하게 유지됩니다
+      </div>
+    </div>
+    <!-- 비교 이미지 2개 — 여백 없이 꽉 -->
+    <div class="ph-compare">
+      <div class="ph-compare-item">
+        <img src="images/compare_before.jpg" alt="일반 핸드워시 후">
+        <div class="ph-compare-label">일반 핸드워시 후</div>
+      </div>
+      <div class="ph-compare-item">
+        <img src="images/compare_after.jpg" alt="루미에르 사용 후">
+        <div class="ph-compare-label">루미에르 사용 후</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Check 03 — 라이프스타일 -->
+  <div class="check03">
+    <div class="check03-text">
+      <div class="label">CHECK 03</div>
+      <div class="title">어느 공간에서도<br>자연스럽게</div>
+    </div>
+    <div class="check03-imgs">
+      <div class="check03-img-item">
+        <img src="images/lifestyle.jpg" alt="욕실 세면대">
+        <div class="check03-img-label">욕실 세면대</div>
+      </div>
+      <div class="check03-img-item">
+        <img src="images/kitchen.jpg" alt="공간 연출">
+        <div class="check03-img-label">주방 공간</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ⑨ 성분 -->
+  <div class="ingredients">
+    <div class="label">KEY INGREDIENTS</div>
+    <div class="title">피부를 위한 성분만</div>
+    <div class="ing-list">
+      <div class="ing-item">
+        <div class="ing-num">01</div>
+        <div>
+          <div class="ing-name">히알루론산 트리플 복합체</div>
+          <div class="ing-desc">저·중·고분자 3중 구조로 피부 깊은 층까지 수분 공급, 72시간 보습 지속</div>
+        </div>
+      </div>
+      <div class="ing-item">
+        <div class="ing-num">02</div>
+        <div>
+          <div class="ing-name">라벤더 오일 (Lavender Oil)</div>
+          <div class="ing-desc">천연 항균·항염 작용으로 피부를 청결하게 유지하며 은은한 자연 향을 제공</div>
+        </div>
+      </div>
+      <div class="ing-item">
+        <div class="ing-num">03</div>
+        <div>
+          <div class="ing-name">판테놀 (Provitamin B5)</div>
+          <div class="ing-desc">손상된 피부 장벽을 빠르게 복구하고 피부를 부드럽게 진정시키는 보습 성분</div>
+        </div>
+      </div>
+      <div class="ing-item">
+        <div class="ing-num">04</div>
+        <div>
+          <div class="ing-name">유칼립투스 추출물</div>
+          <div class="ing-desc">천연 항균 성분으로 유해 세균 99.9% 제거, 피부 자극 최소화</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ⑩ 사용법 -->
+  <div class="howto">
+    <div class="label">HOW TO USE</div>
+    <div class="title">올바른 사용법</div>
+    <div class="howto-img">
+      <img src="images/howto.jpg" alt="사용법">
+    </div>
+    <div class="howto-steps">
+      <div class="step-item">
+        <div class="step-num">01</div>
+        <div>
+          <div class="step-title">미온수로 손 적시기</div>
+          <div class="step-desc">미온수가 모공을 열어 세정 효과를 높입니다.</div>
+        </div>
+      </div>
+      <div class="step-item">
+        <div class="step-num">02</div>
+        <div>
+          <div class="step-title">1~2펌프 취하기</div>
+          <div class="step-desc">소량으로도 풍성한 크리미 폼이 형성됩니다.</div>
+        </div>
+      </div>
+      <div class="step-item">
+        <div class="step-num">03</div>
+        <div>
+          <div class="step-title">20초 이상 꼼꼼히</div>
+          <div class="step-desc">손바닥·손등·손가락 사이·손톱 주변까지 마사지합니다.</div>
+        </div>
+      </div>
+      <div class="step-item">
+        <div class="step-num">04</div>
+        <div>
+          <div class="step-title">깨끗이 헹구기</div>
+          <div class="step-desc">흐르는 물에 거품을 완전히 헹구면 완성됩니다.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ⑪ 스펙 -->
+  <div class="spec">
+    <div class="label">PRODUCT INFO</div>
+    <div class="title">제품 정보</div>
+    <table>
+      <tr><th>PRODUCT</th><td>루미에르 핸드워시 라벤더 앤 로즈</td></tr>
+      <tr><th>VOLUME</th><td>300ml</td></tr>
+      <tr><th>SKIN TYPE</th><td>모든 피부 타입 (예민성 포함)</td></tr>
+      <tr><th>pH</th><td>5.5 약산성</td></tr>
+      <tr><th>KEY ING.</th><td>히알루론산, 라벤더 오일, 판테놀, 유칼립투스 추출물</td></tr>
+      <tr><th>EXPIRY</th><td>제조일로부터 36개월 / 개봉 후 12개월</td></tr>
+      <tr><th>ORIGIN</th><td>대한민국</td></tr>
+    </table>
+  </div>
+
+  <!-- ⑫ 주의사항 -->
+  <div class="caution">
+    <div class="label">NOTICE</div>
+    <ul>
+      <li>화장품 사용 후 이상 증상이 나타나면 전문의와 상담하세요.</li>
+      <li>상처, 습진, 피부염이 있는 부위에는 사용을 자제하세요.</li>
+      <li>눈에 들어갔을 경우 즉시 흐르는 물로 씻어내세요.</li>
+      <li>어린이 손에 닿지 않는 곳에 보관하세요.</li>
+    </ul>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta">
+    <div class="label">SPECIAL OFFER</div>
+    <div class="cta-title">지금 구매 시<br>미니 사이즈 증정</div>
+    <div class="cta-sub">50ml 여행용 + 무료 배송</div>
+    <a href="#" class="cta-btn">SHOP NOW</a>
+  </div>
+
+</div>
+</body>
+</html>

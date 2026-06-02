@@ -1,0 +1,1500 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OLIVANTE — Premium Extra Virgin Olive Oil | 올리반테</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;500;700&family=Noto+Sans+KR:wght@300;400;500;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body { overflow-x: hidden; }
+    body {
+      font-family: 'Noto Sans KR', sans-serif;
+      background: #1E2D1F;
+      color: #F5F0E6;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { width: 100%; max-width: 860px; margin: 0 auto; background: #1E2D1F; overflow-x: hidden; }
+    img { width: 100%; display: block; max-width: 100%; }
+
+    /* 색상 토큰 */
+    /*
+      --bg-dark: #1E2D1F   (다크 모스 그린, 메인 BG)
+      --bg-mid: #2A3D2F    (미드 톤 그린, 섹션 BG)
+      --gold: #C9A961      (골드 액센트)
+      --gold-soft: #B8924A (다크 골드)
+      --cream: #F5F0E6     (크림 본문)
+      --cream-2: #E8DEC8   (라벨 베이지)
+      --text-dark: #1E2D1F (라이트 BG에서 본문)
+    */
+
+    /* 공통 타이포 */
+    .serif { font-family: 'Cormorant Garamond', 'Noto Serif KR', serif; letter-spacing: 0.02em; }
+    .latin { font-family: 'Inter', sans-serif; }
+    .gold { color: #C9A961; }
+    .cream { color: #F5F0E6; }
+    .center { text-align: center; }
+
+    .en-label {
+      font-family: 'Inter', sans-serif;
+      font-size: 11px;
+      letter-spacing: 5px;
+      color: #C9A961;
+      font-weight: 500;
+      margin-bottom: 18px;
+      text-transform: uppercase;
+    }
+    .ko-sub {
+      font-size: 13.5px;
+      color: rgba(245,240,230,0.65);
+      letter-spacing: 0.05em;
+      margin-top: 14px;
+      line-height: 1.8;
+    }
+    .gold-divider {
+      display: block;
+      width: 28px;
+      height: 1px;
+      background: #C9A961;
+      margin: 22px auto;
+    }
+
+    /* ① HERO — 모바일 풀필링 2:3 */
+    .hero {
+      position: relative;
+      background: #1E2D1F;
+    }
+    .hero img { width: 100%; height: auto; display: block; }
+    .hero-overlay {
+      position: absolute;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      padding: 36px 44px;
+      text-align: center;
+      background: rgba(20,33,22,0.25);
+      backdrop-filter: blur(1px);
+      -webkit-backdrop-filter: blur(1px);
+      width: calc(100% - 80px);
+      max-width: 520px;
+    }
+    .hero-badge {
+      display: inline-block;
+      font-family: 'Inter', sans-serif;
+      font-size: 10px;
+      letter-spacing: 5px;
+      color: #C9A961;
+      border: 1px solid #C9A961;
+      padding: 6px 16px;
+      margin-bottom: 22px;
+    }
+    .hero-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 42px;
+      font-weight: 500;
+      color: #F5F0E6;
+      letter-spacing: 0.06em;
+      line-height: 1;
+    }
+    .hero-sub-en {
+      font-family: 'Inter', sans-serif;
+      font-size: 12px;
+      letter-spacing: 4px;
+      color: #C9A961;
+      margin-top: 12px;
+    }
+    .hero-sub-ko {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 15px;
+      color: rgba(245,240,230,0.9);
+      letter-spacing: 0.04em;
+      line-height: 1.8;
+      margin-top: 22px;
+      padding-top: 22px;
+      border-top: 1px solid rgba(201,169,97,0.3);
+    }
+
+    /* ② 브랜드 오프닝 */
+    .brand-open {
+      padding: 100px 40px;
+      text-align: center;
+      background: #1E2D1F;
+    }
+    .brand-mark {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 64px;
+      font-weight: 500;
+      color: #C9A961;
+      letter-spacing: 0.12em;
+      line-height: 1;
+      margin-bottom: 14px;
+    }
+    .brand-tagline-en {
+      font-family: 'Inter', sans-serif;
+      font-size: 11px;
+      letter-spacing: 6px;
+      color: rgba(245,240,230,0.65);
+      margin-bottom: 36px;
+    }
+    .brand-statement {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 22px;
+      color: #F5F0E6;
+      line-height: 2;
+      letter-spacing: 0.02em;
+      max-width: 580px;
+      margin: 0 auto;
+    }
+    .brand-statement em {
+      color: #C9A961;
+      font-style: normal;
+      font-family: 'Cormorant Garamond', serif;
+    }
+
+    /* ③ 후크 — 흰 카드 */
+    .hook {
+      padding: 110px 40px;
+      background: #F5F0E6;
+      color: #1E2D1F;
+      text-align: center;
+    }
+    .hook .en-label { color: #B8924A; }
+    .hook .question-mark {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 80px;
+      color: #C9A961;
+      line-height: 1;
+      margin-bottom: 24px;
+    }
+    .hook .question-mark.close {
+      margin-bottom: 0;
+      margin-top: 36px;
+      transform: rotate(180deg);
+    }
+    .hook h2 {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 30px;
+      font-weight: 500;
+      line-height: 1.6;
+      letter-spacing: 0.01em;
+    }
+    .hook h2 strong {
+      color: #B8924A;
+      font-weight: 700;
+    }
+    .hook-desc {
+      font-size: 15px;
+      color: rgba(30,45,31,0.7);
+      line-height: 2;
+      margin-top: 32px;
+      max-width: 540px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* ④ 산지 스토리 */
+    .origin {
+      padding: 100px 0 0;
+      background: #1E2D1F;
+    }
+    .origin-text { padding: 0 40px 70px; text-align: center; }
+    .origin h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 38px;
+      color: #F5F0E6;
+      letter-spacing: 0.04em;
+      line-height: 1.3;
+      margin-bottom: 16px;
+    }
+    .origin-ko {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 18px;
+      color: rgba(245,240,230,0.75);
+      line-height: 2;
+      margin-top: 22px;
+      max-width: 580px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .origin-img { display: block; }
+    .origin-detail {
+      padding: 70px 40px 100px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+    }
+    .origin-card {
+      background: rgba(201,169,97,0.06);
+      border: 1px solid rgba(201,169,97,0.25);
+      padding: 36px 28px;
+      text-align: center;
+    }
+    .origin-card .num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 38px;
+      color: #C9A961;
+      line-height: 1;
+      margin-bottom: 10px;
+    }
+    .origin-card .label-en {
+      font-family: 'Inter', sans-serif;
+      font-size: 10px;
+      letter-spacing: 3px;
+      color: rgba(245,240,230,0.55);
+      margin-bottom: 14px;
+    }
+    .origin-card .label-ko {
+      font-size: 14px;
+      color: #F5F0E6;
+      line-height: 1.7;
+    }
+
+    /* ⑤ 마스터 블렌더 */
+    .blender {
+      background: #2A3D2F;
+      padding: 100px 0;
+    }
+    .blender-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 0;
+    }
+    .blender img { object-fit: cover; height: 100%; min-height: 540px; }
+    .blender-text { padding: 0 50px; }
+    .blender-text h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 32px;
+      color: #F5F0E6;
+      letter-spacing: 0.04em;
+      line-height: 1.3;
+      margin: 16px 0 20px;
+    }
+    .blender-text p {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 14.5px;
+      color: rgba(245,240,230,0.75);
+      line-height: 2;
+      letter-spacing: 0.02em;
+    }
+    .blender-quote {
+      margin-top: 30px;
+      padding: 20px 0 20px 22px;
+      border-left: 2px solid #C9A961;
+      font-family: 'Noto Serif KR', serif;
+      font-size: 13.5px;
+      color: #C9A961;
+      line-height: 1.9;
+      font-style: italic;
+    }
+    .blender-name {
+      margin-top: 18px;
+      font-family: 'Inter', sans-serif;
+      font-size: 11px;
+      letter-spacing: 3px;
+      color: rgba(245,240,230,0.55);
+    }
+
+    /* ⑥ 수확 */
+    .harvest-section { background: #F5F0E6; color: #1E2D1F; }
+    .harvest-text {
+      padding: 100px 40px 60px;
+      text-align: center;
+    }
+    .harvest-text .en-label { color: #B8924A; }
+    .harvest-text h2 {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 30px;
+      font-weight: 500;
+      line-height: 1.5;
+      letter-spacing: 0.01em;
+      margin-bottom: 18px;
+    }
+    .harvest-text p {
+      font-size: 15px;
+      color: rgba(30,45,31,0.7);
+      line-height: 2;
+      max-width: 560px;
+      margin: 0 auto;
+    }
+    .harvest-img { padding: 0 0 100px; }
+
+    /* ⑦ 콜드프레스 */
+    .press {
+      padding: 100px 0;
+      background: #1E2D1F;
+    }
+    .press-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 0;
+    }
+    .press img { object-fit: cover; height: 100%; min-height: 460px; }
+    .press-text { padding: 0 50px; }
+    .press-text .en-label { color: #C9A961; }
+    .press-text h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 32px;
+      color: #F5F0E6;
+      letter-spacing: 0.04em;
+      line-height: 1.3;
+      margin-bottom: 18px;
+    }
+    .press-text p {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 14.5px;
+      color: rgba(245,240,230,0.75);
+      line-height: 2;
+      margin-bottom: 20px;
+    }
+    .press-spec {
+      margin-top: 28px;
+      display: flex;
+      gap: 20px;
+    }
+    .press-spec-item {
+      flex: 1;
+      padding: 16px 12px;
+      background: rgba(201,169,97,0.08);
+      border: 1px solid rgba(201,169,97,0.3);
+      text-align: center;
+    }
+    .press-spec-item .v {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 26px;
+      color: #C9A961;
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+    .press-spec-item .l {
+      font-size: 11px;
+      color: rgba(245,240,230,0.55);
+      letter-spacing: 2px;
+    }
+
+    /* ⑧ 폴리페놀 데이터 */
+    .data {
+      padding: 100px 40px;
+      background: #2A3D2F;
+      text-align: center;
+    }
+    .data h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 36px;
+      color: #F5F0E6;
+      letter-spacing: 0.04em;
+      line-height: 1.3;
+      margin-bottom: 14px;
+    }
+    .data-sub {
+      font-size: 14px;
+      color: rgba(245,240,230,0.6);
+      line-height: 1.8;
+      margin-bottom: 60px;
+      max-width: 540px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .data-bars {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 26px;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    .data-bar { text-align: left; }
+    .data-bar-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 10px;
+    }
+    .data-bar-name {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 14px;
+      color: #F5F0E6;
+    }
+    .data-bar-val {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 22px;
+      color: #C9A961;
+    }
+    .data-bar-track {
+      height: 6px;
+      background: rgba(245,240,230,0.1);
+      border-radius: 3px;
+      overflow: hidden;
+    }
+    .data-bar-fill {
+      height: 100%;
+      background: linear-gradient(to right, #B8924A, #C9A961);
+      border-radius: 3px;
+    }
+    .data-note {
+      margin-top: 50px;
+      font-size: 11px;
+      color: rgba(245,240,230,0.4);
+      letter-spacing: 1px;
+    }
+
+    /* ⑨ 4품종 */
+    .varieties {
+      padding: 100px 40px 60px;
+      background: #F5F0E6;
+      color: #1E2D1F;
+      text-align: center;
+    }
+    .varieties .en-label { color: #B8924A; }
+    .varieties h2 {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 30px;
+      font-weight: 500;
+      line-height: 1.5;
+      margin-bottom: 16px;
+    }
+    .varieties-desc {
+      font-size: 14.5px;
+      color: rgba(30,45,31,0.65);
+      line-height: 1.9;
+      margin-bottom: 50px;
+      max-width: 540px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .varieties-img { padding: 0 0 60px; }
+    .varieties-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+      padding: 0 0 100px;
+    }
+    .v-card {
+      text-align: left;
+      padding: 44px 44px 36px;
+      background: #FFF;
+      border: 1px solid rgba(184,146,74,0.2);
+      display: flex;
+      flex-direction: column;
+    }
+    .v-card .v-name-en {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 22px;
+      color: #B8924A;
+      letter-spacing: 0.05em;
+      margin-bottom: 4px;
+    }
+    .v-card .v-name-ko {
+      font-size: 12px;
+      color: rgba(30,45,31,0.55);
+      letter-spacing: 2px;
+      margin-bottom: 14px;
+    }
+    .v-card .v-desc {
+      font-size: 13px;
+      color: rgba(30,45,31,0.78);
+      line-height: 1.85;
+    }
+    .v-card .v-tag {
+      display: inline-block;
+      align-self: flex-end;
+      margin-top: 24px;
+      padding: 8px 16px;
+      background: #2A3D2F;
+      color: #C9A961;
+      font-size: 10px;
+      letter-spacing: 2px;
+    }
+
+    /* ⑩ 비교 */
+    .compare {
+      padding: 100px 40px;
+      background: #1E2D1F;
+    }
+    .compare-head { text-align: center; margin-bottom: 50px; }
+    .compare-head .en-label { color: #C9A961; }
+    .compare-head h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 34px;
+      color: #F5F0E6;
+      letter-spacing: 0.04em;
+      line-height: 1.3;
+    }
+    .compare-table {
+      width: 100%;
+      border-collapse: collapse;
+      table-layout: fixed;
+    }
+    .compare-table th, .compare-table td {
+      padding: 18px 14px;
+      text-align: center;
+      font-size: 13px;
+      border-bottom: 1px solid rgba(201,169,97,0.18);
+      word-break: keep-all;
+      overflow-wrap: break-word;
+    }
+    .compare-table th {
+      font-family: 'Inter', sans-serif;
+      font-size: 11px;
+      letter-spacing: 2px;
+      color: rgba(245,240,230,0.5);
+      font-weight: 500;
+      padding-bottom: 14px;
+    }
+    .compare-table th.ours { color: #C9A961; font-size: 14px; letter-spacing: 3px; }
+    .compare-table td:first-child {
+      text-align: left;
+      font-family: 'Noto Serif KR', serif;
+      color: rgba(245,240,230,0.7);
+    }
+    .compare-table td.ours {
+      color: #C9A961;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 16px;
+      font-weight: 500;
+    }
+    .compare-table td.others { color: rgba(245,240,230,0.45); }
+
+    /* ⑪ 인증 */
+    .certs {
+      padding: 100px 40px;
+      background: #F5F0E6;
+      color: #1E2D1F;
+      text-align: center;
+    }
+    .certs .en-label { color: #B8924A; }
+    .certs h2 {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 28px;
+      font-weight: 500;
+      line-height: 1.5;
+      margin-bottom: 50px;
+    }
+    .cert-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+    .cert-item {
+      padding: 28px 14px;
+      background: #FFF;
+      border: 1px solid rgba(184,146,74,0.25);
+    }
+    .cert-medal {
+      width: 64px;
+      height: 64px;
+      border: 2px solid #C9A961;
+      border-radius: 50%;
+      margin: 0 auto 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 22px;
+      font-style: italic;
+      color: #B8924A;
+      background: rgba(201,169,97,0.06);
+    }
+    .cert-name {
+      font-family: 'Inter', sans-serif;
+      font-size: 11px;
+      letter-spacing: 2px;
+      color: #B8924A;
+      margin-bottom: 6px;
+    }
+    .cert-desc {
+      font-size: 11px;
+      color: rgba(30,45,31,0.6);
+      line-height: 1.7;
+    }
+
+    /* ⑫ HOW TO */
+    .howto-section {
+      padding: 100px 40px;
+      background: #1E2D1F;
+    }
+    .howto-section .head { text-align: center; margin-bottom: 60px; }
+    .howto-section .en-label { color: #C9A961; }
+    .howto-section h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 36px;
+      color: #F5F0E6;
+      letter-spacing: 0.04em;
+      line-height: 1.3;
+    }
+    .howto-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+    }
+    .howto-item { background: #2A3D2F; }
+    .howto-item img { aspect-ratio: 1/1; object-fit: cover; }
+    .howto-body { padding: 26px 24px; }
+    .howto-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 32px;
+      color: #C9A961;
+      line-height: 1;
+      margin-bottom: 14px;
+    }
+    .howto-name {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 16px;
+      color: #F5F0E6;
+      margin-bottom: 8px;
+      letter-spacing: 0.02em;
+    }
+    .howto-desc {
+      font-size: 12.5px;
+      color: rgba(245,240,230,0.6);
+      line-height: 1.8;
+    }
+
+    /* ⑬ 페어링 */
+    .pairing { background: #2A3D2F; padding: 100px 0 0; }
+    .pairing-head { text-align: center; padding: 0 40px 60px; }
+    .pairing-head .en-label { color: #C9A961; }
+    .pairing-head h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 36px;
+      color: #F5F0E6;
+      letter-spacing: 0.04em;
+      line-height: 1.3;
+    }
+    .pairing-head p {
+      font-size: 14.5px;
+      color: rgba(245,240,230,0.65);
+      line-height: 2;
+      margin-top: 18px;
+      max-width: 540px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .pairing-img { padding-bottom: 100px; }
+
+    /* ⑭ 라이프스타일 */
+    .lifestyle-img { padding: 0; }
+    .lifestyle-img img { display: block; }
+
+    /* ⑮ 셰프 */
+    .chef {
+      padding: 100px 0;
+      background: #1E2D1F;
+    }
+    .chef-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 0;
+    }
+    .chef img { object-fit: cover; height: 100%; min-height: 580px; }
+    .chef-text { padding: 0 50px; }
+    .chef-text .en-label { color: #C9A961; }
+    .chef-text h3 {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 22px;
+      color: #F5F0E6;
+      line-height: 1.6;
+      margin-bottom: 26px;
+      font-weight: 400;
+    }
+    .chef-text h3 em {
+      color: #C9A961;
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 26px;
+    }
+    .chef-quote {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 14px;
+      color: rgba(245,240,230,0.7);
+      line-height: 2;
+      letter-spacing: 0.02em;
+      margin-bottom: 26px;
+    }
+    .chef-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 18px;
+      color: #C9A961;
+      letter-spacing: 0.04em;
+    }
+    .chef-title {
+      font-family: 'Inter', sans-serif;
+      font-size: 11px;
+      letter-spacing: 3px;
+      color: rgba(245,240,230,0.5);
+      margin-top: 4px;
+    }
+
+    /* ⑯ 리뷰 */
+    .reviews {
+      padding: 100px 40px;
+      background: #F5F0E6;
+      color: #1E2D1F;
+    }
+    .reviews-head { text-align: center; margin-bottom: 60px; }
+    .reviews-head .en-label { color: #B8924A; }
+    .reviews-head h2 {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 28px;
+      font-weight: 500;
+      line-height: 1.5;
+    }
+    .review-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+    .review {
+      display: grid;
+      grid-template-columns: 90px 1fr;
+      gap: 22px;
+      padding: 28px;
+      background: #FFF;
+      border: 1px solid rgba(184,146,74,0.18);
+      align-items: start;
+    }
+    .review-avatar {
+      width: 90px; height: 90px;
+      border-radius: 50%; overflow: hidden;
+      border: 2px solid #C9A961;
+    }
+    .review-avatar img { width: 100%; height: 100%; object-fit: cover; }
+    .review-body { }
+    .review-stars {
+      color: #C9A961;
+      font-size: 13px;
+      letter-spacing: 2px;
+      margin-bottom: 8px;
+    }
+    .review-quote {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 14px;
+      color: #1E2D1F;
+      line-height: 1.9;
+      margin-bottom: 14px;
+    }
+    .review-meta {
+      font-family: 'Inter', sans-serif;
+      font-size: 11px;
+      letter-spacing: 1.5px;
+      color: rgba(30,45,31,0.55);
+      text-align: right;
+    }
+
+    /* ⑰ 스펙 */
+    .spec {
+      background: #1E2D1F;
+      padding: 100px 0;
+    }
+    .spec-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+    }
+    .spec img { object-fit: cover; }
+    .spec-text { padding: 0 50px; }
+    .spec-text .en-label { color: #C9A961; }
+    .spec-text h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 30px;
+      color: #F5F0E6;
+      letter-spacing: 0.04em;
+      margin-bottom: 24px;
+    }
+    .spec-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    .spec-table tr { border-bottom: 1px solid rgba(201,169,97,0.18); }
+    .spec-table th {
+      width: 110px;
+      padding: 14px 0;
+      font-family: 'Inter', sans-serif;
+      font-size: 11px;
+      letter-spacing: 2px;
+      color: rgba(245,240,230,0.5);
+      text-align: left;
+      font-weight: 500;
+    }
+    .spec-table td {
+      padding: 14px 0;
+      font-size: 13px;
+      color: #F5F0E6;
+      font-family: 'Noto Serif KR', serif;
+    }
+    .nutrition {
+      margin-top: 30px;
+      padding: 22px;
+      background: rgba(201,169,97,0.06);
+      border: 1px solid rgba(201,169,97,0.25);
+    }
+    .nutrition-title {
+      font-family: 'Inter', sans-serif;
+      font-size: 11px;
+      letter-spacing: 2px;
+      color: #C9A961;
+      margin-bottom: 14px;
+    }
+    .nutrition-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px 16px;
+    }
+    .nutrition-list div {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      color: rgba(245,240,230,0.7);
+      padding: 4px 0;
+    }
+    .nutrition-list div span:last-child { color: #F5F0E6; }
+
+    /* ⑱ CTA */
+    .cta {
+      padding: 110px 40px;
+      background: #1E2D1F;
+      text-align: center;
+      border-top: 1px solid rgba(201,169,97,0.25);
+    }
+    .cta-mark {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 26px;
+      color: #C9A961;
+      margin-bottom: 18px;
+    }
+    .cta-mark.close {
+      margin-bottom: 0;
+      margin-top: 40px;
+      transform: rotate(180deg);
+    }
+    .cta h2 {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 28px;
+      color: #F5F0E6;
+      line-height: 1.6;
+      letter-spacing: 0.02em;
+      margin-bottom: 18px;
+      font-weight: 500;
+    }
+    .cta-sub {
+      font-size: 13.5px;
+      color: rgba(245,240,230,0.6);
+      line-height: 1.9;
+      margin-bottom: 40px;
+    }
+    .cta-btn {
+      display: inline-block;
+      font-family: 'Inter', sans-serif;
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 4px;
+      color: #1E2D1F;
+      background: #C9A961;
+      padding: 18px 56px;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+    .cta-btn:hover { background: #B8924A; }
+    .cta-foot {
+      margin-top: 60px;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 28px;
+      color: #C9A961;
+      letter-spacing: 0.12em;
+    }
+    .cta-foot-en {
+      font-family: 'Inter', sans-serif;
+      font-size: 10px;
+      letter-spacing: 5px;
+      color: rgba(245,240,230,0.4);
+      margin-top: 10px;
+    }
+
+    /* 모바일 */
+    @media (max-width: 600px) {
+      .hero-overlay { padding: 28px 24px; width: calc(100% - 48px); max-width: 360px; }
+      .hero-title { font-size: 32px; }
+      .hero-sub-ko { font-size: 14px; margin-top: 18px; padding-top: 18px; }
+
+      .brand-open { padding: 70px 28px; }
+      .brand-mark { font-size: 46px; }
+      .brand-statement { font-size: 17px; line-height: 2; }
+
+      .hook { padding: 70px 28px; }
+      .hook .question-mark { font-size: 60px; }
+      .hook h2 { font-size: 22px; }
+      .hook-desc { font-size: 13.5px; }
+
+      .origin { padding: 70px 0 0; }
+      .origin-text { padding: 0 28px 50px; }
+      .origin h2 { font-size: 28px; }
+      .origin-ko { font-size: 15px; }
+      .origin-detail { padding: 50px 28px 70px; gap: 14px; }
+      .origin-card { padding: 24px 16px; }
+      .origin-card .num { font-size: 30px; }
+
+      .blender { padding: 0; }
+      .blender-grid { grid-template-columns: 1fr; }
+      .blender img { min-height: 0; aspect-ratio: 4/5; }
+      .blender-text { padding: 50px 28px; }
+      .blender-text h3 { font-size: 24px; }
+
+      .harvest-text { padding: 70px 28px 40px; }
+      .harvest-text h2 { font-size: 22px; }
+      .harvest-img { padding-bottom: 70px; }
+
+      .press { padding: 0; }
+      .press-grid { grid-template-columns: 1fr; }
+      .press img { min-height: 0; aspect-ratio: 4/3; }
+      .press-text { padding: 50px 28px; }
+      .press-text h3 { font-size: 24px; }
+      .press-spec { gap: 10px; }
+
+      .data { padding: 70px 28px; }
+      .data h2 { font-size: 26px; }
+
+      .varieties { padding: 70px 36px 40px; }
+      .varieties h2 { font-size: 22px; }
+      .varieties-img { padding: 0 4px 60px; }
+      .varieties-grid { grid-template-columns: 1fr; padding: 0 0 70px; gap: 14px; }
+      .v-card { padding: 36px 32px 28px; }
+
+      .compare { padding: 70px 24px; }
+      .compare-head h2 { font-size: 26px; }
+      .compare-table th, .compare-table td { padding: 14px 6px; font-size: 11.5px; }
+      .compare-table td.ours { font-size: 13px; }
+
+      .certs { padding: 70px 28px; }
+      .certs h2 { font-size: 22px; }
+      .cert-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+
+      .howto-section { padding: 70px 28px; }
+      .howto-section h2 { font-size: 26px; }
+      .howto-grid { gap: 14px; }
+      .howto-body { padding: 20px 18px; }
+      .howto-num { font-size: 26px; }
+
+      .pairing-head { padding: 0 28px 50px; }
+      .pairing-head h2 { font-size: 26px; }
+      .pairing-img { padding-bottom: 70px; }
+
+      .chef { padding: 0; }
+      .chef-grid { grid-template-columns: 1fr; }
+      .chef img { min-height: 0; aspect-ratio: 4/5; }
+      .chef-text { padding: 50px 28px; }
+      .chef-text h3 { font-size: 18px; }
+
+      .reviews { padding: 70px 24px; }
+      .reviews h2 { font-size: 22px; }
+      .review { padding: 20px; gap: 14px; grid-template-columns: 64px 1fr; }
+      .review-avatar { width: 64px; height: 64px; }
+      .review-quote { font-size: 13px; }
+
+      .spec { padding: 0; }
+      .spec-grid { grid-template-columns: 1fr; }
+      .spec img { aspect-ratio: 1/1; }
+      .spec-text { padding: 50px 28px; }
+      .spec-text h2 { font-size: 24px; }
+
+      .cta { padding: 80px 28px; }
+      .cta h2 { font-size: 22px; }
+      .cta-btn { padding: 16px 40px; font-size: 12px; letter-spacing: 3px; }
+      .cta-foot { font-size: 22px; }
+    }
+  </style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- ① HERO -->
+  <section class="hero">
+    <img src="images/hero_luxury.jpg" alt="OLIVANTE Premium Olive Oil">
+    <div class="hero-overlay">
+      <div class="hero-badge">PREMIUM ORGANIC</div>
+      <div class="hero-title">OLIVANTE</div>
+      <div class="hero-sub-en">EXTRA VIRGIN OLIVE OIL</div>
+      <div class="hero-sub-ko">스페인 안달루시아의 단일 산지에서<br>차갑게 짜낸 황금빛 한 방울</div>
+    </div>
+  </section>
+
+  <!-- ② 브랜드 오프닝 -->
+  <section class="brand-open">
+    <div class="brand-mark">OLIVANTE</div>
+    <div class="brand-tagline-en">SINGLE ESTATE · COLD PRESSED · SINCE 1947</div>
+    <div class="brand-statement">
+      한 그루의 올리브 나무가<br>
+      <em>한 병의 오일</em>이 되기까지,<br>
+      4대에 걸친 시간이 담겼습니다.
+    </div>
+    <span class="gold-divider"></span>
+    <div class="ko-sub" style="max-width: 480px; margin: 0 auto;">
+      OLIVANTE는 스페인 안달루시아 단일 농장에서<br>
+      손으로 수확하고 차갑게 압착한<br>
+      엑스트라 버진 올리브 오일입니다.
+    </div>
+  </section>
+
+  <!-- ③ 후크 -->
+  <section class="hook">
+    <div class="en-label">QUESTION</div>
+    <div class="question-mark">"</div>
+    <h2>당신의 식탁 위 올리브 오일,<br><strong>진짜 엑스트라 버진</strong>인가요?</h2>
+    <p class="hook-desc">
+      시중 EVOO의 70%는 정제유 혼합 또는 원산지 불명입니다.<br>
+      OLIVANTE는 단일 농장 · 단일 수확 · 단일 압착으로<br>
+      진짜 엑스트라 버진의 기준을 다시 씁니다.
+    </p>
+    <div class="question-mark close">"</div>
+  </section>
+
+  <!-- ④ 산지 스토리 -->
+  <section class="origin">
+    <div class="origin-text">
+      <div class="en-label">ORIGIN — ANDALUSIA, SPAIN</div>
+      <h2>Born of Sun &amp; Stone</h2>
+      <p class="origin-ko">
+        스페인 남부 안달루시아.<br>
+        해발 600m, 햇살과 바람과 석회질 토양이<br>
+        만드는 천 년의 올리브 산지.
+      </p>
+    </div>
+    <div class="origin-img">
+      <img src="images/origin_grove.jpg" alt="안달루시아 올리브 농장">
+    </div>
+    <div class="origin-detail">
+      <div class="origin-card">
+        <div class="num">600m</div>
+        <div class="label-en">ALTITUDE</div>
+        <div class="label-ko">고지대 일교차가 만드는<br>풍부한 폴리페놀</div>
+      </div>
+      <div class="origin-card">
+        <div class="num">120ha</div>
+        <div class="label-en">SINGLE ESTATE</div>
+        <div class="label-ko">단일 농장에서만<br>수확한 올리브</div>
+      </div>
+      <div class="origin-card">
+        <div class="num">320</div>
+        <div class="label-en">SUN DAYS / YEAR</div>
+        <div class="label-ko">연간 320일의<br>지중해 햇살</div>
+      </div>
+      <div class="origin-card">
+        <div class="num">4세대</div>
+        <div class="label-en">SINCE 1947</div>
+        <div class="label-ko">4대를 이어온<br>가족 농장 전통</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑤ 마스터 블렌더 -->
+  <section class="blender">
+    <div class="blender-grid">
+      <img src="images/master_blender.jpg" alt="마스터 블렌더 마티아스 곤잘레스">
+      <div class="blender-text">
+        <div class="en-label">MASTER BLENDER</div>
+        <h3>40년의 손,<br>한 병의 오일</h3>
+        <p>
+          OLIVANTE의 마스터 블렌더 Mateo González는
+          16세에 아버지에게서 농장을 물려받아 40여 년간
+          올리브 한 송이만을 길러왔습니다.
+        </p>
+        <div class="blender-quote">
+          "올리브는 거짓말을 하지 않습니다.<br>
+          땅이 주는 만큼만, 손이 견디는 만큼만,<br>
+          한 해 한 병에 담을 뿐입니다."
+        </div>
+        <div class="blender-name">— MATEO GONZÁLEZ, FOURTH GENERATION</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑥ 수확 -->
+  <section class="harvest-section">
+    <div class="harvest-text">
+      <div class="en-label">EARLY HARVEST · BY HAND</div>
+      <h2>10월의 첫 햇살,<br>가장 푸른 순간을 따다</h2>
+      <p>
+        OLIVANTE는 올리브가 가장 푸르게 익은 10월 초<br>
+        오직 손으로만 수확합니다. 기계 수확이 만드는 미세한 상처와<br>
+        산화 없이, 가장 신선한 폴리페놀을 그대로 보존합니다.
+      </p>
+    </div>
+    <div class="harvest-img">
+      <img src="images/harvest.jpg" alt="손수확">
+    </div>
+  </section>
+
+  <!-- ⑦ 콜드프레스 -->
+  <section class="press">
+    <div class="press-grid">
+      <img src="images/cold_press.jpg" alt="콜드프레스 공정">
+      <div class="press-text">
+        <div class="en-label">COLD PRESSED</div>
+        <h3>27°C 이하,<br>차갑게 짜낸 첫 압착</h3>
+        <p>
+          수확 후 6시간 이내, 27°C 이하의 저온에서
+          단 한 번만 압착합니다. 열에 약한 폴리페놀과
+          비타민 E를 손실 없이 살린, 진짜 첫 압착유.
+        </p>
+        <div class="press-spec">
+          <div class="press-spec-item">
+            <div class="v">6h</div>
+            <div class="l">HARVEST → PRESS</div>
+          </div>
+          <div class="press-spec-item">
+            <div class="v">27°C</div>
+            <div class="l">MAX TEMPERATURE</div>
+          </div>
+          <div class="press-spec-item">
+            <div class="v">1st</div>
+            <div class="l">SINGLE PRESS</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑧ 폴리페놀 데이터 -->
+  <section class="data">
+    <div class="en-label">QUALITY DATA</div>
+    <h2>The Numbers Don't Lie</h2>
+    <p class="data-sub">
+      국제 올리브 협회(IOC) 기준 엑스트라 버진의 산도 기준은 0.8% 이하.<br>
+      OLIVANTE는 그 절반 이하를 유지합니다.
+    </p>
+    <div class="data-bars">
+      <div class="data-bar">
+        <div class="data-bar-head">
+          <div class="data-bar-name">폴리페놀 함량 <span style="font-size:11px;color:rgba(245,240,230,0.5);letter-spacing:1px;">(mg/kg)</span></div>
+          <div class="data-bar-val">450</div>
+        </div>
+        <div class="data-bar-track"><div class="data-bar-fill" style="width:90%"></div></div>
+      </div>
+      <div class="data-bar">
+        <div class="data-bar-head">
+          <div class="data-bar-name">올레산 함량 <span style="font-size:11px;color:rgba(245,240,230,0.5);letter-spacing:1px;">(%)</span></div>
+          <div class="data-bar-val">75.2</div>
+        </div>
+        <div class="data-bar-track"><div class="data-bar-fill" style="width:85%"></div></div>
+      </div>
+      <div class="data-bar">
+        <div class="data-bar-head">
+          <div class="data-bar-name">산도 (Free Acidity) <span style="font-size:11px;color:rgba(245,240,230,0.5);letter-spacing:1px;">(%)</span></div>
+          <div class="data-bar-val">0.18</div>
+        </div>
+        <div class="data-bar-track"><div class="data-bar-fill" style="width:25%"></div></div>
+      </div>
+      <div class="data-bar">
+        <div class="data-bar-head">
+          <div class="data-bar-name">비타민 E <span style="font-size:11px;color:rgba(245,240,230,0.5);letter-spacing:1px;">(mg/100g)</span></div>
+          <div class="data-bar-val">22.4</div>
+        </div>
+        <div class="data-bar-track"><div class="data-bar-fill" style="width:78%"></div></div>
+      </div>
+    </div>
+    <div class="data-note">* 2024년 자체 분석 데이터 · IOC 인증 분석실 기준</div>
+  </section>
+
+  <!-- ⑨ 4 품종 -->
+  <section class="varieties">
+    <div class="en-label">FOUR SPANISH VARIETIES</div>
+    <h2>네 가지 품종이<br>만드는 깊이</h2>
+    <p class="varieties-desc">
+      OLIVANTE는 단일 산지의 네 가지 품종을<br>
+      마스터 블렌더의 손으로 직접 블렌딩합니다.
+    </p>
+    <div class="varieties-img">
+      <img src="images/variety_4.jpg" alt="4 품종 — Picual, Arbequina, Hojiblanca, Cornicabra">
+    </div>
+    <div class="varieties-grid">
+      <div class="v-card">
+        <div class="v-name-en">PICUAL</div>
+        <div class="v-name-ko">피쿠알 / 40%</div>
+        <div class="v-desc">스페인을 대표하는 품종. 풀 향과 견과류의 깊이, 가장 안정적인 산화 저항성.</div>
+        <div class="v-tag">BACKBONE</div>
+      </div>
+      <div class="v-card">
+        <div class="v-name-en">ARBEQUINA</div>
+        <div class="v-name-ko">아르베키나 / 30%</div>
+        <div class="v-desc">사과·아몬드의 부드러운 단맛. 입에 닿는 첫 인상을 책임지는 품종.</div>
+        <div class="v-tag">SOFTNESS</div>
+      </div>
+      <div class="v-card">
+        <div class="v-name-en">HOJIBLANCA</div>
+        <div class="v-name-ko">호히블랑카 / 20%</div>
+        <div class="v-desc">아티초크와 토마토 잎의 산뜻한 쓴맛. 후미의 복잡성을 더해주는 품종.</div>
+        <div class="v-tag">COMPLEXITY</div>
+      </div>
+      <div class="v-card">
+        <div class="v-name-en">CORNICABRA</div>
+        <div class="v-name-ko">코르니카브라 / 10%</div>
+        <div class="v-desc">강한 매콤함과 후추 향. 폴리페놀의 핵심을 책임지는 희소 품종.</div>
+        <div class="v-tag">SHARPNESS</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑩ 비교 -->
+  <section class="compare">
+    <div class="compare-head">
+      <div class="en-label">COMPARISON</div>
+      <h2>왜 OLIVANTE인가</h2>
+    </div>
+    <table class="compare-table">
+      <tr>
+        <th></th>
+        <th>일반 EVOO</th>
+        <th>프리미엄 EVOO</th>
+        <th class="ours">OLIVANTE</th>
+      </tr>
+      <tr>
+        <td>원산지</td>
+        <td class="others">혼합 (EU 국가)</td>
+        <td class="others">단일 국가</td>
+        <td class="ours">단일 농장</td>
+      </tr>
+      <tr>
+        <td>품종</td>
+        <td class="others">미표기</td>
+        <td class="others">단일 품종</td>
+        <td class="ours">단일 농장 4품종</td>
+      </tr>
+      <tr>
+        <td>수확</td>
+        <td class="others">기계 수확</td>
+        <td class="others">기계 + 일부 수동</td>
+        <td class="ours">100% 손 수확</td>
+      </tr>
+      <tr>
+        <td>압착 시점</td>
+        <td class="others">수확 후 24~72h</td>
+        <td class="others">수확 후 12h 이내</td>
+        <td class="ours">수확 후 6h 이내</td>
+      </tr>
+      <tr>
+        <td>산도 (%)</td>
+        <td class="others">0.6 ~ 0.8</td>
+        <td class="others">0.3 ~ 0.5</td>
+        <td class="ours">0.18</td>
+      </tr>
+      <tr>
+        <td>폴리페놀 (mg/kg)</td>
+        <td class="others">100 ~ 200</td>
+        <td class="others">300 ~ 400</td>
+        <td class="ours">450</td>
+      </tr>
+      <tr>
+        <td>인증</td>
+        <td class="others">없음</td>
+        <td class="others">DOP / IGP</td>
+        <td class="ours">DOP · EU Organic · NYIOOC</td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- ⑪ 인증 -->
+  <section class="certs">
+    <div class="en-label">CERTIFIED</div>
+    <h2>국제 무대에서 입증된 품질</h2>
+    <div class="cert-grid">
+      <div class="cert-item">
+        <div class="cert-medal">D</div>
+        <div class="cert-name">DOP</div>
+        <div class="cert-desc">스페인 원산지 보호<br>인증</div>
+      </div>
+      <div class="cert-item">
+        <div class="cert-medal">★</div>
+        <div class="cert-name">NYIOOC GOLD</div>
+        <div class="cert-desc">뉴욕 국제 올리브유<br>대회 금상</div>
+      </div>
+      <div class="cert-item">
+        <div class="cert-medal">EU</div>
+        <div class="cert-name">EU ORGANIC</div>
+        <div class="cert-desc">유럽연합 유기농<br>인증</div>
+      </div>
+      <div class="cert-item">
+        <div class="cert-medal">IOC</div>
+        <div class="cert-name">IOC GRADE</div>
+        <div class="cert-desc">국제 올리브 협회<br>최상 등급</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑫ HOW TO -->
+  <section class="howto-section">
+    <div class="head">
+      <div class="en-label">HOW TO ENJOY</div>
+      <h2>네 가지 방법, 한 병의 오일</h2>
+    </div>
+    <div class="howto-grid">
+      <div class="howto-item">
+        <img src="images/howto_drizzle.jpg" alt="DRIZZLE">
+        <div class="howto-body">
+          <div class="howto-num">01</div>
+          <div class="howto-name">DRIZZLE / 드리즐</div>
+          <div class="howto-desc">샐러드, 카프레제, 스프 위에 마지막 한 줄. 가장 신선한 풍미를 그대로 살리는 방법.</div>
+        </div>
+      </div>
+      <div class="howto-item">
+        <img src="images/howto_dipping.jpg" alt="DIP">
+        <div class="howto-body">
+          <div class="howto-num">02</div>
+          <div class="howto-name">DIP / 디핑</div>
+          <div class="howto-desc">갓 구운 사워도우 빵에 발사믹과 함께. 지중해의 가장 단순한 식탁.</div>
+        </div>
+      </div>
+      <div class="howto-item">
+        <img src="images/howto_cooking.jpg" alt="COOK">
+        <div class="howto-body">
+          <div class="howto-num">03</div>
+          <div class="howto-name">COOK / 가열조리</div>
+          <div class="howto-desc">파스타 마무리, 가벼운 볶음 요리, 마리네이드. 발연점 207°C로 안정적인 가열도 가능.</div>
+        </div>
+      </div>
+      <div class="howto-item">
+        <img src="images/howto_marinade.jpg" alt="MARINADE">
+        <div class="howto-body">
+          <div class="howto-num">04</div>
+          <div class="howto-name">MARINADE / 마리네이드</div>
+          <div class="howto-desc">생선, 치즈, 채소를 24시간 재워 자연의 풍미를 끌어올리는 가장 우아한 방법.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑬ 페어링 -->
+  <section class="pairing">
+    <div class="pairing-head">
+      <div class="en-label">PAIRING</div>
+      <h2>The Mediterranean Table</h2>
+      <p>
+        OLIVANTE는 빵 한 조각, 치즈 한 점, 와인 한 잔과<br>
+        가장 자연스럽게 어울립니다.
+      </p>
+    </div>
+    <div class="pairing-img">
+      <img src="images/pairing_flatlay.jpg" alt="페어링 플랫레이">
+    </div>
+  </section>
+
+  <!-- ⑭ 라이프스타일 -->
+  <section class="lifestyle-img">
+    <img src="images/lifestyle_kitchen.jpg" alt="키친 라이프스타일">
+  </section>
+
+  <!-- ⑮ 셰프 추천 -->
+  <section class="chef">
+    <div class="chef-grid">
+      <img src="images/chef_portrait.jpg" alt="Chef Lorenzo Marini">
+      <div class="chef-text">
+        <div class="en-label">CHEF'S CHOICE</div>
+        <h3>"<em>OLIVANTE</em>는 키친의<br>마지막 한 줄을 책임집니다."</h3>
+        <div class="chef-quote">
+          요리는 결국 마무리에서 결정됩니다.
+          어떤 오일을 한 줄 두르느냐에 따라
+          접시 위 모든 것이 달라지죠.
+          저는 OLIVANTE를 신뢰합니다 —
+          매 시즌 같은 깊이를 보장하는, 흔치 않은 오일이니까요.
+        </div>
+        <div class="chef-name">CHEF LORENZO MARINI</div>
+        <div class="chef-title">MICHELIN ★ · BARCELONA</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑯ 리뷰 -->
+  <section class="reviews">
+    <div class="reviews-head">
+      <div class="en-label">REVIEWS</div>
+      <h2>한국 미식가들의 식탁에서</h2>
+    </div>
+    <div class="review-list">
+      <div class="review">
+        <div class="review-avatar"><img src="images/review_1.jpg" alt="리뷰 1"></div>
+        <div class="review-body">
+          <div class="review-stars">★★★★★</div>
+          <div class="review-quote">"이탈리아 출장에서 사 오던 오일과 거의 동급. 한국에서 이 가격대에 만나기 힘든 깊이입니다. 빵에 찍어먹기만 해도 그날 저녁이 달라져요."</div>
+          <div class="review-meta">박○○ · 40대 · 직장인</div>
+        </div>
+      </div>
+      <div class="review">
+        <div class="review-avatar"><img src="images/review_2.jpg" alt="리뷰 2"></div>
+        <div class="review-body">
+          <div class="review-stars">★★★★★</div>
+          <div class="review-quote">"와인 셀러 옆에 두는 오일입니다. 잔향과 후미가 살아있어서 마무리 한 줄로 쓰기에 너무 좋아요. 선물용으로도 더할 나위 없네요."</div>
+          <div class="review-meta">김○○ · 50대 · 와인 애호가</div>
+        </div>
+      </div>
+      <div class="review">
+        <div class="review-avatar"><img src="images/review_3.jpg" alt="리뷰 3"></div>
+        <div class="review-body">
+          <div class="review-stars">★★★★★</div>
+          <div class="review-quote">"홈쿠킹에 진심인데 마무리 오일을 OLIVANTE로 바꾸고 나서 가족들이 먼저 알아챘어요. '오늘 뭔가 다르다'고. 이 작은 차이가 큰 차이입니다."</div>
+          <div class="review-meta">이○○ · 30대 후반 · 홈쿠킹</div>
+        </div>
+      </div>
+      <div class="review">
+        <div class="review-avatar"><img src="images/review_4.jpg" alt="리뷰 4"></div>
+        <div class="review-body">
+          <div class="review-stars">★★★★★</div>
+          <div class="review-quote">"손님 초대용 식탁 위에 놓을 수 있는 오일이라는 게 가장 큰 가치예요. 라벨도 글라스도 우아해서 그릇 옆에 그대로 두고 식사합니다."</div>
+          <div class="review-meta">정○○ · 40대 후반 · 가정주부</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑰ 스펙 -->
+  <section class="spec">
+    <div class="spec-grid">
+      <img src="images/bottle_clean.jpg" alt="OLIVANTE bottle">
+      <div class="spec-text">
+        <div class="en-label">PRODUCT INFO</div>
+        <h2>제품 정보</h2>
+        <table class="spec-table">
+          <tr><th>제품명</th><td>OLIVANTE Extra Virgin Olive Oil</td></tr>
+          <tr><th>유형</th><td>엑스트라 버진 올리브 오일 (1st Cold Press)</td></tr>
+          <tr><th>원산지</th><td>스페인 안달루시아 단일 농장</td></tr>
+          <tr><th>품종</th><td>Picual / Arbequina / Hojiblanca / Cornicabra</td></tr>
+          <tr><th>용량</th><td>500ml (다크 글래스 보틀 / 기프트 박스 포함)</td></tr>
+          <tr><th>산도</th><td>0.18% (IOC 기준 EVOO 0.8% 이하)</td></tr>
+          <tr><th>유통기한</th><td>제조일로부터 24개월 (서늘하고 어두운 곳 보관)</td></tr>
+          <tr><th>인증</th><td>DOP · EU Organic · NYIOOC Gold · IOC Grade</td></tr>
+        </table>
+        <div class="nutrition">
+          <div class="nutrition-title">NUTRITION (1tbsp / 14g)</div>
+          <div class="nutrition-list">
+            <div><span>열량</span><span>119 kcal</span></div>
+            <div><span>지방</span><span>14g</span></div>
+            <div><span>포화지방</span><span>2g</span></div>
+            <div><span>불포화지방</span><span>12g</span></div>
+            <div><span>비타민 E</span><span>3.1mg</span></div>
+            <div><span>폴리페놀</span><span>6.3mg</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑱ CTA -->
+  <section class="cta">
+    <div class="cta-mark">"</div>
+    <h2>한 병의 오일,<br>한 시즌의 식탁이 달라집니다.</h2>
+    <p class="cta-sub">
+      4세대의 손, 단일 농장, 첫 압착<br>
+      OLIVANTE를 당신의 식탁 위에.
+    </p>
+    <a href="#" class="cta-btn">SHOP OLIVANTE</a>
+    <div class="cta-mark close">"</div>
+    <div class="cta-foot">OLIVANTE</div>
+    <div class="cta-foot-en">SINGLE ESTATE · COLD PRESSED · SINCE 1947</div>
+  </section>
+
+</div>
+</body>
+</html>
